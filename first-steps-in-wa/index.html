@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>First Steps in WA — Early Settlement Before Federation</title>
+<style>
+:root{
+  --parchment:#f6ead0; --parchment2:#efe0bc; --paper:#fffaf0; --ink:#2b2118; --muted:#6b5d4f;
+  --green:#1f6b3a; --green-bg:#e3f0e3; --green-border:#7fb08a;
+  --amber:#8a5a00; --amber-bg:#fdf0d0; --amber-border:#d9a441;
+  --accent:#7a3b1e; --line:#d8c49a; --card:#fffdf7;
+  --radius:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --parchment:#221c14; --parchment2:#2a2318; --paper:#2e271c; --ink:#f3e9d2; --muted:#c9b99a; --green-bg:#1e3524; --amber-bg:#3a2e12; --card:#2e271c; --line:#5a4a2e; }
+}
+*{box-sizing:border-box}
+html{font-size:17px}
+html.easy{font-size:20px}
+body{margin:0;background:var(--parchment);color:var(--ink);font-family: Georgia, "Times New Roman", serif;line-height:1.65}
+a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:20px 18px 48px}
+.series{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 6px}
+h1{font-size:2rem;line-height:1.2;margin:0 0 10px}
+.sub{font-size:1.05rem;color:var(--muted);margin:0 0 18px;max-width:42em}
+.age{display:inline-block;font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:.85rem;font-weight:700;letter-spacing:.04em;background:var(--paper);border:2px solid var(--accent);color:var(--accent);padding:4px 12px;border-radius:999px;margin:0 0 12px}
+h2{font-size:1.45rem;line-height:1.25;margin:0 0 12px;border-bottom:2px solid var(--line);padding-bottom:8px}
+h3{font-size:1.1rem;margin:18px 0 6px}
+p,li{font-size:1rem}
+.topbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px;margin-bottom:18px}
+.toggle{display:flex;align-items:center;gap:10px;font-family:system-ui,sans-serif;font-size:.95rem}
+.toggle button{min-height:44px;min-width:44px;padding:8px 16px;border-radius:999px;border:2px solid var(--accent);background:var(--accent);color:#fff;font-weight:700;cursor:pointer;font-size:.95rem}
+.toggle button[aria-pressed="true"]{background:var(--paper);color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 20px 8px;margin-bottom:18px}
+.notebook{background:#fff8e6;border:1px dashed #b89a5a;border-radius:10px;padding:18px}
+.badge{display:inline-block;font-family:system-ui,sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--amber-bg);border:1px solid var(--amber-border);color:var(--amber);padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.notebook p{font-style:italic}
+.notebook p:last-child{font-style:normal;font-weight:700;text-align:right;font-size:1.2rem}
+.timeline{list-style:none;margin:14px 0 16px;padding:0}
+.timeline li{margin:0}
+.timeline button{width:100%;text-align:left;display:flex;gap:14px;align-items:flex-start;background:transparent;border:0;border-left:3px solid var(--line);padding:12px 12px 12px 16px;cursor:pointer;color:var(--ink);font-family:inherit;font-size:1rem;line-height:1.5;min-height:44px}
+.timeline button:hover,.timeline button:focus-visible{background:var(--paper)}
+.timeline li.active button{border-left-color:var(--accent);background:var(--paper)}
+.tdate{flex:0 0 148px;font-weight:700;color:var(--accent)}
+@media(max-width:560px){.timeline button{flex-direction:column;gap:2px}.tdate{flex:none} h1{font-size:1.7rem}}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:12px}
+@media(max-width:640px){.cols{grid-template-columns:1fr}}
+.box{border-radius:10px;padding:14px 16px 6px}
+.box.green{background:var(--green-bg);border:1px solid var(--green-border)}
+.box.amber{background:var(--amber-bg);border:1px solid var(--amber-border)}
+.box h3{margin-top:0}
+.box.green h3{color:var(--green)} .box.amber h3{color:var(--amber)}
+.box ul{padding-left:20px;margin:0 0 10px} .box li{margin-bottom:8px}
+.amber-mark{display:inline-block;width:10px;height:10px;border-radius:50%;background:#d9a441;border:1px solid #8a5a00;vertical-align:middle;margin-right:6px}
+.witness{display:grid;grid-template-columns:110px 1fr;gap:18px;margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.witness:last-child{border-bottom:0}
+@media(max-width:560px){.witness{grid-template-columns:1fr}.silhouette{margin:0 auto}}
+.silhouette{width:110px;height:140px}
+.q{font-weight:700;margin:12px 0 2px}
+.cite{font-size:.92rem;color:var(--muted);border-left:3px solid var(--line);padding-left:12px;margin:12px 0}
+blockquote{margin:10px 0;padding:12px 16px;background:var(--paper);border:1px solid var(--line);border-radius:8px;font-style:italic}
+.finding{list-style:none;padding:0;margin:0 0 14px}
+.finding li{margin-bottom:10px}
+.finding button{width:100%;text-align:left;padding:14px 16px 14px 48px;position:relative;background:var(--paper);border:2px solid var(--line);border-radius:999px;cursor:pointer;font-family:inherit;font-size:1rem;color:var(--ink);min-height:52px;line-height:1.45}
+.finding button::before{content:"";position:absolute;left:14px;top:50%;transform:translateY(-50%);width:20px;height:20px;border-radius:50%;border:2px solid var(--muted);background:transparent}
+.finding button[aria-pressed="true"]{border-color:var(--accent);font-weight:700}
+.finding button[aria-pressed="true"]::before{background:var(--accent);border-color:var(--accent);box-shadow:inset 0 0 0 4px var(--paper)}
+label.notes-label{display:block;font-weight:700;margin:16px 0 6px}
+textarea{width:100%;min-height:96px;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font-family:inherit;font-size:1rem;line-height:1.5;resize:vertical}
+.sleuth{margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.sleuth:last-child{border-bottom:0}
+.sleuth p.qtext{font-weight:700;margin:0 0 4px}
+.small{font-size:.9rem;color:var(--muted)}
+ul.plain{padding-left:20px} ul.plain li{margin-bottom:8px}
+.links-box{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.box.then{background:var(--paper);border:1px solid var(--line)}
+.box.now{background:var(--amber-bg);border:1px solid var(--amber-border)}
+.box.then h3,.box.now h3{color:var(--accent)}
+.box p{margin:0 0 10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="series">Reopen the Record: Australian Histories</p>
+  <h1>Who really took the first steps in Western Australia, and what did settlement cost?</h1>
+  <p class="age">Readers 12+</p>
+  <p class="sub">First Steps in WA — Early Settlement Before Federation. A cold case for readers in Years 5–9, about Noongar Country, the ships that came, and the colony that followed — from long before 1616 to Federation on 1 January 1901.</p>
+
+  <div class="topbar">
+    <span class="small">Reading help</span>
+    <div class="toggle">
+      <span id="easy-label">Easy-read — larger text</span>
+      <button type="button" id="easyBtn" aria-pressed="false" aria-labelledby="easy-label">Turn on</button>
+    </div>
+  </div>
+
+  <div class="links-box">
+    <strong>Two cases that go with this one — read them there, not remade here:</strong>
+    <ul class="plain" style="margin-bottom:4px">
+      <li><a href="https://robmac10.github.io/first-steps-cold-case/" target="_blank" rel="noopener">First Steps — Deep Time and First Arrival</a> — for the much older story of first arrival.</li>
+      <li><a href="https://robmac10.github.io/hartog-plate-case/" target="_blank" rel="noopener">Hartog's Plate, 1616</a> — for the full Hartog case.</li>
+    </ul>
+  </div>
+
+  <!-- 1 -->
+  <section class="card" aria-labelledby="h-notebook">
+    <h2 id="h-notebook">A notebook found on the shelf</h2>
+    <div class="notebook">
+      <span class="badge">A constructed notebook · not a historical document</span>
+      <p>I live in Pinjarra, in Western Australia. On a shelf at home there is an old notebook. Nobody remembers who wrote in it. The handwriting is plain, and the pages are soft at the edges.</p>
+      <p>On the first page, someone has written three questions.</p>
+      <p>Who walked this country first?</p>
+      <p>Who came by ship, and why did they stay?</p>
+      <p>And what did the coming of the colony cost — and who paid?</p>
+      <p>I do not know who wrote those questions. But this country is Noongar Country. People were walking here long before any ship was seen. Then the ships came — in 1616, in 1826, in 1829 — and everything changed.</p>
+      <p>This case tries to follow the record, step by step, and to say plainly what is agreed, and what is still not settled.</p>
+      <p>Read</p>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="card" aria-labelledby="h-place">
+    <h2 id="h-place">Place and time</h2>
+    <p>This case is set on <strong>Noongar Country</strong> in the south-west of Western Australia — <strong>Whadjuk Noongar Country</strong> on the Swan River, and <strong>Bindjareb Noongar Country</strong> on the Murray River at Pinjarra and Coolup — Coolup, where the author's family farm is, near Pinjarra, near the massacre site.</p>
+    <p>The story runs from long before 1616 to Federation on 1 January 1901. Tap a date to hold your place in the timeline.</p>
+    <ul class="timeline" id="timeline">
+      <li><button type="button"><span class="tdate">At least 45,000 years ago</span><span>Noongar people living in the south-west. Devil's Lair cave, near Margaret River, is dated to about 47,000–50,000 years ago.</span></button></li>
+      <li><button type="button"><span class="tdate">1616</span><span>Hartog — Dirk Hartog lands at Shark Bay and leaves a pewter plate.</span></button></li>
+      <li><button type="button"><span class="tdate">1826</span><span>Albany, King George Sound — the first permanent European settlement in Western Australia.</span></button></li>
+      <li><button type="button"><span class="tdate">2 May 1829</span><span>Fremantle claims the Swan River — Captain Charles Fremantle claims the Swan River and the whole west coast for Britain.</span></button></li>
+      <li><button type="button"><span class="tdate">June 1829</span><span>Swan River Colony founded.</span></button></li>
+      <li><button type="button"><span class="tdate">1833</span><span>Yagan killed — 11 July 1833.</span></button></li>
+      <li><button type="button"><span class="tdate">28 October 1834</span><span>Pinjarra — Governor Stirling's party attacks a Bindjareb camp on the Murray River.</span></button></li>
+      <li><button type="button"><span class="tdate">1850</span><span>First convicts arrive in Western Australia.</span></button></li>
+      <li><button type="button"><span class="tdate">1892–1893</span><span>Coolgardie and Kalgoorlie gold.</span></button></li>
+      <li><button type="button"><span class="tdate">31 July 1900</span><span>Western Australia votes for Federation.</span></button></li>
+      <li><button type="button"><span class="tdate">1 January 1901</span><span>Federation — the Commonwealth of Australia begins.</span></button></li>
+    </ul>
+  </section>
+
+  <!-- 3 -->
+  <section class="card" aria-labelledby="h-agreed">
+    <h2 id="h-agreed">What is agreed</h2>
+    <div class="cols">
+      <div class="box green">
+        <h3>✓ Agreed</h3>
+        <ul>
+          <li>Noongar people lived in the south-west for at least 45,000 years, shown by archaeology at Devil's Lair (about 47,000–50,000 years old).</li>
+          <li>Dirk Hartog landed at Shark Bay in 1616 and left a pewter plate.</li>
+          <li>The Dutch charted the coast but did not settle it.</li>
+          <li>Major Edmund Lockyer founded a settlement at King George Sound (Albany) in December 1826 — this was the first permanent European settlement in Western Australia, so the Swan River Colony was <strong>NOT</strong> the first in WA, only the first on the Swan.</li>
+          <li>Captain Charles Fremantle claimed the Swan River and the whole west coast for Britain on 2 May 1829.</li>
+          <li>Lieutenant-Governor James Stirling founded the Swan River Colony in June 1829 (the <em>Parmelia</em> arrived 1 June 1829; Perth was founded 12 August 1829).</li>
+          <li>The colony began slowly, with land grants to free settlers.</li>
+          <li>Relations between settlers and Noongar people turned violent.</li>
+          <li>Yagan, a Whadjuk Noongar leader, was killed on 11 July 1833.</li>
+          <li>On 28 October 1834 Governor Stirling led 25 soldiers, police and settlers against a Bindjareb camp on the Murray River at Pinjarra.</li>
+          <li>The first convicts arrived in 1850.</li>
+          <li>Gold was found at Coolgardie in 1892 and Kalgoorlie in 1893.</li>
+          <li>Western Australians voted for Federation on 31 July 1900 and the Commonwealth began on 1 January 1901.</li>
+        </ul>
+      </div>
+      <div class="box amber">
+        <h3>Disputed / not settled</h3>
+        <ul>
+          <li><span class="amber-mark" aria-hidden="true"></span><strong>How many Bindjareb people were killed at Pinjarra?</strong> Governor Stirling said probably 15 men, Surveyor-General John Septimus Roe said 15–20, an eyewitness counted 25–30, and Bindjareb oral histories put the number higher, with published estimates ranging from 15 to more than 80 — the true number is not settled.</li>
+          <li><span class="amber-mark" aria-hidden="true"></span><strong>Could the Swan River Colony ever have been a “free” settlement</strong> while it took Noongar land without agreement? This is disputed / not settled.</li>
+          <li><span class="amber-mark" aria-hidden="true"></span><strong>What did the Dutch really think of the coast?</strong> So few of their records survive that this is not settled.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section class="card" aria-labelledby="h-witnesses">
+    <h2 id="h-witnesses">Three witnesses</h2>
+    <p>Each witness is asked the same three questions: <strong>What did they say they saw? · Could they really have seen it? · Why might they say it?</strong> The figures below are plain silhouettes — they are not likenesses.</p>
+
+    <article class="witness">
+      <svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette of a sailor, not a likeness of Dirk Hartog"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#3a2e20"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#3a2e20"/><path d="M30 28h50l-6-12H36z" fill="#3a2e20"/></svg>
+      <div>
+        <h3>Witness 1 — Dirk Hartog, 1616</h3>
+        <p>His evidence is the pewter plate he nailed to a post at Shark Bay:</p>
+        <blockquote>“1616, on 25 October, the ship Eendracht of Amsterdam arrived here.”</blockquote>
+        <p class="q">What did they say they saw?</p>
+        <p>A flat, dry coast with no good harbour.</p>
+        <p class="q">Could they really have seen it?</p>
+        <p>Yes, he landed there, but he only saw one small part of a huge coast, and only for a short time.</p>
+        <p class="q">Why might they say it?</p>
+        <p>He was marking the place for the Dutch East India Company, to prove his ship had been there.</p>
+        <p class="cite">Citation: Dirk Hartog, inscription on the Hartog plate, 25 October 1616 (original in the Rijksmuseum, Amsterdam; replica at Shark Bay). See also the full case: <a href="https://robmac10.github.io/hartog-plate-case/" target="_blank" rel="noopener">Hartog's Plate, 1616</a>.</p>
+      </div>
+    </article>
+
+    <article class="witness">
+      <svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette of a naval officer, not a likeness of Charles Fremantle"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#2e3a2e"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#2e3a2e"/><path d="M28 30h54v6H28z" fill="#2e3a2e"/></svg>
+      <div>
+        <h3>Witness 2 — Captain Charles Fremantle, 2 May 1829</h3>
+        <p>His diary records that on 2 May 1829 he landed at the mouth of the Swan River and took possession of the whole west coast of New Holland in the name of King George IV.</p>
+        <p class="q">What did they say they saw?</p>
+        <p>An empty-looking river mouth — but Noongar people were watching from the trees, and he did not see them.</p>
+        <p class="q">Could they really have seen it?</p>
+        <p>He was there and he did the claiming, but he had been in the country only days and could not know whose land it was.</p>
+        <p class="q">Why might they say it?</p>
+        <p>He was carrying out orders from London to claim the coast before the French could.</p>
+        <p class="cite">Citation: Captain Charles Fremantle, diary, 2 May 1829 (State Library of Western Australia).</p>
+      </div>
+    </article>
+
+    <article class="witness">
+      <svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette of a surveyor, not a likeness of John Septimus Roe"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#4a3520"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#4a3520"/><rect x="78" y="70" width="4" height="52" fill="#4a3520"/><path d="M70 70h20l-10 14z" fill="#4a3520"/></svg>
+      <div>
+        <h3>Witness 3 — John Septimus Roe, Surveyor-General, 28 October 1834</h3>
+        <p>Roe rode with Stirling's party to Pinjarra and wrote in his journal that about 70–80 Bindjareb people were in the camp, and afterwards that about 15–20 had been killed.</p>
+        <p class="q">What did they say they saw?</p>
+        <p>The camp, the firing from both banks of the river, and the dead afterwards.</p>
+        <p class="q">Could they really have seen it?</p>
+        <p>Yes, he was there — but he was part of the attacking party, firing from one bank, so he could not see everything, and bodies were carried away by the river.</p>
+        <p class="q">Why might they say it?</p>
+        <p>He was reporting to the Governor, his commander, and his count was the lowest that could be checked.</p>
+        <p class="cite">Citation: John Septimus Roe, journal, 28 October 1834 (State Library of Western Australia); his estimate is also recorded in the published histories of the Pinjarra massacre.</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- 5 -->
+  <section class="card" aria-labelledby="h-finding">
+    <h2 id="h-finding">My finding</h2>
+    <p>Circle one — tap the finding you think the evidence supports best. You can change your mind.</p>
+    <ul class="finding" id="findingList">
+      <li><button type="button" aria-pressed="false">The first steps were Noongar steps, tens of thousands of years before any ship</button></li>
+      <li><button type="button" aria-pressed="false">The first steps that changed everything were the settlers' steps in 1829</button></li>
+      <li><button type="button" aria-pressed="false">Both — but the cost fell on one side</button></li>
+      <li><button type="button" aria-pressed="false">We can't know yet</button></li>
+    </ul>
+    <p class="small" id="findingStatus" aria-live="polite"></p>
+
+    <label class="notes-label" for="note-evidence">The one piece of evidence that most changed my mind</label>
+    <p class="small" style="margin:0 0 6px">Your notes — kept in this browser while you read.</p>
+    <textarea id="note-evidence" placeholder="Write your notes here…"></textarea>
+
+    <label class="notes-label" for="note-unknown">What I still can't know</label>
+    <p class="small" style="margin:0 0 6px">Your notes — kept in this browser while you read.</p>
+    <textarea id="note-unknown" placeholder="Write your notes here…"></textarea>
+  </section>
+
+  <!-- Then and now -->
+  <section class="card" aria-labelledby="h-thennow">
+    <h2 id="h-thennow">Then and now — two land grabs in the Pinjarra district</h2>
+    <p>The taking of land in the Pinjarra district did not stop in the 1830s. It is still happening — in a different way.</p>
+    <div class="cols">
+      <div class="box then">
+        <h3>Then — 1829–1830s</h3>
+        <p>The colony took land by a claim and by land grants. On 2 May 1829 Fremantle claimed the whole west coast for the King, without asking the Noongar people who lived there. The government then handed out big grants of land to settlers. Noongar people were not consulted, and received nothing for the land. The cost was the land itself, and the lives lost when people resisted — including at Pinjarra in 1834.</p>
+      </div>
+      <div class="box now">
+        <h3>Now — 1963 to today</h3>
+        <p>Today the land is taken by mining. Bauxite — the rock that aluminium is made from — lies in the soil under the jarrah forest of the Darling Range, in the hills above Pinjarra. Alcoa of Australia has mined bauxite there since 1963, first at Jarrahdale, and now at the Huntly mine, east of Dwellingup, in the hills above Pinjarra. The bauxite goes down to Alcoa's alumina refinery at Pinjarra, built in 1972.</p>
+        <p>Alcoa mines under a mineral lease called ML1SA, granted by the State under State Agreement Acts, and its mining plans are approved in rolling five-year programs. To mine, the forest is cleared first. Alcoa's current proposal would clear up to about 7,500 hectares of native jarrah forest at Huntly between about 2026 and 2045.</p>
+        <p>The Western Australian Environmental Protection Authority (EPA) is assessing the proposal. Public submissions closed on 21 August 2025, and the EPA was working towards finishing the assessment in early 2026. Alcoa says it rehabilitates the mined ground back to jarrah forest. Critics, including the Biodiversity Council and the Urban Bushland Council, say jarrah forest cannot be restored after bauxite mining, and point out that over a third of jarrah-dominated forest has already been cleared since European settlement.</p>
+      </div>
+    </div>
+    <h3>Same, and different</h3>
+    <p><strong>What is similar:</strong> in both cases the decision was made far away from the people who lived on the land — London in 1829; the State Government and the company today. The land was taken for something the takers wanted — farms then, aluminium now — and the people whose Country it is had to live with the result.</p>
+    <p><strong>What is different:</strong> today there are laws, an EPA assessment, and a chance for the public to make submissions, which did not exist in 1829. And today the mining is meant to be temporary, with the ground rehabilitated afterwards, while the 1829 land grants were meant to be forever.</p>
+    <p><span class="amber-mark" aria-hidden="true"></span><strong>Not settled:</strong> how Noongar people are consulted about mining on their Country today, and whether that consultation is enough, is not settled — this case does not claim an answer either way.</p>
+    <div class="sleuth" style="border-bottom:0;padding-bottom:4px">
+      <p class="qtext">In 1829 nobody asked the Noongar people. In 2025 the EPA asked the public. Is that enough — and who should be asked first?</p>
+      <label class="notes-label" for="then-now-notes">Your notes</label>
+      <textarea id="then-now-notes" placeholder="Write your notes here…"></textarea>
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section class="card" aria-labelledby="h-matters">
+    <h2 id="h-matters">Why it still matters</h2>
+    <p>Pinjarra and Coolup are still home to Bindjareb Noongar people. The town of Pinjarra stands near the massacre site, and the author's home is in Pinjarra. Coolup, where the author's family farm is, near Pinjarra, near the massacre site, is part of this same story. The names on the map — Swan River, Perth, Fremantle, Pinjarra — sit on Noongar Country. Federation in 1901 did not settle who the land belonged to, and the record is still open.</p>
+  </section>
+
+  <!-- 7 -->
+  <section class="card" aria-labelledby="h-sleuths">
+    <h2 id="h-sleuths">Super Sleuths</h2>
+    <p>Six questions to investigate. There are no set answers here — use the evidence in this case, and write what you find.</p>
+
+    <div class="sleuth"><p class="qtext">1. Hartog's plate says his ship arrived — what does it NOT tell us about the people already living there?</p><label class="notes-label" for="s1">Your notes</label><textarea id="s1" placeholder="Write your notes here…"></textarea></div>
+    <div class="sleuth"><p class="qtext">2. Fremantle claimed “the whole west coast” in one day — could one man claim a whole coast he had never walked?</p><label class="notes-label" for="s2">Your notes</label><textarea id="s2" placeholder="Write your notes here…"></textarea></div>
+    <div class="sleuth"><p class="qtext">3. Stirling said 15 were killed at Pinjarra, Roe said 15–20, an eyewitness said 25–30 — which number would you trust, and why?</p><label class="notes-label" for="s3">Your notes</label><textarea id="s3" placeholder="Write your notes here…"></textarea></div>
+    <div class="sleuth"><p class="qtext">4. Why did the Dutch leave the coast alone for 200 years, and why did the British come back in 1829?</p><label class="notes-label" for="s4">Your notes</label><textarea id="s4" placeholder="Write your notes here…"></textarea></div>
+    <div class="sleuth"><p class="qtext">5. Albany was settled in 1826, three years before the Swan River Colony — why do most people say 1829 was “the start”?</p><label class="notes-label" for="s5">Your notes</label><textarea id="s5" placeholder="Write your notes here…"></textarea></div>
+    <div class="sleuth"><p class="qtext">6. What is missing from all three witnesses — whose voice is not in the papers at all, and where would you look for it?</p><label class="notes-label" for="s6">Your notes</label><textarea id="s6" placeholder="Write your notes here…"></textarea></div>
+  </section>
+
+  <!-- 8 -->
+  <section class="card" aria-labelledby="h-teacher">
+    <h2 id="h-teacher">Teacher notes</h2>
+    <h3>Age guidance</h3>
+    <p>Readers 12+</p>
+    <h3>Australian Curriculum v9</h3>
+    <p><strong>Year 5</strong> — Swan River Colony (suggested codes AC9HS5K02, AC9HS5K03).<br>
+    <strong>Year 9</strong> — frontier conflict and Federation (suggested codes AC9HH9K03, AC9HH9K04).<br>
+    Teachers should check codes against their current v9 release.</p>
+    <h3>Country, and care</h3>
+    <p>This case is set on Noongar Country — Whadjuk Noongar on the Swan River, Bindjareb Noongar on the Murray River at Pinjarra and Coolup — Coolup, where the author's family farm is, near Pinjarra, near the massacre site. It does not retell Indigenous oral accounts; follow the AIATSIS Code of Ethics (2020) and local community protocols before adding community voices. No personal names are used for Aboriginal people who have died except Yagan and Calyute, who are named in the published historical record.</p>
+    <h3>Source conflicts, flagged</h3>
+    <ul class="plain">
+      <li>The Pinjarra death toll (15 to more than 80, not settled).</li>
+      <li>The “first settlement” question (Albany 1826 before Swan River 1829).</li>
+      <li>The Dutch view of the coast (few records survive).</li>
+    </ul>
+    <p>This case was built from published colonial and archaeological sources only, and no consultation has taken place.</p>
+  </section>
+
+  <!-- 9 -->
+  <section class="card" aria-labelledby="h-sources">
+    <h2 id="h-sources">Sources</h2>
+    <ul class="plain">
+      <li>Hartog plate inscription, 1616 (Rijksmuseum).</li>
+      <li>Captain Charles Fremantle, diary, 2 May 1829 (State Library of Western Australia).</li>
+      <li>John Septimus Roe, journal, 28 October 1834 (State Library of Western Australia).</li>
+      <li>Governor James Stirling, report to the Colonial Secretary on the Pinjarra attack, 1834.</li>
+      <li>Turney et al. (2001) and Western Australian Museum, Devil's Lair dating (about 47,000–50,000 years).</li>
+      <li>Encyclopaedia Britannica, “Pinjarra Massacre” (death-toll range 15 to more than 80).</li>
+      <li>Government House Western Australia, Governor's apology for the 1834 Pinjarra Massacre (2025).</li>
+      <li>State Library of Western Australia, “Bauxite” (Mining and Energy Western Australia exhibition).</li>
+      <li>Environmental Protection Authority (WA), Assessment 2385 — Bauxite mining on the Darling Range and Pinjarra Alumina Refinery Revised Proposal (2025).</li>
+      <li>Biodiversity Council, submission on the Pinjarra Alumina and bauxite mining proposals (21 August 2025).</li>
+      <li>BirdLife Australia, “Baudin's or Bauxite? We Can't Have Both” (2025).</li>
+    </ul>
+    <h3>Linked cases by the same author</h3>
+    <ul class="plain">
+      <li><a href="https://robmac10.github.io/first-steps-cold-case/" target="_blank" rel="noopener">First Steps — Deep Time and First Arrival</a></li>
+      <li><a href="https://robmac10.github.io/hartog-plate-case/" target="_blank" rel="noopener">Hartog's Plate, 1616</a></li>
+      <li><a href="https://robmac10.github.io/the-frontier/" target="_blank" rel="noopener">The Frontier</a> — Robin's Frontier app, for the wider frontier story.</li>
+    </ul>
+    <p class="small">Reopen the Record: Australian Histories — by Robin McKean.</p>
+  </section>
+</div>
+<script>
+(function(){
+  var easyBtn=document.getElementById('easyBtn');
+  easyBtn.addEventListener('click',function(){
+    var on=document.documentElement.classList.toggle('easy');
+    easyBtn.setAttribute('aria-pressed', on?'true':'false');
+    easyBtn.textContent= on?'Turn off':'Turn on';
+  });
+  // Timeline: tap to hold place
+  var items=document.querySelectorAll('#timeline li');
+  items.forEach(function(li){
+    var btn=li.querySelector('button');
+    btn.addEventListener('click',function(){
+      items.forEach(function(x){x.classList.remove('active');});
+      li.classList.add('active');
+    });
+  });
+  // My finding: circle one (in-memory only for this reading session)
+  var findingBtns=document.querySelectorAll('#findingList button');
+  var status=document.getElementById('findingStatus');
+  findingBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      findingBtns.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      b.setAttribute('aria-pressed','true');
+      status.textContent='Your finding: '+b.textContent.trim();
+    });
+  });
+  // Notes are held in this browser tab only while reading — nothing is sent anywhere.
+  // (In-memory state only; no storage is used.)
+  var notes={};
+  document.querySelectorAll('textarea').forEach(function(t){
+    t.addEventListener('input',function(){ notes[t.id]=t.value; });
+  });
+})();
+</script>
+</body>
+</html>
