@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>The Queenslander articles, 1880</title>
+<style>
+:root{
+  --parchment:#f6ead0; --parchment2:#efe0bc; --paper:#fffaf0; --ink:#2b2118; --muted:#6b5d4f;
+  --green:#1f6b3a; --green-bg:#e3f0e3; --green-border:#7fb08a;
+  --amber:#8a5a00; --amber-bg:#fdf0d0; --amber-border:#d9a441;
+  --accent:#7a3b1e; --line:#d8c49a; --card:#fffdf7;
+  --radius:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --parchment:#221c14; --parchment2:#2a2318; --paper:#2e271c; --ink:#f3e9d2; --muted:#c9b99a; --green-bg:#1e3524; --amber-bg:#3a2e12; --card:#2e271c; --line:#5a4a2e; }
+}
+*{box-sizing:border-box}
+html{font-size:17px}
+html.easy{font-size:20px}
+body{margin:0;background:var(--parchment);color:var(--ink);font-family: Georgia, "Times New Roman", serif;line-height:1.65}
+a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:20px 18px 48px}
+.series{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 6px}
+h1{font-size:2rem;line-height:1.2;margin:0 0 10px}
+.sub{font-size:1.05rem;color:var(--muted);margin:0 0 18px;max-width:42em}
+.age{display:inline-block;font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:.85rem;font-weight:700;letter-spacing:.04em;background:var(--paper);border:2px solid var(--accent);color:var(--accent);padding:4px 12px;border-radius:999px;margin:0 0 12px}
+h2{font-size:1.45rem;line-height:1.25;margin:0 0 12px;border-bottom:2px solid var(--line);padding-bottom:8px}
+h3{font-size:1.1rem;margin:18px 0 6px}
+p,li{font-size:1rem}
+.topbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px;margin-bottom:18px}
+.toggle{display:flex;align-items:center;gap:10px;font-family:system-ui,sans-serif;font-size:.95rem}
+.toggle button{min-height:44px;min-width:44px;padding:8px 16px;border-radius:999px;border:2px solid var(--accent);background:var(--accent);color:#fff;font-weight:700;cursor:pointer;font-size:.95rem}
+.toggle button[aria-pressed="true"]{background:var(--paper);color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 20px 8px;margin-bottom:18px}
+.notebook{background:#fff8e6;border:1px dashed #b89a5a;border-radius:10px;padding:18px}
+.badge{display:inline-block;font-family:system-ui,sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--amber-bg);border:1px solid var(--amber-border);color:var(--amber);padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.notebook p{font-style:italic}
+.notebook p:last-child{font-style:normal;font-weight:700;text-align:right;font-size:1.2rem}
+.timeline{list-style:none;margin:14px 0 16px;padding:0}
+.timeline li{margin:0}
+.timeline button{width:100%;text-align:left;display:flex;gap:14px;align-items:flex-start;background:transparent;border:0;border-left:3px solid var(--line);padding:12px 12px 12px 16px;cursor:pointer;color:var(--ink);font-family:inherit;font-size:1rem;line-height:1.5;min-height:44px}
+.timeline button:hover,.timeline button:focus-visible{background:var(--paper)}
+.timeline li.active button{border-left-color:var(--accent);background:var(--paper)}
+.tdate{flex:0 0 148px;font-weight:700;color:var(--accent)}
+@media(max-width:560px){.timeline button{flex-direction:column;gap:2px}.tdate{flex:none} h1{font-size:1.7rem}}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:12px}
+@media(max-width:640px){.cols{grid-template-columns:1fr}}
+.box{border-radius:10px;padding:14px 16px 6px}
+.box.green{background:var(--green-bg);border:1px solid var(--green-border)}
+.box.amber{background:var(--amber-bg);border:1px solid var(--amber-border)}
+.box h3{margin-top:0}
+.box.green h3{color:var(--green)} .box.amber h3{color:var(--amber)}
+.box ul{padding-left:20px;margin:0 0 10px} .box li{margin-bottom:8px}
+.amber-mark{display:inline-block;width:10px;height:10px;border-radius:50%;background:#d9a441;border:1px solid #8a5a00;vertical-align:middle;margin-right:6px}
+.witness{display:grid;grid-template-columns:110px 1fr;gap:18px;margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.witness:last-child{border-bottom:0}
+@media(max-width:560px){.witness{grid-template-columns:1fr}.silhouette{margin:0 auto}}
+.silhouette{width:110px;height:140px}
+.q{font-weight:700;margin:12px 0 2px}
+.cite{font-size:.92rem;color:var(--muted);border-left:3px solid var(--line);padding-left:12px;margin:12px 0}
+blockquote{margin:10px 0;padding:12px 16px;background:var(--paper);border:1px solid var(--line);border-radius:8px;font-style:italic}
+.finding{list-style:none;padding:0;margin:0 0 14px}
+.finding li{margin-bottom:10px}
+.finding button{width:100%;text-align:left;padding:14px 16px 14px 48px;position:relative;background:var(--paper);border:2px solid var(--line);border-radius:999px;cursor:pointer;font-family:inherit;font-size:1rem;color:var(--ink);min-height:52px;line-height:1.45}
+.finding button::before{content:"";position:absolute;left:14px;top:50%;transform:translateY(-50%);width:20px;height:20px;border-radius:50%;border:2px solid var(--muted);background:transparent}
+.finding button[aria-pressed="true"]{border-color:var(--accent);font-weight:700}
+.finding button[aria-pressed="true"]::before{background:var(--accent);border-color:var(--accent);box-shadow:inset 0 0 0 4px var(--paper)}
+label.notes-label{display:block;font-weight:700;margin:16px 0 6px}
+textarea{width:100%;min-height:96px;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font-family:inherit;font-size:1rem;line-height:1.5;resize:vertical}
+.sleuth{margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.sleuth:last-child{border-bottom:0}
+.sleuth p.qtext{font-weight:700;margin:0 0 4px}
+.small{font-size:.9rem;color:var(--muted)}
+ul.plain{padding-left:20px} ul.plain li{margin-bottom:8px}
+.links-box{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.box.then{background:var(--paper);border:1px solid var(--line)}
+.box.now{background:var(--amber-bg);border:1px solid var(--amber-border)}
+.box.then h3,.box.now h3{color:var(--accent)}
+.box p{margin:0 0 10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="series">Reopen the Record: Australian Histories</p>
+  <h1>What did the Queenslander say about the frontier in 1880, and how did its readers answer?</h1>
+  <p class="age">Readers 12+</p>
+  <p class="sub">The Queenslander articles, 1880. A cold case for readers in Years 7–9, about a Brisbane newspaper, the word “disperse”, and the biggest public argument Queensland had ever had about the frontier.</p>
+
+  <div class="topbar">
+    <span class="small">Reading help</span>
+    <div class="toggle">
+      <span id="easy-label">Easy-read — larger text</span>
+      <button type="button" id="easyBtn" aria-pressed="false" aria-labelledby="easy-label">Turn on</button>
+    </div>
+  </div>
+
+  <div class="links-box">
+    <strong>Two cases that go with this one — read them there, not remade here:</strong>
+    <ul class="plain" style="margin-bottom:4px">
+      <li><a href="https://robmac10.github.io/the-frontier/" target="_blank" rel="noopener">The Frontier</a> — for the wider frontier story, including the Native Police and the 1861 select committee that first asked what “disperse” meant.</li>
+      <li><a href="https://robmac10.github.io/myall-creek-case/" target="_blank" rel="noopener">Myall Creek, 1838</a> — for what happened when a frontier killing did reach a court, and a trial followed.</li>
+    </ul>
+  </div>
+
+  <!-- 1 -->
+  <section class="card" aria-labelledby="h-notebook">
+    <h2 id="h-notebook">A notebook found on the shelf</h2>
+    <div class="notebook">
+      <span class="badge">A constructed notebook · not a historical document</span>
+      <p>On a shelf at home there is a box of photocopies. Nobody remembers who put it together. The pages are soft at the edges, and the print is small.</p>
+      <p>On the front someone has written two dates: 1861 and 1880. And one word, underlined twice: <em>disperse</em>.</p>
+      <p>In 1861 an officer told a parliamentary committee what that word meant. In 1880 a Brisbane newspaper printed it for everyone to read.</p>
+      <p>The paper was the <em>Queenslander</em>, a weekly read all over the bush. On 1 May 1880 it printed an editorial called “The Way We Civilise.” Then the letters started coming in.</p>
+      <p>Some readers agreed with the paper. Some wrote back in anger. One of them signed himself “Never Never,” bush slang for the far outback.</p>
+      <p>This case tries to follow the record, step by step, and to say plainly what is agreed, and what is still not settled.</p>
+      <p>Read</p>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="card" aria-labelledby="h-place">
+    <h2 id="h-place">Place and time</h2>
+    <p>This case is set in <strong>Queensland</strong>. The paper was printed in <strong>Brisbane, on Turrbal and Jagera Country</strong>, and read on the stations right across the colony — from Cooktown and the Palmer River goldfield in the far north to the runs of the south. The frontier it wrote about crossed many Aboriginal Countries.</p>
+    <p>The story runs from 1848, when the Native Police was set up, to the early 1900s, when it was still working. Tap a date to hold your place in the timeline.</p>
+    <ul class="timeline" id="timeline">
+      <li><button type="button"><span class="tdate">1848</span><span>A Native Police force is set up for the northern districts of New South Wales — the country that later becomes Queensland.</span></button></li>
+      <li><button type="button"><span class="tdate">9 May 1861</span><span>Lieutenant Frederick Wheeler gives evidence to a Queensland parliamentary committee. Asked what “dispersing” means, he answers: “Firing at them.”</span></button></li>
+      <li><button type="button"><span class="tdate">17 July 1861</span><span>The committee reports. It says it cannot countenance “indiscriminate slaughter”, and recommends the force carry on.</span></button></li>
+      <li><button type="button"><span class="tdate">1 May 1880</span><span>The Queenslander prints the editorial “The Way We Civilise.”</span></button></li>
+      <li><button type="button"><span class="tdate">15 May 1880</span><span>The Queenslander prints a long letter signed “Never Never”, written at Brisbane on 4 May.</span></button></li>
+      <li><button type="button"><span class="tdate">December 1880</span><span>The articles and letters are collected and printed as a pamphlet in Brisbane: The Way We Civilise; Black and White; The Native Police.</span></button></li>
+      <li><button type="button"><span class="tdate">Early 1900s</span><span>The Native Police is still working in the north of Queensland.</span></button></li>
+    </ul>
+  </section>
+
+  <!-- 3 -->
+  <section class="card" aria-labelledby="h-agreed">
+    <h2 id="h-agreed">What is agreed</h2>
+    <p class="small">Content warning: this case is about killings on the Queensland frontier and the words people used to talk about them. Quotations are kept short.</p>
+    <div class="cols">
+      <div class="box green">
+        <h3>✓ Agreed</h3>
+        <ul>
+          <li>The <em>Queenslander</em> was the weekly companion to the <em>Brisbane Courier</em>, and was read widely in the bush.</li>
+          <li>In 1880 the man running it day to day was Carl Feilberg, a Danish-born journalist who had edited the <em>Cooktown Courier</em> in the far north a few years before.</li>
+          <li>On 1 May 1880 the paper printed an editorial called “The Way We Civilise.” It said the Native Police had been sent to “disperse” Aboriginal people, and that “disperse” had become bush slang for “wholesale massacre”.</li>
+          <li>The same editorial said a true record of the Native Police “would shame us before our fellow-countrymen in every part of the British Empire”.</li>
+          <li>Two weeks later the paper printed a long letter signed “Never Never”, written at Brisbane on 4 May and printed on 15 May 1880. The writer defended the pioneers who protected their property “by the strong hand”, and admitted “deeds of blood curdling atrocity” by white men, which he put down to “the few”.</li>
+          <li>The paper answered the letter, calling it “valuable”, because it proved “the accuracy of the description we gave”.</li>
+          <li>Over the next months the <em>Queenslander</em> kept going, with more articles and more letters on both sides. It argued for a properly run white police force that would protect Aboriginal people as well as punish them.</li>
+          <li>Later in 1880 the articles and letters were collected and printed as a pamphlet in Brisbane: <em>The Way We Civilise; Black and White; The Native Police</em>.</li>
+          <li>The editorials started the biggest public argument Queensland had ever had about the frontier, and two long debates in parliament. But no inquiry was held, no policy changed, and the Native Police carried on into the early 1900s.</li>
+          <li>Nineteen years earlier, in 1861, Lieutenant Frederick Wheeler had told a Queensland parliamentary committee that “dispersing” meant “firing at them”.</li>
+        </ul>
+      </div>
+      <div class="box amber">
+        <h3>Disputed / not settled</h3>
+        <ul>
+          <li><span class="amber-mark" aria-hidden="true"></span><strong>Did the editorial change anything on the ground?</strong> That would need different records. The papers in this file cannot settle it.</li>
+          <li><span class="amber-mark" aria-hidden="true"></span><strong>Who was “Never Never”?</strong> His real name was not printed, and it cannot be checked from the letter alone.</li>
+          <li><span class="amber-mark" aria-hidden="true"></span><strong>How many people were killed by the Native Police over its whole life?</strong> Officers were not asked to report each dispersal in detail, so no count was made.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section class="card" aria-labelledby="h-witnesses">
+    <h2 id="h-witnesses">Three witnesses</h2>
+    <p>Each witness is asked the same three questions: <strong>What did they say they saw? · Could they really have seen it? · Why might they say it?</strong> The figures below are plain silhouettes — they are not likenesses.</p>
+    <p>A note on the language of the records: the articles and letters use “the blacks”, “savage” and worse. Short passages only are quoted here.</p>
+
+    <article class="witness">
+      <svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette of a newspaper editor, not a likeness of Carl Feilberg"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#3a2e20"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#3a2e20"/><path d="M30 28h50l-6-12H36z" fill="#3a2e20"/><rect x="72" y="96" width="3" height="30" fill="#3a2e20"/></svg>
+      <div>
+        <h3>Witness 1 — Carl Feilberg, editor of the Queenslander, 1 May 1880</h3>
+        <p>His editorial, “The Way We Civilise”, told the paper’s own readers what was happening on the frontier:</p>
+        <blockquote>“… the native police have been sent to ‘disperse’ them. What disperse means is well enough known. The word has been adopted into bush slang as a convenient euphuism for wholesale massacre.”</blockquote>
+        <blockquote>“Evidently settlement must be delayed until the work of extermination is complete — a consummation of which there is no present prospect — or until some more rational and humane method of dealing with the blacks is adopted.”</blockquote>
+        <p class="q">What did they say they saw?</p>
+        <p>That the frontier was being cleared by killing, and that everybody in the colony knew what the word “disperse” meant.</p>
+        <p class="q">Could they really have seen it?</p>
+        <p>Feilberg had worked in Cooktown and read letters from all over the colony. He was in a better spot than most to know, but he was not at the camps.</p>
+        <p class="q">Why might they say it?</p>
+        <p>Plenty of reasons, including real anger. A paper also sells by stirring people up. Neither of those things makes it wrong.</p>
+        <p class="cite">Citation: <em>The Queenslander</em>, Brisbane, 1 May 1880, editorial “The Way We Civilise”, as reprinted in <em>The Way We Civilise; Black and White; The Native Police</em> (Brisbane: G. and J. Black, 1880). Checked against the Wikisource transcription of that pamphlet, not the newspaper page. “Euphuism” is the paper’s spelling.</p>
+      </div>
+    </article>
+
+    <article class="witness">
+      <svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette of a bushman, not a likeness of the letter writer Never Never"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#4a3520"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#4a3520"/><path d="M28 30h54l-8-14H36z" fill="#4a3520"/></svg>
+      <div>
+        <h3>Witness 2 — “Never Never”, letter writer, printed 15 May 1880</h3>
+        <p>His letter, “White versus Black”, was written at Brisbane on 4 May and printed on 15 May 1880. He wrote as a bushman, “in common with other bushmen”:</p>
+        <blockquote>“As I said before, I am not writing this in defence of our Black Police system, but I am writing against a sweeping vilification of all white pioneers who find it necessary to preserve their property by the strong hand.”</blockquote>
+        <blockquote>“I, in common with other bushmen, am regretfully compelled to admit that deeds of blood curdling atrocity have been committed by white men … and my object in writing is to condemn the wholesale slander of the whole white race in the colony for the acts of the few.”</blockquote>
+        <p class="q">What did they say they saw?</p>
+        <p>That the pioneers were being unfairly blamed, and that desk-bound critics did not understand the frontier — while admitting that atrocities had been committed.</p>
+        <p class="q">Could they really have seen it?</p>
+        <p>He writes as a bushman who had lived it, though his letter is dated from Brisbane. We cannot check who he was.</p>
+        <p class="q">Why might they say it?</p>
+        <p>He was defending himself and his neighbours. He was also, without meaning to, confirming much of what the paper said.</p>
+        <p class="cite">Citation: Letter signed “Never Never”, <em>The Queenslander</em>, 15 May 1880, as reprinted in <em>The Way We Civilise; Black and White; The Native Police</em> (Brisbane: G. and J. Black, 1880). Checked against the Wikisource transcription of the pamphlet. Signed “Never Never”, written at Brisbane on 4 May and printed on 15 May 1880. The writer’s real name was not printed.</p>
+      </div>
+    </article>
+
+    <article class="witness">
+      <svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette of a mounted police officer, not a likeness of Lieutenant Frederick Wheeler"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#2e3a2e"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#2e3a2e"/><path d="M28 30h54v6H28z" fill="#2e3a2e"/><rect x="78" y="70" width="4" height="52" fill="#2e3a2e"/></svg>
+      <div>
+        <h3>Witness 3 — Lieutenant Frederick Wheeler, Native Mounted Police, 9 May 1861</h3>
+        <p>Nineteen years before the editorial, Wheeler sat before a Queensland parliamentary committee and was asked a plain question:</p>
+        <blockquote>“34. What was the nature of those orders? — I told them to surround that camp of Telemon blacks, and to disperse them. 35. What do you mean by dispersing? — Firing at them.”</blockquote>
+        <p class="q">What did they say they saw?</p>
+        <p>That “dispersing” meant firing at people, and that dispersing large gatherings was a general order of the force.</p>
+        <p class="q">Could they really have seen it?</p>
+        <p>He gave the orders. But he admitted he was not with the troopers for about half an hour, so he could not have seen everything they did. He also told the committee that “there were only two blacks shot”.</p>
+        <p class="q">Why might they say it?</p>
+        <p>He was the man whose conduct was being looked at. He had reason to keep the number low. He also seems to have thought he had done nothing wrong — he had followed a general order.</p>
+        <p class="cite">Citation: Report from the Select Committee on the Native Police, Queensland Legislative Assembly, 17 July 1861; Lieutenant Frederick Wheeler’s evidence, 9 May 1861 (questions 34, 35 and 40).</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- 5 -->
+  <section class="card" aria-labelledby="h-finding">
+    <h2 id="h-finding">My finding</h2>
+    <p>Circle one — tap the finding you think the evidence supports best. You can change your mind.</p>
+    <ul class="finding" id="findingList">
+      <li><button type="button" aria-pressed="false">The paper told the truth about “disperse”, and its own readers knew it — “Never Never” admitted as much himself</button></li>
+      <li><button type="button" aria-pressed="false">The paper was right about the word but wrong to blame all pioneers — “Never Never” had a point about the few and the many</button></li>
+      <li><button type="button" aria-pressed="false">The paper changed the argument but not the policy, so it changed nothing that mattered on the ground</button></li>
+      <li><button type="button" aria-pressed="false">Several of these together</button></li>
+      <li><button type="button" aria-pressed="false">We can’t know. The records leave too much out to settle it</button></li>
+    </ul>
+    <p class="small" id="findingStatus" aria-live="polite"></p>
+
+    <label class="notes-label" for="note-evidence">The one piece of evidence that most changed my mind</label>
+    <p class="small" style="margin:0 0 6px">Your notes — kept in this browser while you read.</p>
+    <textarea id="note-evidence" placeholder="Write your notes here…"></textarea>
+
+    <label class="notes-label" for="note-unknown">What I still can't know</label>
+    <p class="small" style="margin:0 0 6px">Your notes — kept in this browser while you read.</p>
+    <textarea id="note-unknown" placeholder="Write your notes here…"></textarea>
+  </section>
+
+  <!-- 6 -->
+  <section class="card" aria-labelledby="h-matters">
+    <h2 id="h-matters">Why it still matters</h2>
+    <p>The pamphlet is one of the plainest things a colonial newspaper ever printed about its own frontier — and it came from a paper that was read on the stations themselves. In 1880 a mainstream newspaper used the word “extermination” about its own colony and asked its readers to choose another way. Some readers wrote back to say it had to be done. People sometimes say “they didn’t know any better back then.” After reading this file, that is a hard thing to say. The argument in the <em>Queenslander</em> was in public, in print, in 1880 — and the Native Police carried on anyway. That is where the first part of this book ends: with a newspaper asking for another way.</p>
+  </section>
+
+  <!-- 7 -->
+  <section class="card" aria-labelledby="h-sleuths">
+    <h2 id="h-sleuths">Super Sleuths</h2>
+    <p>Six questions to investigate. There are no set answers here — use the evidence in this case, and write what you find.</p>
+
+    <div class="sleuth"><p class="qtext">1. The editorial says “disperse” was bush slang for “wholesale massacre” — what does it mean that a newspaper had to explain its own colony’s slang to its readers?</p><label class="notes-label" for="s1">Your notes</label><textarea id="s1" placeholder="Write your notes here…"></textarea></div>
+    <div class="sleuth"><p class="qtext">2. “Never Never” admits “deeds of blood curdling atrocity” but calls them “the acts of the few” — does admitting something and excusing it amount to the same thing?</p><label class="notes-label" for="s2">Your notes</label><textarea id="s2" placeholder="Write your notes here…"></textarea></div>
+    <div class="sleuth"><p class="qtext">3. Feilberg was in Brisbane, not at the camps — how much can an editor in a city know about the frontier?</p><label class="notes-label" for="s3">Your notes</label><textarea id="s3" placeholder="Write your notes here…"></textarea></div>
+    <div class="sleuth"><p class="qtext">4. Wheeler said “firing at them” in 1861. The Queenslander said the same thing in 1880. Why did it take nineteen years for a newspaper to say it in public?</p><label class="notes-label" for="s4">Your notes</label><textarea id="s4" placeholder="Write your notes here…"></textarea></div>
+    <div class="sleuth"><p class="qtext">5. The editorials started two long debates in parliament, but no inquiry and no policy change. What does it take for words in a paper to change what a government does?</p><label class="notes-label" for="s5">Your notes</label><textarea id="s5" placeholder="Write your notes here…"></textarea></div>
+    <div class="sleuth"><p class="qtext">6. What is missing from all three witnesses — whose voice is not in the papers at all, and where would you look for it?</p><label class="notes-label" for="s6">Your notes</label><textarea id="s6" placeholder="Write your notes here…"></textarea></div>
+  </section>
+
+  <!-- 8 -->
+  <section class="card" aria-labelledby="h-teacher">
+    <h2 id="h-teacher">Teacher notes</h2>
+    <h3>Age guidance</h3>
+    <p>Readers 12+</p>
+    <h3>Australian Curriculum v9</h3>
+    <p><strong>Year 9</strong> — frontier conflict and the making of the nation (suggested codes AC9HH9K03, AC9HH9K01). Skills: AC9HH9S03 (origin, content, purpose and context of sources), AC9HH9S04 (usefulness and reliability of sources as evidence) and AC9HH9S05 (cause and effect, continuity and change).<br>
+    Teachers should check codes against their current v9 release.</p>
+    <h3>Country, and care</h3>
+    <p>This case is set in Queensland. The paper was printed in Brisbane, on Turrbal and Jagera Country, and the frontier it wrote about crossed many Aboriginal Countries across the colony. It does not retell Indigenous oral accounts; follow the AIATSIS Code of Ethics (2020) and local community protocols before adding community voices. No personal names are used for Aboriginal people who have died. The Aboriginal people killed on the frontier are not named on the student pages. Keep the deceased-persons advisory on the student pages.</p>
+    <h3>Source conflicts, flagged</h3>
+    <ul class="plain">
+      <li>The “Never Never” letter was written at Brisbane on 4 May and printed on 15 May 1880. The pamphlet prints the letter with the 15 May date; the 4 May date is the dateline of the letter itself.</li>
+      <li>The Trove newspaper article numbers for the <em>Queenslander</em> pages themselves (the editorial of 1 May 1880 and the letters that followed) have not yet been found. The pamphlet reprint is the source this file actually uses, and it is cited as such.</li>
+      <li>Whether the editorial changed anything on the ground is not settled by the papers in this file.</li>
+    </ul>
+    <p>This case was built from published colonial and archaeological sources only, and no consultation has taken place.</p>
+  </section>
+
+  <!-- 9 -->
+  <section class="card" aria-labelledby="h-sources">
+    <h2 id="h-sources">Sources</h2>
+    <ul class="plain">
+      <li><em>The Way We Civilise; Black and White; The Native Police: A Series of Articles and Letters Reprinted from the “Queenslander”</em> (Brisbane: G. and J. Black, Edward Street, December 1880), 57 pages. Digitised by the National Library of Australia (Trove Books, nla.obj-52760287) and transcribed on Wikisource.</li>
+      <li><em>The Queenslander</em>, Brisbane, 1 May 1880, editorial “The Way We Civilise.”</li>
+      <li>Letter signed “Never Never”, <em>The Queenslander</em>, 15 May 1880.</li>
+      <li>Report from the Select Committee on the Native Police, Queensland Legislative Assembly, 17 July 1861; Lieutenant Frederick Wheeler’s evidence, 9 May 1861.</li>
+      <li>Robin McKean, <em>Fight and Federate</em> (Reopen the Record, Book Two), chapter “The Queenslander articles, 1880”.</li>
+    </ul>
+    <h3>Linked cases by the same author</h3>
+    <ul class="plain">
+      <li><a href="https://robmac10.github.io/the-frontier/" target="_blank" rel="noopener">The Frontier</a></li>
+      <li><a href="https://robmac10.github.io/myall-creek-case/" target="_blank" rel="noopener">Myall Creek, 1838</a></li>
+      <li><a href="https://robmac10.github.io/federation-case/" target="_blank" rel="noopener">Federation</a></li>
+    </ul>
+    <p class="small">Reopen the Record: Australian Histories — by Robin McKean.</p>
+  </section>
+</div>
+<script>
+(function(){
+  var easyBtn=document.getElementById('easyBtn');
+  easyBtn.addEventListener('click',function(){
+    var on=document.documentElement.classList.toggle('easy');
+    easyBtn.setAttribute('aria-pressed', on?'true':'false');
+    easyBtn.textContent= on?'Turn off':'Turn on';
+  });
+  // Timeline: tap to hold place
+  var items=document.querySelectorAll('#timeline li');
+  items.forEach(function(li){
+    var btn=li.querySelector('button');
+    btn.addEventListener('click',function(){
+      items.forEach(function(x){x.classList.remove('active');});
+      li.classList.add('active');
+    });
+  });
+  // My finding: circle one (in-memory only for this reading session)
+  var findingBtns=document.querySelectorAll('#findingList button');
+  var status=document.getElementById('findingStatus');
+  findingBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      findingBtns.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      b.setAttribute('aria-pressed','true');
+      status.textContent='Your finding: '+b.textContent.trim();
+    });
+  });
+  // Notes are held in this browser tab only while reading — nothing is sent anywhere.
+  // (In-memory state only; no storage is used.)
+  var notes={};
+  document.querySelectorAll('textarea').forEach(function(t){
+    t.addEventListener('input',function(){ notes[t.id]=t.value; });
+  });
+})();
+</script>
+</body>
+</html>
