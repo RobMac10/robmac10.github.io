@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>The 2023 Voice referendum</title>
+<style>
+:root{
+  --parchment:#f6ead0; --parchment2:#efe0bc; --paper:#fffaf0; --ink:#2b2118; --muted:#6b5d4f;
+  --green:#1f6b3a; --green-bg:#e3f0e3; --green-border:#7fb08a;
+  --amber:#8a5a00; --amber-bg:#fdf0d0; --amber-border:#d9a441;
+  --accent:#7a3b1e; --line:#d8c49a; --card:#fffdf7;
+  --radius:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --parchment:#221c14; --parchment2:#2a2318; --paper:#2e271c; --ink:#f3e9d2; --muted:#c9b99a; --green-bg:#1e3524; --amber-bg:#3a2e12; --card:#2e271c; --line:#5a4a2e; }
+}
+*{box-sizing:border-box}
+html{font-size:17px}
+html.easy{font-size:20px}
+body{margin:0;background:var(--parchment);color:var(--ink);font-family: Georgia, "Times New Roman", serif;line-height:1.65}
+a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:20px 18px 48px}
+.series{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 6px}
+h1{font-size:2rem;line-height:1.2;margin:0 0 10px}
+.sub{font-size:1.05rem;color:var(--muted);margin:0 0 18px;max-width:42em}
+.age{display:inline-block;font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:.85rem;font-weight:700;letter-spacing:.04em;background:var(--paper);border:2px solid var(--accent);color:var(--accent);padding:4px 12px;border-radius:999px;margin:0 0 12px}
+h2{font-size:1.45rem;line-height:1.25;margin:0 0 12px;border-bottom:2px solid var(--line);padding-bottom:8px}
+h3{font-size:1.1rem;margin:18px 0 6px}
+p,li{font-size:1rem}
+.topbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px;margin-bottom:18px}
+.toggle{display:flex;align-items:center;gap:10px;font-family:system-ui,sans-serif;font-size:.95rem}
+.toggle button{min-height:44px;min-width:44px;padding:8px 16px;border-radius:999px;border:2px solid var(--accent);background:var(--accent);color:#fff;font-weight:700;cursor:pointer;font-size:.95rem}
+.toggle button[aria-pressed="true"]{background:var(--paper);color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 20px 8px;margin-bottom:18px}
+.notebook{background:#fff8e6;border:1px dashed #b89a5a;border-radius:10px;padding:18px}
+.badge{display:inline-block;font-family:system-ui,sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--amber-bg);border:1px solid var(--amber-border);color:var(--amber);padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.notebook p{font-style:italic}
+.notebook p:last-child{font-style:normal;font-weight:700;text-align:right;font-size:1.2rem}
+.timeline{list-style:none;margin:14px 0 16px;padding:0}
+.timeline li{margin:0}
+.timeline button{width:100%;text-align:left;display:flex;gap:14px;align-items:flex-start;background:transparent;border:0;border-left:3px solid var(--line);padding:12px 12px 12px 16px;cursor:pointer;color:var(--ink);font-family:inherit;font-size:1rem;line-height:1.5;min-height:44px}
+.timeline button:hover,.timeline button:focus-visible{background:var(--paper)}
+.timeline li.active button{border-left-color:var(--accent);background:var(--paper)}
+.tdate{flex:0 0 148px;font-weight:700;color:var(--accent)}
+@media(max-width:560px){.timeline button{flex-direction:column;gap:2px}.tdate{flex:none} h1{font-size:1.7rem}}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:12px}
+@media(max-width:640px){.cols{grid-template-columns:1fr}}
+.box{border-radius:10px;padding:14px 16px 6px}
+.box.green{background:var(--green-bg);border:1px solid var(--green-border)}
+.box.amber{background:var(--amber-bg);border:1px solid var(--amber-border)}
+.box h3{margin-top:0}
+.box.green h3{color:var(--green)} .box.amber h3{color:var(--amber)}
+.box ul{padding-left:20px;margin:0 0 10px} .box li{margin-bottom:8px}
+.amber-mark{display:inline-block;width:10px;height:10px;border-radius:50%;background:#d9a441;border:1px solid #8a5a00;vertical-align:middle;margin-right:6px}
+.witness{display:grid;grid-template-columns:110px 1fr;gap:18px;margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.witness:last-child{border-bottom:0}
+@media(max-width:560px){.witness{grid-template-columns:1fr}.silhouette{margin:0 auto}}
+.silhouette{width:110px;height:140px}
+.q{font-weight:700;margin:12px 0 2px}
+.cite{font-size:.92rem;color:var(--muted);border-left:3px solid var(--line);padding-left:12px;margin:12px 0}
+blockquote{margin:10px 0;padding:12px 16px;background:var(--paper);border:1px solid var(--line);border-radius:8px;font-style:italic}
+.finding{list-style:none;padding:0;margin:0 0 14px}
+.finding li{margin-bottom:10px}
+.finding button{width:100%;text-align:left;padding:14px 16px 14px 48px;position:relative;background:var(--paper);border:2px solid var(--line);border-radius:999px;cursor:pointer;font-family:inherit;font-size:1rem;color:var(--ink);min-height:52px;line-height:1.45}
+.finding button::before{content:"";position:absolute;left:14px;top:50%;transform:translateY(-50%);width:20px;height:20px;border-radius:50%;border:2px solid var(--muted);background:transparent}
+.finding button[aria-pressed="true"]{border-color:var(--accent);font-weight:700}
+.finding button[aria-pressed="true"]::before{background:var(--accent);border-color:var(--accent);box-shadow:inset 0 0 0 4px var(--paper)}
+label.notes-label{display:block;font-weight:700;margin:16px 0 6px}
+textarea{width:100%;min-height:96px;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font-family:inherit;font-size:1rem;line-height:1.5;resize:vertical}
+.sleuth{margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.sleuth:last-child{border-bottom:0}
+.sleuth p.qtext{font-weight:700;margin:0 0 4px}
+.small{font-size:.9rem;color:var(--muted)}
+ul.plain{padding-left:20px} ul.plain li{margin-bottom:8px}
+.links-box{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.box.then{background:var(--paper);border:1px solid var(--line)}
+.box.now{background:var(--amber-bg);border:1px solid var(--amber-border)}
+.box.then h3,.box.now h3{color:var(--accent)}
+.box p{margin:0 0 10px}
+table.res{width:100%;border-collapse:collapse;font-size:.92rem;margin:0 0 12px}
+table.res th,table.res td{border:1px solid var(--line);padding:6px 8px;text-align:right}
+table.res th:first-child,table.res td:first-child{text-align:left}
+table.res caption{text-align:left;font-weight:700;margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="series">Reopen the Record: Australian Histories</p>
+<h1>What was the Voice, and why did the vote go the way it did?</h1><p class="age">Readers 12+</p><p class="sub">The 2023 Voice referendum. A cold case for readers in Years 9–10, about two official cases, printed without amendment, and a national No in every state.</p>
+<div class="topbar"><span class="small">Reading help</span><div class="toggle">
+<span id="easy-label">Easy-read — larger text</span>
+<button type="button" id="easyBtn" aria-pressed="false" aria-labelledby="easy-label">Turn on</button></div></div>
+<div class="links-box"><strong>Two cases that go with this one — read them there, not remade here:</strong>
+<ul class="plain" style="margin-bottom:4px"><li><a href="https://robmac10.github.io/1967-referendum-case/" target="_blank" rel="noopener">The 1967 referendum</a> — for the last time Australians changed the Constitution on Aboriginal and Torres Strait Islander peoples — and what that vote did and did not do.</li><li><a href="https://robmac10.github.io/mabo-case/" target="_blank" rel="noopener">Mabo, 1982–1992</a> — for native title, and what the courts — not a referendum — decided about land.</li></ul></div>
+<!-- 1 --><section class="card" aria-labelledby="h-notebook"><h2 id="h-notebook">A notebook found on the shelf</h2>
+<div class="notebook"><span class="badge">A constructed notebook · not a historical document</span><p>On a shelf at home there is a pamphlet, kept flat between two sheets of card. Nobody remembers who kept it. The pages are soft at the edges, and the print is small.</p><p>On the front someone has written one date: 14 October 2023. And two words, underlined twice: <em>Yes</em> and <em>No</em>.</p><p>The pamphlet prints both official cases, without amendment, side by side. One case spoke of recognition, listening and better results. The other spoke of risk, unknown detail, division and permanence.</p><p>This case tries to follow the record, step by step, and to say plainly what is agreed, and what is still not settled. It does not pick a side.</p><p>Read</p></div></section><!-- 2 --><section class="card" aria-labelledby="h-place"><h2 id="h-place">Place and time</h2>
+<p>This case is set across <strong>Australia</strong>, at ballot boxes in every state and territory on 14 October 2023. For a constitutional referendum to pass, there must be a national majority of formal votes, and a majority of formal votes in a majority of the states — at least four of the six. Votes in the territories count in the national total. They do not count toward the majority of states. No single Aboriginal Country is named in this chapter; the proposal was about the Constitution itself.</p><p>The story runs as below. Tap a date to hold your place in the timeline.</p>
+<ul class="timeline" id="timeline"><li><button type="button"><span class="tdate">11 September 2023</span><span>The writ is issued.</span></button></li><li><button type="button"><span class="tdate">14 October 2023</span><span>Polling day. Australians vote on the proposed law to establish an Aboriginal and Torres Strait Islander Voice.</span></button></li><li><button type="button"><span class="tdate">6 November 2023</span><span>The writ is returned. The AEC advises this is “the formal confirmation of the result.” A second, “fresh scrutiny” was required “to achieve mathematical certainty of the result nationally, as well as in all six states.”</span></button></li></ul></section><!-- 3 --><section class="card" aria-labelledby="h-agreed"><h2 id="h-agreed">What is agreed</h2><p>The official pamphlet printed the proposed law in these words — the 29-word question as it appeared on the ballot paper:</p>
+<blockquote>“A Proposed Law: To alter the Constitution to recognise the First Peoples of Australia by establishing an Aboriginal and Torres Strait Islander Voice. Do you approve this proposed alteration?”</blockquote>
+<p>The same pamphlet set out the text that would have been inserted in the Constitution, as a new Chapter IX, including a new section 129, in full:</p>
+<blockquote>“Chapter IX — Recognition of Aboriginal and Torres Strait Islander Peoples. 129 Aboriginal and Torres Strait Islander Voice. In recognition of Aboriginal and Torres Strait Islander peoples as the First Peoples of Australia: (i) there shall be a body, to be called the Aboriginal and Torres Strait Islander Voice; (ii) the Aboriginal and Torres Strait Islander Voice may make representations to the Parliament and the Executive Government of the Commonwealth on matters relating to Aboriginal and Torres Strait Islander peoples; (iii) the Parliament shall, subject to this Constitution, have power to make laws with respect to matters relating to the Aboriginal and Torres Strait Islander Voice, including its composition, functions, powers and procedures.”</blockquote>
+<div class="cols"><div class="box green"><h3>✓ Agreed</h3><ul><li>Writ issued 11 September 2023. Polling day 14 October 2023. Writ returned 6 November 2023.</li><li>The AEC published an official Yes or No pamphlet. The Yes case and the No case were each authorised by a majority of the members of Parliament who had voted for or against the proposed law and who wished to forward a case. The AEC printed both cases “without amendment.” Each case was limited to 2,000 words.</li><li>The official Yes case opened: “Vote Yes for a better future for Aboriginal and Torres Strait Islander people and all Australians.” It said: “Vote Yes for unity, hope and to make a positive difference.” It said voting Yes was about recognition, listening and better results — recognition meaning “Recognising Aboriginal and Torres Strait Islander people in our Constitution and paying respect to 65,000 years of culture and tradition.” It described the Voice as “a committee of Aboriginal and Torres Strait Islander people who will give advice to the Parliament and Government on issues that affect their community,” with members “chosen by Aboriginal and Torres Strait Islander people in their local area and serve for a fixed period,” and “Parliament and Government [are] still responsible for laws, programs and funding.”</li><li>The official No case, under the heading “REASONS TO VOTE NO – A SUMMARY,” said: “This Referendum is not simply about ‘recognition’. This Voice proposal goes much further. If passed, it would represent the biggest change to our Constitution in our history. It is legally risky, with unknown consequences. It would be divisive and permanent. If you don’t know, vote no.” Under “UNKNOWN” it said: “No details have been provided on how members of the Voice would be chosen or how it would operate. Australians are being asked to vote first before these details are worked out.” It also said: “This Voice specifically covers all areas of ‘Executive Government’. This means no issue is beyond its reach. The High Court would ultimately determine its powers, not the Parliament.”</li><li>Final national figures: Yes 6,286,894 (39.94%); No 9,452,792 (60.06%). Informal votes: 155,545. Turnout: 89.95% of 17,671,784 people enrolled. No state had a Yes majority. The referendum was not carried, with a majority of states of zero out of six.</li><li><table class="res"><caption>2023 — vote by state and territory</caption><tr><th>Jurisdiction</th><th>Yes</th><th>Yes %</th><th>No</th><th>No %</th></tr>
+<tr><td>New South Wales</td><td>2,058,764</td><td>41.04</td><td>2,957,880</td><td>58.96</td></tr>
+<tr><td>Victoria</td><td>1,846,623</td><td>45.85</td><td>2,180,851</td><td>54.15</td></tr>
+<tr><td>Queensland</td><td>1,010,416</td><td>31.79</td><td>2,167,957</td><td>68.21</td></tr>
+<tr><td>Western Australia</td><td>582,077</td><td>36.73</td><td>1,002,740</td><td>63.27</td></tr>
+<tr><td>South Australia</td><td>417,745</td><td>35.83</td><td>748,318</td><td>64.17</td></tr>
+<tr><td>Tasmania</td><td>152,171</td><td>41.06</td><td>218,425</td><td>58.94</td></tr>
+<tr><td>Northern Territory</td><td>43,076</td><td>39.70</td><td>65,429</td><td>60.30</td></tr>
+<tr><td>Australian Capital Territory</td><td>176,022</td><td>61.29</td><td>111,192</td><td>38.71</td></tr></table>
+The ACT was the only jurisdiction with a Yes majority. The ACT’s Yes majority did not, and could not, supply a seventh “state.” Territory votes count in the national total only.</li><li>The Electoral Commission counts votes. It does not ask voters why they voted, so no official record says why most people voted No. Surveys after the vote give different answers, and that question is not settled.</li></ul></div>
+<div class="box amber"><h3>Disputed / not settled</h3><ul><li><span class="amber-mark" aria-hidden="true"></span><strong>Why did people vote as they did?</strong> The AEC does not record reasons. The ballot paper asked only Yes or No. No official record says why most people voted No.</li><li><span class="amber-mark" aria-hidden="true"></span><strong>Would either official case’s predictions have been borne out?</strong> That is not settled. The result shows how people voted. It does not run the future that was never tested.</li><li><span class="amber-mark" aria-hidden="true"></span><strong>Was the result close in any state?</strong> No state had a Yes majority. Victoria was the closest, with No at 54.15%. Queensland had the largest No share, 68.21%.</li></ul></div></div></section><!-- 4 --><section class="card" aria-labelledby="h-witnesses"><h2 id="h-witnesses">Three witnesses</h2>
+<p>Each witness is asked the same three questions: <strong>What did they say they saw? · Could they really have seen it? · Why might they say it?</strong> The figures below are plain silhouettes — they are not likenesses.</p>
+<p>This case does not pick a side between the first two witnesses. Both official cases are quoted, or neither.</p>
+<article class="witness"><svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette, not a likeness of the official Yes case"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#3a2e20"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#3a2e20"/><path d="M28 30h54v6H28z" fill="#3a2e20"/></svg><div><h3>Witness 1 — The official Yes case</h3><p>Authorised by a majority of the members of Parliament who voted for the proposed law and wished to forward a case; published by the AEC without amendment:</p><blockquote>“Vote Yes for a better future for Aboriginal and Torres Strait Islander people and all Australians.”</blockquote><blockquote>“Vote Yes for unity, hope and to make a positive difference.”</blockquote>
+<p class="q">What did they say they saw?</p><p>That voting Yes was about recognition, listening and better results; that the Voice was a committee that would give advice, with members chosen by Aboriginal and Torres Strait Islander people in their local area for a fixed period, and with Parliament and Government still responsible for laws, programs and funding.</p>
+<p class="q">Could they really have seen it?</p><p>This is an official campaign argument, written before the vote, by parliamentarians who supported the change. It can show what the Yes side officially told voters. It cannot show what would have happened if the change had been carried, and it is not the result.</p>
+<p class="q">Why might they say it?</p><p>They had voted for the proposed law and wished to persuade electors to do the same. Whether those claims would have been borne out is a question this case cannot settle.</p>
+<p class="cite">Citation: “The case for voting Yes,” official pamphlet, beginning at p. 6, Australian Electoral Commission, <em>Your official Yes No referendum pamphlet</em>, 2023. The AEC’s note: “This text has been published without amendment by the Electoral Commissioner.”</p></div></article><article class="witness"><svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette, not a likeness of the official No case"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#2e3a2e"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#2e3a2e"/><path d="M30 28h50l-6-12H36z" fill="#2e3a2e"/></svg><div><h3>Witness 2 — The official No case</h3><p>Authorised by a majority of the members of Parliament who voted against the proposed law and wished to forward a case; published by the AEC without amendment:</p><blockquote>“This Referendum is not simply about ‘recognition’. This Voice proposal goes much further. If passed, it would represent the biggest change to our Constitution in our history. It is legally risky, with unknown consequences. It would be divisive and permanent. If you don’t know, vote no.”</blockquote>
+<p class="q">What did they say they saw?</p><p>That the proposal was “legally risky, with unknown consequences,” and “divisive and permanent”; that Australians were being asked to vote before details were worked out; and that the Voice would cover “all areas of ‘Executive Government’.”</p>
+<p class="q">Could they really have seen it?</p><p>This, too, is an official campaign argument, written before the vote, by parliamentarians who opposed the change. It can show what the No side officially told voters. It cannot show what would have happened if the change had been carried, and it is not the result.</p>
+<p class="q">Why might they say it?</p><p>They had voted against the proposed law and wished to persuade electors to do the same. Whether those warnings would have been borne out is a question this case cannot settle.</p>
+<p class="cite">Citation: “The case for voting No,” official pamphlet, beginning at p. 7, Australian Electoral Commission, <em>Your official Yes No referendum pamphlet</em>, 2023. The AEC’s note is in the same terms: published without amendment.</p></div></article><article class="witness"><svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette, not a likeness of the Australian Electoral Commission"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#4a3520"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#4a3520"/><path d="M28 30h54l-8-14H36z" fill="#4a3520"/></svg><div><h3>Witness 3 — The official result — the Australian Electoral Commission</h3><p>The AEC’s final figures, confirmed when the writ was returned on 6 November 2023:</p>
+<p class="q">What did they say they saw?</p><p>That the final national figures were Yes 6,286,894 (39.94%) and No 9,452,792 (60.06%), with 155,545 informal votes and turnout of 89.95%; that no state had a Yes majority; and that the referendum was not carried.</p>
+<p class="q">Could they really have seen it?</p><p>This is the official count, after the second, “fresh scrutiny.” It can show how the formal vote fell. It cannot show why people voted, and it cannot decide which official case was “right.”</p>
+<p class="q">Why might they say it?</p><p>The AEC’s job was to run the referendum and to declare the result. The media release and the Tally Room are a return of the writ, not a campaign argument.</p>
+<p class="cite">Citation: AEC Tally Room, event 29581, “These results are final”; AEC media release, 6 November 2023; AEC, referendum dates and results.</p></div></article></section><!-- 5 --><section class="card" aria-labelledby="h-finding"><h2 id="h-finding">My finding</h2>
+<p>Circle one — tap the finding you think the evidence supports best. You can change your mind.</p>
+<ul class="finding" id="findingList"><li><button type="button" aria-pressed="false">The official cases told voters plainly, and voters chose No on the proposal as written</button></li><li><button type="button" aria-pressed="false">The result shows how people voted, not why — no single reason can be claimed</button></li><li><button type="button" aria-pressed="false">The Yes case’s hopes and the No case’s warnings were both untested</button></li><li><button type="button" aria-pressed="false">The ACT result shows the country was not of one mind</button></li><li><button type="button" aria-pressed="false">We can’t know why — the AEC counts votes, it does not ask why</button></li></ul><p class="small" id="findingStatus" aria-live="polite"></p>
+<label class="notes-label" for="note-evidence">The one piece of evidence that most changed my mind</label>
+<p class="small" style="margin:0 0 6px">Your notes — kept in this browser while you read.</p>
+<textarea id="note-evidence" placeholder="Write your notes here…"></textarea>
+<label class="notes-label" for="note-unknown">What I still can't know</label>
+<p class="small" style="margin:0 0 6px">Your notes — kept in this browser while you read.</p>
+<textarea id="note-unknown" placeholder="Write your notes here…"></textarea></section><!-- 6 --><section class="card" aria-labelledby="h-matters"><h2 id="h-matters">Why it still matters</h2><p>Voters were given two official cases, printed without amendment, and a proposed change to the Constitution. One case spoke of recognition, listening, and better results. The other spoke of risk, unknown detail, division, and permanence. The official count was No, in every state. The ACT was Yes. The result shows how people voted. It does not run the future that was never tested. People still argue about this vote, and for many it is not a closed matter. That is why this case stays with the pamphlet and the count, and does not pick a side: the finding has to be about what these records can prove.</p></section><!-- 7 --><section class="card" aria-labelledby="h-sleuths"><h2 id="h-sleuths">Super Sleuths</h2>
+<p>Six questions to investigate. There are no set answers here — use the evidence in this case, and write what you find.</p><div class="sleuth"><p class="qtext">1. Read the 29-word question and the proposed section 129 side by side. What does the question itself tell a voter — and what does it leave out?</p><label class="notes-label" for="s1">Your notes</label><textarea id="s1" placeholder="Write your notes here…"></textarea></div><div class="sleuth"><p class="qtext">2. The Yes case said the Voice was “a committee … who will give advice.” The No case said it would cover “all areas of ‘Executive Government’.” Where do the two cases agree, and where do they part?</p><label class="notes-label" for="s2">Your notes</label><textarea id="s2" placeholder="Write your notes here…"></textarea></div><div class="sleuth"><p class="qtext">3. The No case said “If you don’t know, vote no.” Is that an argument about the proposal, or an argument about uncertainty? What is the difference?</p><label class="notes-label" for="s3">Your notes</label><textarea id="s3" placeholder="Write your notes here…"></textarea></div><div class="sleuth"><p class="qtext">4. The ACT voted Yes (61.29%) and Queensland voted No by the largest share (68.21%). What might explain a gap like that — and can the official count tell you?</p><label class="notes-label" for="s4">Your notes</label><textarea id="s4" placeholder="Write your notes here…"></textarea></div><div class="sleuth"><p class="qtext">5. The AEC counts votes. It does not ask voters why they voted. What would you need, besides the count, before you claimed to know why Australia voted No?</p><label class="notes-label" for="s5">Your notes</label><textarea id="s5" placeholder="Write your notes here…"></textarea></div><div class="sleuth"><p class="qtext">6. What is missing from all three witnesses — whose voice is not in the papers at all, and where would you look for it?</p><label class="notes-label" for="s6">Your notes</label><textarea id="s6" placeholder="Write your notes here…"></textarea></div></section><!-- 8 --><section class="card" aria-labelledby="h-teacher"><h2 id="h-teacher">Teacher notes</h2>
+<h3>Age guidance</h3><p>Readers 12+</p>
+<h3>Australian Curriculum v9</h3><p><strong>Year 10 Civics and Citizenship</strong> — referendums and the Constitution (suggested codes AC9HC10K01, AC9HC10K03). <strong>Year 10 History</strong> — rights and freedoms (suggested code AC9HH10K05). Skills: AC9HH10S03 (origin, content, purpose and context of sources) and AC9HH10S04 (usefulness and reliability of sources as evidence).<br>Teachers should check codes against their current v9 release.</p>
+<h3>Country, and care</h3><p>This case is set across Australia. No single Aboriginal Country is named in this chapter. It does not retell Indigenous oral accounts; follow the AIATSIS Code of Ethics (2020) and local community protocols before adding community voices. This is a living debate: the case quotes both official cases, or neither, and does not pick a side. Teachers should keep classroom discussion to the pamphlet wording and the official count.</p>
+<h3>Source conflicts, flagged</h3><ul class="plain"><li>Why people voted as they did is not settled — the AEC does not record reasons.</li><li>Whether either official case’s predictions would have been borne out is not settled; the future was never tested.</li><li>Surveys after the vote give different answers about motives, and are survey findings, not official results.</li></ul>
+<p>This case was built from published colonial and archaeological sources only, and no consultation has taken place.</p></section><!-- 9 --><section class="card" aria-labelledby="h-sources"><h2 id="h-sources">Sources</h2>
+<ul class="plain"><li>Australian Electoral Commission, <em>Your official Yes No referendum pamphlet</em>, 2023 — the proposed law, proposed section 129, and both official cases (aec.gov.au/referendums/files/pamphlet/your-official-yes-no-referendum-pamphlet.pdf).</li><li>“The case for voting Yes,” official pamphlet, beginning at p. 6. The AEC’s note: “This text has been published without amendment by the Electoral Commissioner.”</li><li>“The case for voting No,” official pamphlet, beginning at p. 7. The AEC’s note is in the same terms: published without amendment.</li><li>AEC Tally Room, event 29581, “These results are final”; AEC media release, 6 November 2023; AEC, referendum dates and results.</li><li><em>Constitution Alteration (Aboriginal and Torres Strait Islander Voice) 2023</em> — the proposed law and proposed section 129.</li><li>Robin McKean, <em>Are We There Yet?</em> (Reopen the Record, Book Three), chapter “The 2023 Voice referendum”.</li></ul>
+<h3>Linked cases by the same author</h3><ul class="plain"><li><a href="https://robmac10.github.io/1967-referendum-case/" target="_blank" rel="noopener">The 1967 referendum</a> — for the last time Australians changed the Constitution on Aboriginal and Torres Strait Islander peoples.</li><li><a href="https://robmac10.github.io/mabo-case/" target="_blank" rel="noopener">Mabo, 1982–1992</a> — for native title, and what the courts — not a referendum — decided about land.</li></ul>
+<p class="small">Reopen the Record: Australian Histories — by Robin McKean.</p></section></div>
+<script>
+(function(){
+  var easyBtn=document.getElementById('easyBtn');
+  easyBtn.addEventListener('click',function(){
+    var on=document.documentElement.classList.toggle('easy');
+    easyBtn.setAttribute('aria-pressed', on?'true':'false');
+    easyBtn.textContent= on?'Turn off':'Turn on';
+  });
+  // Timeline: tap to hold place
+  var items=document.querySelectorAll('#timeline li');
+  items.forEach(function(li){
+    var btn=li.querySelector('button');
+    btn.addEventListener('click',function(){
+      items.forEach(function(x){x.classList.remove('active');});
+      li.classList.add('active');
+    });
+  });
+  // My finding: circle one (in-memory only for this reading session)
+  var findingBtns=document.querySelectorAll('#findingList button');
+  var status=document.getElementById('findingStatus');
+  findingBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      findingBtns.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      b.setAttribute('aria-pressed','true');
+      status.textContent='Your finding: '+b.textContent.trim();
+    });
+  });
+  // Notes are held in this browser tab only while reading — nothing is sent anywhere.
+  // (In-memory state only; no storage is used.)
+  var notes={};
+  document.querySelectorAll('textarea').forEach(function(t){
+    t.addEventListener('input',function(){ notes[t.id]=t.value; });
+  });
+})();
+</script>
+</body>
+</html>

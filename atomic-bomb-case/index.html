@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>The atomic bomb and the end of the war, August 1945</title>
+<style>
+:root{
+  --parchment:#f6ead0; --parchment2:#efe0bc; --paper:#fffaf0; --ink:#2b2118; --muted:#6b5d4f;
+  --green:#1f6b3a; --green-bg:#e3f0e3; --green-border:#7fb08a;
+  --amber:#8a5a00; --amber-bg:#fdf0d0; --amber-border:#d9a441;
+  --accent:#7a3b1e; --line:#d8c49a; --card:#fffdf7;
+  --radius:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --parchment:#221c14; --parchment2:#2a2318; --paper:#2e271c; --ink:#f3e9d2; --muted:#c9b99a; --green-bg:#1e3524; --amber-bg:#3a2e12; --card:#2e271c; --line:#5a4a2e; }
+}
+*{box-sizing:border-box}
+html{font-size:17px}
+html.easy{font-size:20px}
+body{margin:0;background:var(--parchment);color:var(--ink);font-family: Georgia, "Times New Roman", serif;line-height:1.65}
+a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:20px 18px 48px}
+.series{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 6px}
+h1{font-size:2rem;line-height:1.2;margin:0 0 10px}
+.sub{font-size:1.05rem;color:var(--muted);margin:0 0 18px;max-width:42em}
+.age{display:inline-block;font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:.85rem;font-weight:700;letter-spacing:.04em;background:var(--paper);border:2px solid var(--accent);color:var(--accent);padding:4px 12px;border-radius:999px;margin:0 0 12px}
+h2{font-size:1.45rem;line-height:1.25;margin:0 0 12px;border-bottom:2px solid var(--line);padding-bottom:8px}
+h3{font-size:1.1rem;margin:18px 0 6px}
+p,li{font-size:1rem}
+.topbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px;margin-bottom:18px}
+.toggle{display:flex;align-items:center;gap:10px;font-family:system-ui,sans-serif;font-size:.95rem}
+.toggle button{min-height:44px;min-width:44px;padding:8px 16px;border-radius:999px;border:2px solid var(--accent);background:var(--accent);color:#fff;font-weight:700;cursor:pointer;font-size:.95rem}
+.toggle button[aria-pressed="true"]{background:var(--paper);color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 20px 8px;margin-bottom:18px}
+.notebook{background:#fff8e6;border:1px dashed #b89a5a;border-radius:10px;padding:18px}
+.badge{display:inline-block;font-family:system-ui,sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--amber-bg);border:1px solid var(--amber-border);color:var(--amber);padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.notebook p{font-style:italic}
+.notebook p:last-child{font-style:normal;font-weight:700;text-align:right;font-size:1.2rem}
+.timeline{list-style:none;margin:14px 0 16px;padding:0}
+.timeline li{margin:0}
+.timeline button{width:100%;text-align:left;display:flex;gap:14px;align-items:flex-start;background:transparent;border:0;border-left:3px solid var(--line);padding:12px 12px 12px 16px;cursor:pointer;color:var(--ink);font-family:inherit;font-size:1rem;line-height:1.5;min-height:44px}
+.timeline button:hover,.timeline button:focus-visible{background:var(--paper)}
+.timeline li.active button{border-left-color:var(--accent);background:var(--paper)}
+.tdate{flex:0 0 148px;font-weight:700;color:var(--accent)}
+@media(max-width:560px){.timeline button{flex-direction:column;gap:2px}.tdate{flex:none} h1{font-size:1.7rem}}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:12px}
+@media(max-width:640px){.cols{grid-template-columns:1fr}}
+.box{border-radius:10px;padding:14px 16px 6px}
+.box.green{background:var(--green-bg);border:1px solid var(--green-border)}
+.box.amber{background:var(--amber-bg);border:1px solid var(--amber-border)}
+.box h3{margin-top:0}
+.box.green h3{color:var(--green)} .box.amber h3{color:var(--amber)}
+.box ul{padding-left:20px;margin:0 0 10px} .box li{margin-bottom:8px}
+.amber-mark{display:inline-block;width:10px;height:10px;border-radius:50%;background:#d9a441;border:1px solid #8a5a00;vertical-align:middle;margin-right:6px}
+.witness{display:grid;grid-template-columns:110px 1fr;gap:18px;margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.witness:last-child{border-bottom:0}
+@media(max-width:560px){.witness{grid-template-columns:1fr}.silhouette{margin:0 auto}}
+.silhouette{width:110px;height:140px}
+.q{font-weight:700;margin:12px 0 2px}
+.cite{font-size:.92rem;color:var(--muted);border-left:3px solid var(--line);padding-left:12px;margin:12px 0}
+blockquote{margin:10px 0;padding:12px 16px;background:var(--paper);border:1px solid var(--line);border-radius:8px;font-style:italic}
+.finding{list-style:none;padding:0;margin:0 0 14px}
+.finding li{margin-bottom:10px}
+.finding button{width:100%;text-align:left;padding:14px 16px 14px 48px;position:relative;background:var(--paper);border:2px solid var(--line);border-radius:999px;cursor:pointer;font-family:inherit;font-size:1rem;color:var(--ink);min-height:52px;line-height:1.45}
+.finding button::before{content:"";position:absolute;left:14px;top:50%;transform:translateY(-50%);width:20px;height:20px;border-radius:50%;border:2px solid var(--muted);background:transparent}
+.finding button[aria-pressed="true"]{border-color:var(--accent);font-weight:700}
+.finding button[aria-pressed="true"]::before{background:var(--accent);border-color:var(--accent);box-shadow:inset 0 0 0 4px var(--paper)}
+label.notes-label{display:block;font-weight:700;margin:16px 0 6px}
+textarea{width:100%;min-height:96px;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font-family:inherit;font-size:1rem;line-height:1.5;resize:vertical}
+.sleuth{margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.sleuth:last-child{border-bottom:0}
+.sleuth p.qtext{font-weight:700;margin:0 0 4px}
+.small{font-size:.9rem;color:var(--muted)}
+ul.plain{padding-left:20px} ul.plain li{margin-bottom:8px}
+.links-box{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.box.then{background:var(--paper);border:1px solid var(--line)}
+.box.now{background:var(--amber-bg);border:1px solid var(--amber-border)}
+.box.then h3,.box.now h3{color:var(--accent)}
+.box p{margin:0 0 10px}
+table.res{width:100%;border-collapse:collapse;font-size:.92rem;margin:0 0 12px}
+table.res th,table.res td{border:1px solid var(--line);padding:6px 8px;text-align:right}
+table.res th:first-child,table.res td:first-child{text-align:left}
+table.res caption{text-align:left;font-weight:700;margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="series">Reopen the Record: Australian Histories</p>
+<h1>Why was the atomic bomb dropped on Hiroshima, and was it necessary to end the war?</h1><p class="age">Readers 12+</p><p class="sub">The atomic bomb and the end of the war, August 1945. A cold case for readers in Years 9–10, about a weapon, a warning, and two official arguments about a future that did not happen.</p>
+<div class="topbar"><span class="small">Reading help</span><div class="toggle">
+<span id="easy-label">Easy-read — larger text</span>
+<button type="button" id="easyBtn" aria-pressed="false" aria-labelledby="easy-label">Turn on</button></div></div>
+<div class="links-box"><strong>Two cases that go with this one — read them there, not remade here:</strong>
+<ul class="plain" style="margin-bottom:4px"><li><a href="https://robmac10.github.io/centaur-case/" target="_blank" rel="noopener">The hospital ship Centaur, 1943</a> — for the war at sea off Queensland, two years before Hiroshima.</li><li><a href="https://robmac10.github.io/holocaust-case/" target="_blank" rel="noopener">The Holocaust, and what Australia knew, 1938–1945</a> — for what Australia was told during the same war.</li></ul></div>
+<!-- 1 --><section class="card" aria-labelledby="h-notebook"><h2 id="h-notebook">A notebook found on the shelf</h2>
+<div class="notebook"><span class="badge">A constructed notebook · not a historical document</span><p>On a shelf at home there is a newspaper, folded open at the front page. Nobody remembers who kept it. The pages are soft at the edges, and the print is small.</p><p>The headline says: <em>Atomic Bomb on Japan. Huge Blast Effect</em>. The date is 7 August 1945.</p><p>Under the headline there is a report about a weapon — how powerful it was, and what it would do next. There is nothing about a city. Nothing about the dead.</p><p>This case tries to follow the record, step by step, and to say plainly what is agreed, and what is still not settled.</p><p>Read</p></div></section><!-- 2 --><section class="card" aria-labelledby="h-place"><h2 id="h-place">Place and time</h2>
+<p>This case is set in <strong>Hiroshima and Nagasaki, in Japan</strong>, and in <strong>Washington</strong>, where the decision was announced — and, eleven years later, at <strong>Maralinga in South Australia, the lands of the Anangu people</strong>, where Britain tested atomic weapons on Australian soil.</p><p>The story runs as below. Tap a date to hold your place in the timeline.</p>
+<ul class="timeline" id="timeline"><li><button type="button"><span class="tdate">26 July 1945</span><span>The United States, Britain and China issue the Potsdam Declaration, calling on Japan to surrender.</span></button></li><li><button type="button"><span class="tdate">6 August 1945</span><span>The United States drops an atomic bomb on Hiroshima.</span></button></li><li><button type="button"><span class="tdate">7 August 1945</span><span>The Sydney Morning Herald — the only Australian newspaper to report Hiroshima that day — prints “Atomic Bomb on Japan. Huge Blast Effect”.</span></button></li><li><button type="button"><span class="tdate">8 August 1945</span><span>The Soviet Union declares war on Japan.</span></button></li><li><button type="button"><span class="tdate">9 August 1945</span><span>The Soviet Union invades Japanese-held Manchuria. The United States drops a second atomic bomb, on Nagasaki.</span></button></li><li><button type="button"><span class="tdate">15 August 1945</span><span>Japan announces its surrender.</span></button></li><li><button type="button"><span class="tdate">2 September 1945</span><span>The formal instrument of surrender is signed.</span></button></li><li><button type="button"><span class="tdate">1956–1963</span><span>Britain tests atomic weapons at Maralinga, in South Australia. Anangu people are removed from their lands and resettled at Yalata.</span></button></li></ul></section><!-- 3 --><section class="card" aria-labelledby="h-agreed"><h2 id="h-agreed">What is agreed</h2><p>The Australian War Memorial has written that the Australian government was not consulted about the decision, and that the first news reached Australian readers on 7 August 1945 — the day after Hiroshima. The <em>Sydney Morning Herald</em> was the only Australian newspaper to report it that day. Here is what its readers got:</p>
+<blockquote>“Atomic Bomb on Japan. Huge Blast Effect”</blockquote>
+<p>Under that headline, the paper’s Washington correspondent reported a bomb “with more power than 20,000 tons of TNT,” the first of many to complete the destruction of Japan. The report said nothing of the damage done, or of the lives lost. There was no mention of the dead at all. What the paper did not say is the point: Australian readers were told about a weapon, not about what it had done to a city.</p>
+<p>After the war, an official American survey gave its opinion about what would have happened without the bombs:</p>
+<blockquote>“Based on a detailed investigation of all the facts, and supported by the testimony of the surviving Japanese leaders involved, it is the Survey’s opinion that certainly prior to 31 December 1945, and in all probability prior to 1 November 1945, Japan would have surrendered even if the atomic bombs had not been dropped, even if Russia had not entered the war, and even if no invasion had been planned or contemplated.”</blockquote>
+<div class="cols"><div class="box green"><h3>✓ Agreed</h3><ul><li>On 26 July 1945 the United States, Britain and China issued the Potsdam Declaration, calling on Japan to surrender. President Truman later said the ultimatum had been issued “to spare the Japanese people from utter destruction,” and that Japan’s leaders “promptly rejected that ultimatum.” Historians still discuss how Japan’s response should be read.</li><li>On 6 August 1945 the United States dropped an atomic bomb on Hiroshima. On 8 August the Soviet Union declared war on Japan, and on 9 August it invaded Japanese-held Manchuria. Also on 9 August a second atomic bomb was dropped, on Nagasaki. Japan announced its surrender on 15 August 1945. The formal instrument of surrender was signed on 2 September 1945.</li><li>Death tolls are given as a range, not a single figure. Hiroshima: about 140,000 dead by the end of 1945 (published estimates range from 90,000 to 140,000, and up to 166,000). Nagasaki: about 74,000 (range 60,000–80,000). The exact number will never be known, because records were destroyed. The Australian War Memorial says more than 200,000 Japanese were killed by the two bombs.</li><li>Truman’s public statement of 6 August 1945 called Hiroshima “an important Japanese Army base,” said Japan had “been repaid many fold,” and warned of “a rain of ruin from the air” if the ultimatum was still not accepted. Truman authorised the use of the bomb. He was not in Hiroshima.</li><li>In June 1945, before the bomb was used, the Franck committee advised against an early, unannounced attack, and argued for a demonstration on an uninhabited area first.</li><li>In 1946 the United States Strategic Bombing Survey published the opinion quoted above. Later historians have questioned that opinion.</li><li>Eleven years later, Britain tested atomic weapons at Maralinga, in South Australia, from 1956 to 1963. Anangu people were removed from their lands to Yalata, and some families travelling through their country were exposed to fallout. People died, were disfigured, and lived with illness for the rest of their lives. There was a clean-up afterwards, and a long fight for the land. This is paraphrased from <em>Maralinga: The Anangu Story</em> (Allen &amp; Unwin, 2009) — the Anangu people’s own account, in the book’s own words. Nothing is quoted from it, and the traditional stories in the book are not used.</li></ul></div>
+<div class="box amber"><h3>Disputed / not settled</h3><ul><li><span class="amber-mark" aria-hidden="true"></span><strong>Why was the bomb used, and was it necessary to end the war?</strong> These papers cannot settle that. They give the act, the justification, and two official arguments about a future that did not happen.</li><li><span class="amber-mark" aria-hidden="true"></span><strong>The Survey’s opinion.</strong> It is an official opinion about a future that did not happen. Later historians have questioned whether the interrogations support it. This case records the disagreement. It does not settle it.</li><li><span class="amber-mark" aria-hidden="true"></span><strong>Maralinga permission is still to obtain.</strong> Permission from the publisher, Allen &amp; Unwin, and from the Maralinga Tjarutja Council, is still to be obtained. Nothing has been sought yet.</li><li><span class="amber-mark" aria-hidden="true"></span><strong>How Japan’s response to Potsdam should be read</strong> is still discussed by historians.</li></ul></div></div></section><!-- 4 --><section class="card" aria-labelledby="h-witnesses"><h2 id="h-witnesses">Three witnesses</h2>
+<p>Each witness is asked the same three questions: <strong>What did they say they saw? · Could they really have seen it? · Why might they say it?</strong> The figures below are plain silhouettes — they are not likenesses.</p>
+<article class="witness"><svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette, not a likeness of Harry S. Truman"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#3a2e20"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#3a2e20"/><path d="M28 30h54v6H28z" fill="#3a2e20"/></svg><div><h3>Witness 1 — Harry S. Truman, President of the United States, 6 August 1945</h3><p>His public statement on the day of Hiroshima, announcing the use of the bomb:</p><blockquote>“SIXTEEN HOURS AGO an American airplane dropped one bomb on Hiroshima, an important Japanese Army base.”</blockquote><blockquote>“The Japanese began the war from the air at Pearl Harbor. They have been repaid many fold. And the end is not yet.”</blockquote>
+<p class="q">What did they say they saw?</p><p>That one bomb had been dropped on Hiroshima, “an important Japanese Army base”; that Japan had “been repaid many fold”; and that if its leaders did not now accept the ultimatum, “they may expect a rain of ruin from the air, the like of which has never been seen on this earth.”</p>
+<p class="q">Could they really have seen it?</p><p>Truman authorised the use of the bomb. He was not in Hiroshima. The statement calls Hiroshima “an important Japanese Army base.” Hiroshima was also a city of civilians. The statement is an official explanation, not an eyewitness account of the ground.</p>
+<p class="q">Why might they say it?</p><p>This was a public justification, to the world and to Japan, on the day of the attack.</p>
+<p class="cite">Citation: Statement by the President announcing the use of the A-bomb at Hiroshima, 6 August 1945, Harry S. Truman Library, Public Papers, No. 93. The Library notes the statement was drafted before Truman left Germany, and that the Secretary of War was authorised to release it when the bomb was delivered.</p></div></article><article class="witness"><svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette, not a likeness of a scientist of the Franck committee"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#2e3a2e"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#2e3a2e"/><path d="M30 28h50l-6-12H36z" fill="#2e3a2e"/></svg><div><h3>Witness 2 — The Franck Report, June 1945</h3><p>A committee of scientists, chaired by James Franck, reporting to the United States Secretary of War — written before the bomb was used in Japan:</p><blockquote>“We believe that these considerations make the use of nuclear bombs for an early, unannounced attack against Japan inadvisable.”</blockquote><blockquote>“Much more favorable conditions for the eventual achievement of such an agreement could be created if nuclear bombs were first revealed to the world by a demonstration in an appropriately selected uninhabited area.”</blockquote>
+<p class="q">What did they say they saw?</p><p>That an early, unannounced attack was inadvisable, and that a demonstration in an uninhabited area would create better conditions for a later international agreement on the control of such weapons.</p>
+<p class="q">Could they really have seen it?</p><p>The committee wrote before the bomb was used in Japan. Its members were scientists on the project, not military commanders in the Pacific, and not witnesses of Hiroshima.</p>
+<p class="q">Why might they say it?</p><p>They feared the effect of an unannounced attack on world opinion, and on the chance of controlling nuclear weapons later.</p>
+<p class="cite">Citation: Report of the Committee on Political and Social Problems (the Franck Report), Metallurgical Laboratory, University of Chicago, June 1945. U.S. National Archives, Record Group 77, Manhattan Engineer District, Harrison-Bundy File, folder 76. Arthur H. Compton’s covering synopsis is dated 12 June 1945. The committee was chaired by James Franck and included, among others, Leo Szilard and Glenn T. Seaborg.</p></div></article><article class="witness"><svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette, not a likeness of an Anangu person of Maralinga"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#4a3520"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#4a3520"/><path d="M28 30h54l-8-14H36z" fill="#4a3520"/></svg><div><h3>Witness 3 — The Anangu people of Maralinga, 1956–1963</h3><p>Yalata and Oak Valley Communities, telling their own story of the British tests. Their account is paraphrased here — nothing is quoted from it, and the traditional stories in the book are not used:</p>
+<p class="q">What did they say they saw?</p><p>Of life before the bombs, of being removed from their lands and resettled at Yalata, of families travelling through their country and being exposed to fallout, and of deaths, disfigurement and lifelong illness, and of the clean-up and the fight for the land afterwards.</p>
+<p class="q">Could they really have seen it?</p><p>They lived it, on their own country. This case paraphrases their account from <em>Maralinga: The Anangu Story</em> (Allen &amp; Unwin, 2009). It does not quote from it, and it does not use the traditional stories in the book.</p>
+<p class="q">Why might they say it?</p><p>As the book says, they told it for their children, and for the reader. Permission from the publisher and the Maralinga Tjarutja Council is still to be obtained.</p>
+<p class="cite">Citation: Yalata and Oak Valley Communities with Christobel Mattingley, <em>Maralinga: The Anangu Story</em> (Allen &amp; Unwin, 2009) — paraphrased only. Permission from Allen &amp; Unwin and the Maralinga Tjarutja Council is still to be obtained.</p></div></article></section><!-- 5 --><section class="card" aria-labelledby="h-finding"><h2 id="h-finding">My finding</h2>
+<p>Circle one — tap the finding you think the evidence supports best. You can change your mind.</p>
+<ul class="finding" id="findingList"><li><button type="button" aria-pressed="false">The bomb ended the war, and saved lives that an invasion would have cost</button></li><li><button type="button" aria-pressed="false">Japan would have surrendered anyway — the Strategic Bombing Survey said so</button></li><li><button type="button" aria-pressed="false">The scientists were right: a demonstration should have come first</button></li><li><button type="button" aria-pressed="false">The papers prove what happened, not why — necessity can’t be settled from them</button></li><li><button type="button" aria-pressed="false">Several of these together</button></li></ul><p class="small" id="findingStatus" aria-live="polite"></p>
+<label class="notes-label" for="note-evidence">The one piece of evidence that most changed my mind</label>
+<p class="small" style="margin:0 0 6px">Your notes — kept in this browser while you read.</p>
+<textarea id="note-evidence" placeholder="Write your notes here…"></textarea>
+<label class="notes-label" for="note-unknown">What I still can't know</label>
+<p class="small" style="margin:0 0 6px">Your notes — kept in this browser while you read.</p>
+<textarea id="note-unknown" placeholder="Write your notes here…"></textarea></section><!-- 6 --><section class="card" aria-labelledby="h-matters"><h2 id="h-matters">Why it still matters</h2><p>The bomb was used. Japan surrendered days later. Truman called Hiroshima an army base, and warned of a rain of ruin. Before the attack, some of the scientists on the project had argued for a demonstration first. After the war, an official American survey said Japan would have surrendered anyway. Later historians have questioned that. An Australian newspaper told its readers about a weapon, and said nothing of the dead. Eleven years later, on Australian soil, the tests came to Maralinga — and the people whose lands they were on are still living with what followed. The decision still splits people. That is why the papers matter: they give you the act, the justification, and two official arguments about a future that did not happen — and they leave the hardest question open.</p></section><!-- 7 --><section class="card" aria-labelledby="h-sleuths"><h2 id="h-sleuths">Super Sleuths</h2>
+<p>Six questions to investigate. There are no set answers here — use the evidence in this case, and write what you find.</p><div class="sleuth"><p class="qtext">1. The Sydney Morning Herald told Australian readers about a weapon, and said nothing of the dead or the damage. What does a newspaper leave out when it reports from an official announcement, a day after the event?</p><label class="notes-label" for="s1">Your notes</label><textarea id="s1" placeholder="Write your notes here…"></textarea></div><div class="sleuth"><p class="qtext">2. Truman called Hiroshima “an important Japanese Army base.” Hiroshima was also a city of civilians. How does one true description change what a reader thinks?</p><label class="notes-label" for="s2">Your notes</label><textarea id="s2" placeholder="Write your notes here…"></textarea></div><div class="sleuth"><p class="qtext">3. The Franck committee wrote before the bomb was used. The Survey wrote after the war. Which of the two is in a better position to judge — and why?</p><label class="notes-label" for="s3">Your notes</label><textarea id="s3" placeholder="Write your notes here…"></textarea></div><div class="sleuth"><p class="qtext">4. The Survey said Japan would have surrendered “even if the atomic bombs had not been dropped.” Later historians questioned that opinion. What would you need to see before you trusted either side?</p><label class="notes-label" for="s4">Your notes</label><textarea id="s4" placeholder="Write your notes here…"></textarea></div><div class="sleuth"><p class="qtext">5. The death tolls are given as ranges — Hiroshima about 140,000, Nagasaki about 74,000 — because the exact number will never be known. Why is a range more honest than a single figure here?</p><label class="notes-label" for="s5">Your notes</label><textarea id="s5" placeholder="Write your notes here…"></textarea></div><div class="sleuth"><p class="qtext">6. What is missing from all three witnesses — whose voice is not in the papers at all, and where would you look for it?</p><label class="notes-label" for="s6">Your notes</label><textarea id="s6" placeholder="Write your notes here…"></textarea></div></section><!-- 8 --><section class="card" aria-labelledby="h-teacher"><h2 id="h-teacher">Teacher notes</h2>
+<h3>Age guidance</h3><p>Readers 12+</p>
+<h3>Australian Curriculum v9</h3><p><strong>Year 10</strong> — the Second World War and its ending (suggested codes AC9HH10K03, AC9HH10K04). Skills: AC9HH10S03 (origin, content, purpose and context of sources) and AC9HH10S04 (usefulness and reliability of sources as evidence).<br>Teachers should check codes against their current v9 release.</p>
+<h3>Country, and care</h3><p>This case is set in Hiroshima and Nagasaki, in Japan, and at Maralinga in South Australia, the lands of the Anangu people. It does not retell Indigenous oral accounts and uses no traditional stories from <em>Maralinga: The Anangu Story</em> — only the historical chapters (removal, tests, fallout, Yalata, clean-up), paraphrased, with no quoted lines. Permission from Allen &amp; Unwin and the Maralinga Tjarutja Council is still to be obtained. Follow the AIATSIS Code of Ethics (2020) and local community protocols before adding community voices.</p>
+<h3>Source conflicts, flagged</h3><ul class="plain"><li>Why the bomb was used, and whether it was necessary to end the war, is not settled by these papers.</li><li>The Strategic Bombing Survey’s opinion is questioned by later historians; the disagreement is recorded, not settled.</li><li>How Japan’s response to the Potsdam Declaration should be read is still discussed by historians.</li></ul>
+<p>This case was built from published colonial and archaeological sources only, and no consultation has taken place.</p></section><!-- 9 --><section class="card" aria-labelledby="h-sources"><h2 id="h-sources">Sources</h2>
+<ul class="plain"><li><em>Sydney Morning Herald</em>, 7 August 1945, p. 1 — “Atomic Bomb on Japan. Huge Blast Effect” (as reported by the Australian War Memorial, “The bomb: what it meant to Australians”; original in the Herald’s digitised run on Trove).</li><li>Statement by the President announcing the use of the A-bomb at Hiroshima, 6 August 1945, Harry S. Truman Library, Public Papers, No. 93.</li><li>Report of the Committee on Political and Social Problems (the Franck Report), Metallurgical Laboratory, University of Chicago, June 1945 (U.S. National Archives, Record Group 77, Harrison-Bundy File, folder 76).</li><li>United States Strategic Bombing Survey, Summary Report (Pacific War), 1 July 1946, p. 26.</li><li>Radiation Effects Research Foundation — death-toll ranges for Hiroshima and Nagasaki; Australian War Memorial — more than 200,000 killed by the two bombs.</li><li>Yalata and Oak Valley Communities with Christobel Mattingley, <em>Maralinga: The Anangu Story</em> (Allen &amp; Unwin, 2009) — paraphrased only; no traditional stories used; permission from Allen &amp; Unwin and the Maralinga Tjarutja Council still to be obtained.</li><li>Robin McKean, <em>Are We There Yet?</em> (Reopen the Record, Book Three), chapter “The atomic bomb and the end of the war, August 1945”.</li></ul>
+<h3>Linked cases by the same author</h3><ul class="plain"><li><a href="https://robmac10.github.io/centaur-case/" target="_blank" rel="noopener">The hospital ship Centaur, 1943</a> — for the war at sea off Queensland, two years before Hiroshima.</li><li><a href="https://robmac10.github.io/holocaust-case/" target="_blank" rel="noopener">The Holocaust, and what Australia knew, 1938–1945</a> — for what Australia was told during the same war.</li></ul>
+<p class="small">Reopen the Record: Australian Histories — by Robin McKean.</p></section></div>
+<script>
+(function(){
+  var easyBtn=document.getElementById('easyBtn');
+  easyBtn.addEventListener('click',function(){
+    var on=document.documentElement.classList.toggle('easy');
+    easyBtn.setAttribute('aria-pressed', on?'true':'false');
+    easyBtn.textContent= on?'Turn off':'Turn on';
+  });
+  // Timeline: tap to hold place
+  var items=document.querySelectorAll('#timeline li');
+  items.forEach(function(li){
+    var btn=li.querySelector('button');
+    btn.addEventListener('click',function(){
+      items.forEach(function(x){x.classList.remove('active');});
+      li.classList.add('active');
+    });
+  });
+  // My finding: circle one (in-memory only for this reading session)
+  var findingBtns=document.querySelectorAll('#findingList button');
+  var status=document.getElementById('findingStatus');
+  findingBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      findingBtns.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      b.setAttribute('aria-pressed','true');
+      status.textContent='Your finding: '+b.textContent.trim();
+    });
+  });
+  // Notes are held in this browser tab only while reading — nothing is sent anywhere.
+  // (In-memory state only; no storage is used.)
+  var notes={};
+  document.querySelectorAll('textarea').forEach(function(t){
+    t.addEventListener('input',function(){ notes[t.id]=t.value; });
+  });
+})();
+</script>
+</body>
+</html>

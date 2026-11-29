@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>The 1916 and 1917 conscription votes</title>
+<style>
+:root{
+  --parchment:#f6ead0; --parchment2:#efe0bc; --paper:#fffaf0; --ink:#2b2118; --muted:#6b5d4f;
+  --green:#1f6b3a; --green-bg:#e3f0e3; --green-border:#7fb08a;
+  --amber:#8a5a00; --amber-bg:#fdf0d0; --amber-border:#d9a441;
+  --accent:#7a3b1e; --line:#d8c49a; --card:#fffdf7;
+  --radius:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --parchment:#221c14; --parchment2:#2a2318; --paper:#2e271c; --ink:#f3e9d2; --muted:#c9b99a; --green-bg:#1e3524; --amber-bg:#3a2e12; --card:#2e271c; --line:#5a4a2e; }
+}
+*{box-sizing:border-box}
+html{font-size:17px}
+html.easy{font-size:20px}
+body{margin:0;background:var(--parchment);color:var(--ink);font-family: Georgia, "Times New Roman", serif;line-height:1.65}
+a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:20px 18px 48px}
+.series{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 6px}
+h1{font-size:2rem;line-height:1.2;margin:0 0 10px}
+.sub{font-size:1.05rem;color:var(--muted);margin:0 0 18px;max-width:42em}
+.age{display:inline-block;font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:.85rem;font-weight:700;letter-spacing:.04em;background:var(--paper);border:2px solid var(--accent);color:var(--accent);padding:4px 12px;border-radius:999px;margin:0 0 12px}
+h2{font-size:1.45rem;line-height:1.25;margin:0 0 12px;border-bottom:2px solid var(--line);padding-bottom:8px}
+h3{font-size:1.1rem;margin:18px 0 6px}
+p,li{font-size:1rem}
+.topbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px;margin-bottom:18px}
+.toggle{display:flex;align-items:center;gap:10px;font-family:system-ui,sans-serif;font-size:.95rem}
+.toggle button{min-height:44px;min-width:44px;padding:8px 16px;border-radius:999px;border:2px solid var(--accent);background:var(--accent);color:#fff;font-weight:700;cursor:pointer;font-size:.95rem}
+.toggle button[aria-pressed="true"]{background:var(--paper);color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 20px 8px;margin-bottom:18px}
+.notebook{background:#fff8e6;border:1px dashed #b89a5a;border-radius:10px;padding:18px}
+.badge{display:inline-block;font-family:system-ui,sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--amber-bg);border:1px solid var(--amber-border);color:var(--amber);padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.notebook p{font-style:italic}
+.notebook p:last-child{font-style:normal;font-weight:700;text-align:right;font-size:1.2rem}
+.timeline{list-style:none;margin:14px 0 16px;padding:0}
+.timeline li{margin:0}
+.timeline button{width:100%;text-align:left;display:flex;gap:14px;align-items:flex-start;background:transparent;border:0;border-left:3px solid var(--line);padding:12px 12px 12px 16px;cursor:pointer;color:var(--ink);font-family:inherit;font-size:1rem;line-height:1.5;min-height:44px}
+.timeline button:hover,.timeline button:focus-visible{background:var(--paper)}
+.timeline li.active button{border-left-color:var(--accent);background:var(--paper)}
+.tdate{flex:0 0 148px;font-weight:700;color:var(--accent)}
+@media(max-width:560px){.timeline button{flex-direction:column;gap:2px}.tdate{flex:none} h1{font-size:1.7rem}}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:12px}
+@media(max-width:640px){.cols{grid-template-columns:1fr}}
+.box{border-radius:10px;padding:14px 16px 6px}
+.box.green{background:var(--green-bg);border:1px solid var(--green-border)}
+.box.amber{background:var(--amber-bg);border:1px solid var(--amber-border)}
+.box h3{margin-top:0}
+.box.green h3{color:var(--green)} .box.amber h3{color:var(--amber)}
+.box ul{padding-left:20px;margin:0 0 10px} .box li{margin-bottom:8px}
+.amber-mark{display:inline-block;width:10px;height:10px;border-radius:50%;background:#d9a441;border:1px solid #8a5a00;vertical-align:middle;margin-right:6px}
+.witness{display:grid;grid-template-columns:110px 1fr;gap:18px;margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.witness:last-child{border-bottom:0}
+@media(max-width:560px){.witness{grid-template-columns:1fr}.silhouette{margin:0 auto}}
+.silhouette{width:110px;height:140px}
+.q{font-weight:700;margin:12px 0 2px}
+.cite{font-size:.92rem;color:var(--muted);border-left:3px solid var(--line);padding-left:12px;margin:12px 0}
+blockquote{margin:10px 0;padding:12px 16px;background:var(--paper);border:1px solid var(--line);border-radius:8px;font-style:italic}
+.finding{list-style:none;padding:0;margin:0 0 14px}
+.finding li{margin-bottom:10px}
+.finding button{width:100%;text-align:left;padding:14px 16px 14px 48px;position:relative;background:var(--paper);border:2px solid var(--line);border-radius:999px;cursor:pointer;font-family:inherit;font-size:1rem;color:var(--ink);min-height:52px;line-height:1.45}
+.finding button::before{content:"";position:absolute;left:14px;top:50%;transform:translateY(-50%);width:20px;height:20px;border-radius:50%;border:2px solid var(--muted);background:transparent}
+.finding button[aria-pressed="true"]{border-color:var(--accent);font-weight:700}
+.finding button[aria-pressed="true"]::before{background:var(--accent);border-color:var(--accent);box-shadow:inset 0 0 0 4px var(--paper)}
+label.notes-label{display:block;font-weight:700;margin:16px 0 6px}
+textarea{width:100%;min-height:96px;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font-family:inherit;font-size:1rem;line-height:1.5;resize:vertical}
+.sleuth{margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.sleuth:last-child{border-bottom:0}
+.sleuth p.qtext{font-weight:700;margin:0 0 4px}
+.small{font-size:.9rem;color:var(--muted)}
+ul.plain{padding-left:20px} ul.plain li{margin-bottom:8px}
+.links-box{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.box.then{background:var(--paper);border:1px solid var(--line)}
+.box.now{background:var(--amber-bg);border:1px solid var(--amber-border)}
+.box.then h3,.box.now h3{color:var(--accent)}
+.box p{margin:0 0 10px}
+table.res{width:100%;border-collapse:collapse;font-size:.92rem;margin:0 0 12px}
+table.res th,table.res td{border:1px solid var(--line);padding:6px 8px;text-align:right}
+table.res th:first-child,table.res td:first-child{text-align:left}
+table.res caption{text-align:left;font-weight:700;margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="series">Reopen the Record: Australian Histories</p>
+<h1>Why did Australia vote No, twice, in the middle of a war?</h1><p class="age">Readers 12+</p><p class="sub">The 1916 and 1917 conscription votes. A cold case for readers in Years 9–10, about two wartime votes, a divided country, and a question that never used the word “conscription”.</p>
+<div class="topbar"><span class="small">Reading help</span><div class="toggle">
+<span id="easy-label">Easy-read — larger text</span>
+<button type="button" id="easyBtn" aria-pressed="false" aria-labelledby="easy-label">Turn on</button></div></div>
+<div class="links-box"><strong>Two cases that go with this one — read them there, not remade here:</strong>
+<ul class="plain" style="margin-bottom:4px"><li><a href="https://robmac10.github.io/federation-case/" target="_blank" rel="noopener">Federation</a> — for how the Commonwealth was formed, fifteen years before the first vote.</li><li><a href="https://robmac10.github.io/centaur-case/" target="_blank" rel="noopener">The hospital ship Centaur, 1943</a> — for Australia in the next world war, when the papers got harder.</li></ul></div>
+<!-- 1 --><section class="card" aria-labelledby="h-notebook"><h2 id="h-notebook">A notebook found on the shelf</h2>
+<div class="notebook"><span class="badge">A constructed notebook · not a historical document</span><p>On a shelf at home there is a box of ballot papers. Nobody remembers who put it together. The pages are soft at the edges, and the print is small.</p><p>On the front someone has written two dates: 28 October 1916 and 20 December 1917. And one word, underlined twice: <em>No</em>.</p><p>In the middle of a war, the government asked the people twice whether men should be made to serve overseas. Twice the country said No — and both times it was close.</p><p>The question on the paper never used the word “conscription”. This case tries to follow the record, step by step, and to say plainly what is agreed, and what is still not settled.</p><p>Read</p></div></section><!-- 2 --><section class="card" aria-labelledby="h-place"><h2 id="h-place">Place and time</h2>
+<p>This case is set across <strong>Australia</strong>, in the House of Representatives in Melbourne and at ballot boxes in every state — and at <strong>Lake Condah, on Gunditjmara Country</strong> in Victoria’s south-west, home of the five Lovett brothers who volunteered to fight.</p><p>The story runs as below. Tap a date to hold your place in the timeline.</p>
+<ul class="timeline" id="timeline"><li><button type="button"><span class="tdate">1903</span><span>Defence Act 1903, section 49 — overseas service in the Australian Imperial Force had to be voluntary.</span></button></li><li><button type="button"><span class="tdate">14 September 1916</span><span>Prime Minister W. M. Hughes moves the second reading of the conscription bill in the House.</span></button></li><li><button type="button"><span class="tdate">28 October 1916</span><span>First vote — No wins, 1,160,033 to 1,087,557.</span></button></li><li><button type="button"><span class="tdate">19 December 1916</span><span>Hughes tells the House the soldiers’ vote abroad was “substantially in favour” — and will not give a percentage.</span></button></li><li><button type="button"><span class="tdate">1916–1917</span><span>The five Lovett brothers from Lake Condah serve overseas — Alfred on the Somme in 1916, Frederick in Palestine, the others on the Western Front.</span></button></li><li><button type="button"><span class="tdate">20 December 1917</span><span>Second vote — No wins again, 1,181,747 to 1,015,159. Victoria flips to No, by 2,718 votes.</span></button></li></ul></section><!-- 3 --><section class="card" aria-labelledby="h-agreed"><h2 id="h-agreed">What is agreed</h2><p>The official question in 1916, from section 5 of the <em>Military Service Referendum Act 1916</em>, never used the word “conscription”:</p>
+<blockquote>“Are you in favour of the Government having, in this grave emergency, the same compulsory powers over citizens in regard to requiring their military service, for the term of this War, outside the Commonwealth, as it now has in regard to military service within the Commonwealth?”</blockquote>
+<p>The 1917 question, under Regulation 6 of the <em>War Precautions (Military Service Referendum) Regulations 1917</em>, was shorter — singular “Force”, and “Oversea”, not “overseas”:</p>
+<blockquote>“Are you in favour of the Proposal of the Commonwealth Government for Reinforcing the Australian Imperial Force Oversea?”</blockquote>
+<div class="cols"><div class="box green"><h3>✓ Agreed</h3><ul><li>Overseas service in the Australian Imperial Force had to be voluntary. The government said enlistment was not keeping up with the need for reinforcements.</li><li>People then, and many later writers, called these votes referendums. The Australian Electoral Commission treats both as Military Service plebiscites, not constitutional referendums under section 128. The government was asking for a popular mandate; it was not bound in the same way as by a constitutional referendum. Writs were issued 18 September 1916 and 10 November 1917. Territory voters were permitted to vote.</li><li>On 14 September 1916 Hughes told the House the government regarded the measure as “vital to their policy.” Frank Brennan, the Labor member for Batman, spoke against it in the same debate — a Labor prime minister opposed, in his own party, in the national parliament.</li><li>1916 result (28 October 1916): roll 2,789,830; ballots 2,308,603; For 1,087,557 (48.39%); Against 1,160,033 (51.61%); informal 61,013 (2.64%). Turnout 82.75%. Margin against: 72,476. The AEC records the vote as “Not Carried.”</li><li><table class="res"><caption>1916 — formal vote by state</caption><tr><th>State</th><th>For</th><th>Against</th><th>Informal</th></tr>
+<tr><td>New South Wales</td><td>356,805</td><td>474,544</td><td>27,050</td></tr>
+<tr><td>Victoria</td><td>353,930</td><td>328,216</td><td>14,538</td></tr>
+<tr><td>Queensland</td><td>144,200</td><td>158,051</td><td>7,670</td></tr>
+<tr><td>South Australia</td><td>87,924</td><td>119,236</td><td>4,092</td></tr>
+<tr><td>Western Australia</td><td>94,069</td><td>40,884</td><td>5,695</td></tr>
+<tr><td>Tasmania</td><td>48,493</td><td>37,833</td><td>1,905</td></tr>
+<tr><td>Federal Territories</td><td>2,136</td><td>1,269</td><td>63</td></tr></table>
+Yes carried in Victoria, Western Australia, Tasmania and the Federal Territories; No in New South Wales, Queensland and South Australia. The AIF vote — 133,813 votes, 72,399 for, 58,894 against, 2,520 informal — is counted inside the state totals.</li><li>1917 result (20 December 1917): roll 2,776,440; ballots 2,258,221; For 1,015,159 (46.21%); Against 1,181,747 (53.79%); informal 61,315 (2.72%). Turnout 81.34%. Margin against: 166,588. Yes carried only in Western Australia, Tasmania and the Federal Territories.</li><li><table class="res"><caption>1917 — formal vote by state</caption><tr><th>State</th><th>For</th><th>Against</th><th>Informal</th></tr>
+<tr><td>New South Wales</td><td>341,256</td><td>487,774</td><td>24,864</td></tr>
+<tr><td>Victoria</td><td>329,772</td><td>332,490</td><td>16,544</td></tr>
+<tr><td>Queensland</td><td>132,771</td><td>168,875</td><td>8,518</td></tr>
+<tr><td>South Australia</td><td>86,663</td><td>106,364</td><td>4,943</td></tr>
+<tr><td>Western Australia</td><td>84,116</td><td>46,522</td><td>4,955</td></tr>
+<tr><td>Tasmania</td><td>38,881</td><td>38,502</td><td>1,409</td></tr>
+<tr><td>Federal Territories</td><td>1,700</td><td>1,220</td><td>82</td></tr></table>
+Victoria flipped to No, by 2,718 votes. The AIF vote — 199,677 votes, 103,789 for, 93,910 against, 1,978 informal — is counted inside the state totals.</li><li>There is no Military Service Referendum Act 1917. The 1917 vote was held under the <em>War Precautions (Military Service Referendum) Regulations 1917</em> (Statutory Rules 1917 No. 290), Regulation 6.</li><li>Archbishop Daniel Mannix, the Catholic Archbishop of Melbourne, was the most prominent anti-conscription campaigner in the second campaign. In a passage printed in the <em>Richmond River Herald and Northern Districts Advertiser</em> on 16 November 1917, he advised readers to vote No if they judged conscription not good for Australia, called conscription a form of military slavery, and urged every man, woman and child to throw themselves into the fight against it.</li><li>Five Gunditjmara brothers from Lake Condah — Alfred, Leonard, Edward, Frederick and Herbert Lovett — enlisted in the First World War and fought overseas, while the country argued about whether men should be made to serve. They first had to get around the Defence Act, which kept men of “substantially non-European descent” out of the Australian Imperial Force. Alfred fought on the Somme in 1916, at Pozières and Mouquet Farm. Frederick served with the 4th Light Horse in Palestine. All five came home.</li></ul></div>
+<div class="box amber"><h3>Disputed / not settled</h3><ul><li><span class="amber-mark" aria-hidden="true"></span><strong>Why was Australia so divided?</strong> The papers cannot settle why any one voter chose Yes or No, or whether the country should have conscripted men for overseas service.</li><li><span class="amber-mark" aria-hidden="true"></span><strong>How did the soldiers vote?</strong> On 19 December 1916 Hughes said the AIF vote abroad was “substantially in favour” — and that a request from the Imperial Military Authorities stopped him publishing a detailed return. Asked for the percentage, he said: “I cannot tell the House that.” No percentage is given in this case.</li><li><span class="amber-mark" aria-hidden="true"></span><strong>Where did Mannix speak?</strong> The newspaper does not state a venue for his speech, so none is claimed. Do not confuse it with <em>The Case of Ireland</em>, his November 1917 speech at Richmond Racecourse, Melbourne, about Ireland — a different speech, about a different question.</li><li><span class="amber-mark" aria-hidden="true"></span><strong>Two figures in one secondary source are wrong.</strong> The Museum of Australian Democracy lists the 1916 national Yes share as 49.39% and the South Australian No vote as 119,263. The correct figures are 48.39% and 119,236. Some later sources also render the 1917 question as “the Australian Imperial Forces overseas” — modernised paraphrases of the official “Australian Imperial Force Oversea”.</li></ul></div></div></section><!-- 4 --><section class="card" aria-labelledby="h-witnesses"><h2 id="h-witnesses">Three witnesses</h2>
+<p>Each witness is asked the same three questions: <strong>What did they say they saw? · Could they really have seen it? · Why might they say it?</strong> The figures below are plain silhouettes — they are not likenesses.</p>
+<article class="witness"><svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette, not a likeness of W. M. Hughes"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#3a2e20"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#3a2e20"/><path d="M28 30h54v6H28z" fill="#3a2e20"/></svg><div><h3>Witness 1 — W. M. Hughes, Prime Minister, 14 September and 19 December 1916</h3><p>He moved the bill in the House on 14 September 1916, and answered questions about the soldiers’ vote on 19 December 1916:</p><blockquote>“This is a Bill for an Act to enable the people to express their opinion as to the advisableness of extending the power which the Government now has over citizens for military service within the Commonwealth to service outside the Commonwealth.”</blockquote><blockquote>“I think that I ought to say that the Government regard the measure as vital to their policy.”</blockquote><blockquote>“I should be very glad to make such a return public did not a request from the Imperial Military Authorities preclude me from doing so.”</blockquote>
+<p class="q">What did they say they saw?</p><p>That the government needed the power, that it was vital to its policy, and that the soldiers’ vote abroad was “substantially in favour”.</p>
+<p class="q">Could they really have seen it?</p><p>He was Prime Minister. He could state government policy, and report what he said he had been told about the soldiers’ vote. He was not an eyewitness of a counting table overseas — and he himself said a detailed return would not be published.</p>
+<p class="q">Why might they say it?</p><p>In September he was asking the House to pass the machinery for the vote. In December he was answering a question about rumours, while refusing a breakdown of the figures.</p>
+<p class="cite">Citation: Commonwealth, House of Representatives, 14 September 1916 (Historic Hansard, vol. 79) and 19 December 1916 (vol. 80).</p></div></article><article class="witness"><svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette, not a likeness of Frank Brennan"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#2e3a2e"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#2e3a2e"/><path d="M30 28h50l-6-12H36z" fill="#2e3a2e"/></svg><div><h3>Witness 2 — Frank Brennan, Labor member for Batman, 14 September 1916</h3><p>He spoke against the bill in the same debate, in his own party’s government:</p><blockquote>“My attitude is not only to vote against the iniquitous proposal to coerce all free Australian citizens, but also to oppose whole-heartedly every step … which is designed for that ulterior and objectionable object.”</blockquote>
+<p class="q">What did they say they saw?</p><p>That the bill was a “grave and gross breach of faith” by the Prime Minister, and “the misuse — to use a mild word — of a democratic instrument for an undemocratic purpose.”</p>
+<p class="q">Could they really have seen it?</p><p>Brennan was in the House. He was arguing about policy, promise and principle, not reporting from the front. He could know what Hughes had said in Parliament, and what the bill would allow. He could not, from that speech, prove how the country would vote.</p>
+<p class="q">Why might they say it?</p><p>He was a Labor member opposing his own Prime Minister, on a bill the government had called vital. The wording is fierce because the split in the party, and in the country, was already in the open.</p>
+<p class="cite">Citation: Commonwealth, House of Representatives, 14 September 1916 (Historic Hansard, vol. 79). The dots in the extract mark words shortened, not words that could not be read.</p></div></article><article class="witness"><svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette, not a likeness of a Lovett brother"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#4a3520"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#4a3520"/><path d="M28 30h54l-8-14H36z" fill="#4a3520"/></svg><div><h3>Witness 3 — The Lovett brothers, Lake Condah, Victoria</h3><p>Five Gunditjmara brothers — Alfred, Leonard, Edward, Frederick and Herbert Lovett — who volunteered to fight overseas while the country argued about compulsion. Their story is told here from a published record, not from quoted oral history:</p>
+<p class="q">What did they say they saw?</p><p>That they enlisted and fought overseas — Alfred on the Somme in 1916, Frederick in Palestine, the others on the Western Front — and all five came home, after first getting around a Defence Act rule that kept men of “substantially non-European descent” out of the AIF.</p>
+<p class="q">Could they really have seen it?</p><p>They were there, in France and Palestine, while the country argued at home about compulsion. Their service records are on the National Archives of Australia site. They cannot show how the country voted.</p>
+<p class="q">Why might they say it?</p><p>Because they volunteered to fight in a war their country was arguing about compelling men to join — and because the law they had to get around said who could serve, and who could not.</p>
+<p class="cite">Citation: Department of Veterans’ Affairs Anzac Portal, “Generations of Service: The Lovett Family”, a digital book about the family’s service; service records on the National Archives of Australia site.</p></div></article></section><!-- 5 --><section class="card" aria-labelledby="h-finding"><h2 id="h-finding">My finding</h2>
+<p>Circle one — tap the finding you think the evidence supports best. You can change your mind.</p>
+<ul class="finding" id="findingList"><li><button type="button" aria-pressed="false">The country voted No because it did not trust the government with compulsion in wartime</button></li><li><button type="button" aria-pressed="false">The country voted No because the question was about compulsion, not about supporting the war</button></li><li><button type="button" aria-pressed="false">The votes were close, and the country was genuinely split — neither side can claim the whole country</button></li><li><button type="button" aria-pressed="false">The soldiers’ vote and the home vote tell different stories</button></li><li><button type="button" aria-pressed="false">We can’t know why — the count shows how people voted, not why</button></li></ul><p class="small" id="findingStatus" aria-live="polite"></p>
+<label class="notes-label" for="note-evidence">The one piece of evidence that most changed my mind</label>
+<p class="small" style="margin:0 0 6px">Your notes — kept in this browser while you read.</p>
+<textarea id="note-evidence" placeholder="Write your notes here…"></textarea>
+<label class="notes-label" for="note-unknown">What I still can't know</label>
+<p class="small" style="margin:0 0 6px">Your notes — kept in this browser while you read.</p>
+<textarea id="note-unknown" placeholder="Write your notes here…"></textarea></section><!-- 6 --><section class="card" aria-labelledby="h-matters"><h2 id="h-matters">Why it still matters</h2><p>The government asked twice, in wartime, for a mandate to compel overseas service. Twice the formal national count was No, and close both times. The papers show what was asked, and how the vote fell. They do not show one motive — and they do not show that every soldier, or every Catholic, or every unionist, voted the same way. An archbishop called conscription a form of military slavery. Five brothers from Lake Condah volunteered to fight, in a war their country was arguing about compelling men to join. A country that would not give that power, in the middle of a war, is still worth arguing about — with the count in front of you, not instead of it.</p></section><!-- 7 --><section class="card" aria-labelledby="h-sleuths"><h2 id="h-sleuths">Super Sleuths</h2>
+<p>Six questions to investigate. There are no set answers here — use the evidence in this case, and write what you find.</p><div class="sleuth"><p class="qtext">1. The official question never used the word “conscription” — why not, and would it have changed the vote if it had?</p><label class="notes-label" for="s1">Your notes</label><textarea id="s1" placeholder="Write your notes here…"></textarea></div><div class="sleuth"><p class="qtext">2. Hughes said the AIF vote was “substantially in favour” but “I cannot tell the House that” — how much can you trust a claim with no number behind it?</p><label class="notes-label" for="s2">Your notes</label><textarea id="s2" placeholder="Write your notes here…"></textarea></div><div class="sleuth"><p class="qtext">3. Victoria voted Yes in 1916 and No in 1917, by 2,718 votes — what changed in a year, and can the papers in this file tell you?</p><label class="notes-label" for="s3">Your notes</label><textarea id="s3" placeholder="Write your notes here…"></textarea></div><div class="sleuth"><p class="qtext">4. Mannix called conscription a form of military slavery — is that an argument, or a slogan? What would make it one or the other?</p><label class="notes-label" for="s4">Your notes</label><textarea id="s4" placeholder="Write your notes here…"></textarea></div><div class="sleuth"><p class="qtext">5. Five Gunditjmara brothers volunteered while the country argued about compulsion — what does their story add that the count leaves out?</p><label class="notes-label" for="s5">Your notes</label><textarea id="s5" placeholder="Write your notes here…"></textarea></div><div class="sleuth"><p class="qtext">6. What is missing from all three witnesses — whose voice is not in the papers at all, and where would you look for it?</p><label class="notes-label" for="s6">Your notes</label><textarea id="s6" placeholder="Write your notes here…"></textarea></div></section><!-- 8 --><section class="card" aria-labelledby="h-teacher"><h2 id="h-teacher">Teacher notes</h2>
+<h3>Age guidance</h3><p>Readers 12+</p>
+<h3>Australian Curriculum v9</h3><p><strong>Year 9</strong> — Australia and the First World War, and the conscription debates (suggested codes AC9HH9K02, AC9HH9K03). Skills: AC9HH9S03 (origin, content, purpose and context of sources) and AC9HH9S04 (usefulness and reliability of sources as evidence).<br>Teachers should check codes against their current v9 release.</p>
+<h3>Country, and care</h3><p>This case is set across Australia, and at Lake Condah, on Gunditjmara Country in Victoria’s south-west, home of the Lovett brothers. It does not retell Indigenous oral accounts; the Lovett facts come from the Department of Veterans’ Affairs published record and National Archives service records. Follow the AIATSIS Code of Ethics (2020) and local community protocols before adding community voices.</p>
+<h3>Source conflicts, flagged</h3><ul class="plain"><li>Why Australia was so divided, and why any one voter chose Yes or No, is not settled by these papers.</li><li>The 1917 question is rendered as “the Australian Imperial Forces overseas” in some later sources; the contemporary official print says “Australian Imperial Force Oversea”.</li><li>One secondary source (Museum of Australian Democracy) gives wrong 1916 figures — 49.39% Yes and a South Australian No vote of 119,263. The correct figures are 48.39% and 119,236.</li><li>The venue of Mannix’s 1917 speech is not stated in the newspaper that printed it, so none is claimed.</li></ul>
+<p>This case was built from published colonial and archaeological sources only, and no consultation has taken place.</p></section><!-- 9 --><section class="card" aria-labelledby="h-sources"><h2 id="h-sources">Sources</h2>
+<ul class="plain"><li><em>Military Service Referendum Act 1916</em> (No. 27 of 1916), section 5 — the 1916 question (Federal Register of Legislation).</li><li>Commonwealth, House of Representatives, 14 September 1916 (Historic Hansard, vol. 79) — Hughes and Brennan.</li><li>Commonwealth, House of Representatives, 19 December 1916 (Historic Hansard, vol. 80) — Hughes on the soldiers’ vote.</li><li><em>War Precautions (Military Service Referendum) Regulations 1917</em> (Statutory Rules 1917 No. 290), Regulation 6; Statistical Returns presented to Parliament (Parliamentary Paper No. 51 of 1918) — the 1917 question.</li><li>Australian War Memorial, conscription referendums 1916 and 1917 — fact sheet; Australian Electoral Commission, plebiscites and voter turnout.</li><li>Parliamentary Handbook state tables, cross-checked against the Commonwealth <em>Official Year Book</em> — the 1916 and 1917 state figures.</li><li>Archbishop Daniel Mannix, reported in the <em>Richmond River Herald and Northern Districts Advertiser</em>, 16 November 1917, p. 2 (Trove nla.news-article125931449), reproduced by the Department of Veterans’ Affairs Anzac Portal, “Conscription: Great Debates”.</li><li>Department of Veterans’ Affairs Anzac Portal, “Generations of Service: The Lovett Family” (digital book); service records, National Archives of Australia.</li><li>Robin McKean, <em>Are We There Yet?</em> (Reopen the Record, Book Three), chapter “The 1916 and 1917 conscription votes”.</li></ul>
+<h3>Linked cases by the same author</h3><ul class="plain"><li><a href="https://robmac10.github.io/federation-case/" target="_blank" rel="noopener">Federation</a> — for how the Commonwealth was formed, fifteen years before the first vote.</li><li><a href="https://robmac10.github.io/centaur-case/" target="_blank" rel="noopener">The hospital ship Centaur, 1943</a> — for Australia in the next world war.</li></ul>
+<p class="small">Reopen the Record: Australian Histories — by Robin McKean.</p></section></div>
+<script>
+(function(){
+  var easyBtn=document.getElementById('easyBtn');
+  easyBtn.addEventListener('click',function(){
+    var on=document.documentElement.classList.toggle('easy');
+    easyBtn.setAttribute('aria-pressed', on?'true':'false');
+    easyBtn.textContent= on?'Turn off':'Turn on';
+  });
+  // Timeline: tap to hold place
+  var items=document.querySelectorAll('#timeline li');
+  items.forEach(function(li){
+    var btn=li.querySelector('button');
+    btn.addEventListener('click',function(){
+      items.forEach(function(x){x.classList.remove('active');});
+      li.classList.add('active');
+    });
+  });
+  // My finding: circle one (in-memory only for this reading session)
+  var findingBtns=document.querySelectorAll('#findingList button');
+  var status=document.getElementById('findingStatus');
+  findingBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      findingBtns.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      b.setAttribute('aria-pressed','true');
+      status.textContent='Your finding: '+b.textContent.trim();
+    });
+  });
+  // Notes are held in this browser tab only while reading — nothing is sent anywhere.
+  // (In-memory state only; no storage is used.)
+  var notes={};
+  document.querySelectorAll('textarea').forEach(function(t){
+    t.addEventListener('input',function(){ notes[t.id]=t.value; });
+  });
+})();
+</script>
+</body>
+</html>

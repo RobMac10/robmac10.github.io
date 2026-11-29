@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>The Holocaust, and what Australia knew, 1938–1945</title>
+<style>
+:root{
+  --parchment:#f6ead0; --parchment2:#efe0bc; --paper:#fffaf0; --ink:#2b2118; --muted:#6b5d4f;
+  --green:#1f6b3a; --green-bg:#e3f0e3; --green-border:#7fb08a;
+  --amber:#8a5a00; --amber-bg:#fdf0d0; --amber-border:#d9a441;
+  --accent:#7a3b1e; --line:#d8c49a; --card:#fffdf7;
+  --radius:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --parchment:#221c14; --parchment2:#2a2318; --paper:#2e271c; --ink:#f3e9d2; --muted:#c9b99a; --green-bg:#1e3524; --amber-bg:#3a2e12; --card:#2e271c; --line:#5a4a2e; }
+}
+*{box-sizing:border-box}
+html{font-size:17px}
+html.easy{font-size:20px}
+body{margin:0;background:var(--parchment);color:var(--ink);font-family: Georgia, "Times New Roman", serif;line-height:1.65}
+a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:20px 18px 48px}
+.series{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 6px}
+h1{font-size:2rem;line-height:1.2;margin:0 0 10px}
+.sub{font-size:1.05rem;color:var(--muted);margin:0 0 18px;max-width:42em}
+.age{display:inline-block;font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:.85rem;font-weight:700;letter-spacing:.04em;background:var(--paper);border:2px solid var(--accent);color:var(--accent);padding:4px 12px;border-radius:999px;margin:0 0 12px}
+h2{font-size:1.45rem;line-height:1.25;margin:0 0 12px;border-bottom:2px solid var(--line);padding-bottom:8px}
+h3{font-size:1.1rem;margin:18px 0 6px}
+p,li{font-size:1rem}
+.topbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px;margin-bottom:18px}
+.toggle{display:flex;align-items:center;gap:10px;font-family:system-ui,sans-serif;font-size:.95rem}
+.toggle button{min-height:44px;min-width:44px;padding:8px 16px;border-radius:999px;border:2px solid var(--accent);background:var(--accent);color:#fff;font-weight:700;cursor:pointer;font-size:.95rem}
+.toggle button[aria-pressed="true"]{background:var(--paper);color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 20px 8px;margin-bottom:18px}
+.notebook{background:#fff8e6;border:1px dashed #b89a5a;border-radius:10px;padding:18px}
+.badge{display:inline-block;font-family:system-ui,sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--amber-bg);border:1px solid var(--amber-border);color:var(--amber);padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.notebook p{font-style:italic}
+.notebook p:last-child{font-style:normal;font-weight:700;text-align:right;font-size:1.2rem}
+.timeline{list-style:none;margin:14px 0 16px;padding:0}
+.timeline li{margin:0}
+.timeline button{width:100%;text-align:left;display:flex;gap:14px;align-items:flex-start;background:transparent;border:0;border-left:3px solid var(--line);padding:12px 12px 12px 16px;cursor:pointer;color:var(--ink);font-family:inherit;font-size:1rem;line-height:1.5;min-height:44px}
+.timeline button:hover,.timeline button:focus-visible{background:var(--paper)}
+.timeline li.active button{border-left-color:var(--accent);background:var(--paper)}
+.tdate{flex:0 0 148px;font-weight:700;color:var(--accent)}
+@media(max-width:560px){.timeline button{flex-direction:column;gap:2px}.tdate{flex:none} h1{font-size:1.7rem}}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:12px}
+@media(max-width:640px){.cols{grid-template-columns:1fr}}
+.box{border-radius:10px;padding:14px 16px 6px}
+.box.green{background:var(--green-bg);border:1px solid var(--green-border)}
+.box.amber{background:var(--amber-bg);border:1px solid var(--amber-border)}
+.box h3{margin-top:0}
+.box.green h3{color:var(--green)} .box.amber h3{color:var(--amber)}
+.box ul{padding-left:20px;margin:0 0 10px} .box li{margin-bottom:8px}
+.amber-mark{display:inline-block;width:10px;height:10px;border-radius:50%;background:#d9a441;border:1px solid #8a5a00;vertical-align:middle;margin-right:6px}
+.witness{display:grid;grid-template-columns:110px 1fr;gap:18px;margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.witness:last-child{border-bottom:0}
+@media(max-width:560px){.witness{grid-template-columns:1fr}.silhouette{margin:0 auto}}
+.silhouette{width:110px;height:140px}
+.q{font-weight:700;margin:12px 0 2px}
+.cite{font-size:.92rem;color:var(--muted);border-left:3px solid var(--line);padding-left:12px;margin:12px 0}
+blockquote{margin:10px 0;padding:12px 16px;background:var(--paper);border:1px solid var(--line);border-radius:8px;font-style:italic}
+.finding{list-style:none;padding:0;margin:0 0 14px}
+.finding li{margin-bottom:10px}
+.finding button{width:100%;text-align:left;padding:14px 16px 14px 48px;position:relative;background:var(--paper);border:2px solid var(--line);border-radius:999px;cursor:pointer;font-family:inherit;font-size:1rem;color:var(--ink);min-height:52px;line-height:1.45}
+.finding button::before{content:"";position:absolute;left:14px;top:50%;transform:translateY(-50%);width:20px;height:20px;border-radius:50%;border:2px solid var(--muted);background:transparent}
+.finding button[aria-pressed="true"]{border-color:var(--accent);font-weight:700}
+.finding button[aria-pressed="true"]::before{background:var(--accent);border-color:var(--accent);box-shadow:inset 0 0 0 4px var(--paper)}
+label.notes-label{display:block;font-weight:700;margin:16px 0 6px}
+textarea{width:100%;min-height:96px;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font-family:inherit;font-size:1rem;line-height:1.5;resize:vertical}
+.sleuth{margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.sleuth:last-child{border-bottom:0}
+.sleuth p.qtext{font-weight:700;margin:0 0 4px}
+.small{font-size:.9rem;color:var(--muted)}
+ul.plain{padding-left:20px} ul.plain li{margin-bottom:8px}
+.links-box{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.box.then{background:var(--paper);border:1px solid var(--line)}
+.box.now{background:var(--amber-bg);border:1px solid var(--amber-border)}
+.box.then h3,.box.now h3{color:var(--accent)}
+.box p{margin:0 0 10px}
+table.res{width:100%;border-collapse:collapse;font-size:.92rem;margin:0 0 12px}
+table.res th,table.res td{border:1px solid var(--line);padding:6px 8px;text-align:right}
+table.res th:first-child,table.res td:first-child{text-align:left}
+table.res caption{text-align:left;font-weight:700;margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="series">Reopen the Record: Australian Histories</p>
+<h1>What did Australia know, and what did it do?</h1><p class="age">Readers 12+</p><p class="sub">The Holocaust, and what Australia knew, 1938–1945. A cold case for readers in Years 9–10, about Évian, a front page in 1942, and who Australia would — and would not — take in.</p>
+<div class="topbar"><span class="small">Reading help</span><div class="toggle">
+<span id="easy-label">Easy-read — larger text</span>
+<button type="button" id="easyBtn" aria-pressed="false" aria-labelledby="easy-label">Turn on</button></div></div>
+<div class="links-box"><strong>Two cases that go with this one — read them there, not remade here:</strong>
+<ul class="plain" style="margin-bottom:4px"><li><a href="https://robmac10.github.io/centaur-case/" target="_blank" rel="noopener">The hospital ship Centaur, 1943</a> — for the war brought close to home, off the Queensland coast.</li><li><a href="https://robmac10.github.io/atomic-bomb-case/" target="_blank" rel="noopener">The atomic bomb and the end of the war, August 1945</a> — for how the war ended, and what Australia was told about it.</li></ul></div>
+<!-- 1 --><section class="card" aria-labelledby="h-notebook"><h2 id="h-notebook">A notebook found on the shelf</h2>
+<div class="notebook"><span class="badge">A constructed notebook · not a historical document</span><p>On a shelf at home there is a box of newspaper cuttings. Nobody remembers who put it together. The pages are soft at the edges, and the print is small.</p><p>On the front someone has written two dates: 1938 and 1942. And one question, underlined twice: <em>What did we know?</em></p><p>In 1938 Australia’s delegate spoke at Évian, in France, about refugees. In 1942 a Melbourne paper put “ANNIHILATION OF JEWS” on its front page. Between those two dates, a door was opened a little — and mostly kept shut.</p><p>This case tries to follow the record, step by step, and to say plainly what is agreed, and what is still not settled.</p><p>Read</p></div></section><!-- 2 --><section class="card" aria-labelledby="h-place"><h2 id="h-place">Place and time</h2>
+<p>This case is set in <strong>Australia</strong> — in Canberra, where the government decided, and in Melbourne, where the papers printed what they knew — and at <strong>Évian-les-Bains, in France</strong>, where thirty-two countries met in July 1938. No single Aboriginal Country is named in this chapter; the decisions it follows were made in the parliament and the press.</p><p>The story runs as below. Tap a date to hold your place in the timeline.</p>
+<ul class="timeline" id="timeline"><li><button type="button"><span class="tdate">1933</span><span>The Nazi Party takes power in Germany. German Jews are stripped of rights, attacked, and forced out of work and public life.</span></button></li><li><button type="button"><span class="tdate">1935</span><span>The Nuremberg Laws make that persecution official.</span></button></li><li><button type="button"><span class="tdate">March 1938</span><span>Germany annexes Austria. Many people try to leave.</span></button></li><li><button type="button"><span class="tdate">6–15 July 1938</span><span>Thirty-two countries meet at Évian-les-Bains, France, to discuss refugees. Australia’s delegate, T. W. White, speaks on 7 July.</span></button></li><li><button type="button"><span class="tdate">November 1938</span><span>The attacks that became known as Kristallnacht.</span></button></li><li><button type="button"><span class="tdate">1 December 1938</span><span>John McEwen tells the House Australia will receive up to 15,000 refugees over three years.</span></button></li><li><button type="button"><span class="tdate">July 1940</span><span>HMT Dunera brings 2,542 people to Australia as “enemy aliens” — most of them Jewish refugees.</span></button></li><li><button type="button"><span class="tdate">From 1941</span><span>Nazi Germany and its collaborators carry out the mass murder of Europe’s Jews.</span></button></li><li><button type="button"><span class="tdate">17 December 1942</span><span>The Allied governments issue a joint declaration, read by Anthony Eden in the British House of Commons.</span></button></li><li><button type="button"><span class="tdate">18 December 1942</span><span>The Argus (Melbourne) puts “ANNIHILATION OF JEWS” on its front page.</span></button></li><li><button type="button"><span class="tdate">11 August 1944</span><span>The Australian Jewish News (Melbourne) prints a report, via London, on Oswiecim — the camp the Germans called Auschwitz.</span></button></li><li><button type="button"><span class="tdate">1944</span><span>The Commonwealth rejects the Kimberley Jewish settlement plan.</span></button></li><li><button type="button"><span class="tdate">1933–1945</span><span>The United States Holocaust Memorial Museum states that Nazi Germany, its allies and collaborators murdered six million Jewish people.</span></button></li></ul></section><!-- 3 --><section class="card" aria-labelledby="h-agreed"><h2 id="h-agreed">What is agreed</h2><p class="small">Content warning: this case is about persecution and mass murder, and about what was said and printed in Australia. There are no graphic images and no photographs of victims. One official Australian statement uses racist language of the period. It is quoted short, with a warning, because it was Australia’s official wording at Évian.</p>
+<div class="cols"><div class="box green"><h3>✓ Agreed</h3><ul><li>From 1933, Nazi Germany persecuted Jews in Germany, and later in the lands it occupied. In 1935 the Nuremberg Laws made that persecution official. In March 1938 Germany annexed Austria.</li><li>Évian, 6–15 July 1938. T. W. White, Minister for Trade and Customs, spoke for Australia on 7 July 1938. After speaking of “the unhappy plight of German and Austrian Jews,” he said Australia could not do more:</li><li><blockquote>“It will no doubt be appreciated also that, as we have no real racial problem, we are not desirous of importing one by encouraging any scheme of large-scale foreign migration.”</blockquote>
+That is the wording as printed in the 1938 <em>Proceedings of the Intergovernmental Committee, Evian</em> (Imprimeries réunies de Chambéry, 1938), as reproduced by 70 Voices. A later parliamentary motion, in 2008, quotes the sentence with the plural, “racial problems”. That is a motion, not the proceedings.</li><li>John McEwen, Minister for the Interior, 1 December 1938: Australia would “assist to the extent of receiving up to 15,000 refugees over a term of three years” — refugees, not Jews specifically; the statement divides refugees into Aryans, non-Aryan Christians and Jews. Arrivals 1933–1939 were about 7,000–8,000, not a single figure (about 7,200 by September 1939 on one historian’s count, about 7,000 on another, about 9,000 for the whole of the 1930s on a third). The war, which began in September 1939, limited how many people could actually travel.</li><li>From 1941, mass murder of Europe’s Jews. Allied joint declaration, 17 December 1942, read by Eden. <em>The Argus</em> printed a front-page report the next day, 18 December 1942, under the heading “ANNIHILATION OF JEWS”:</li><li><blockquote>“Governments of the Allied nations have made a joint declaration on the German extermination of the Jews in German occupied Europe.”</blockquote>
+<blockquote>“The Allied Governments condemned in the strongest terms these brutalities. They reaffirmed their solemn resolution to ensure that those responsible for these crimes would not escape retribution.”</blockquote>
+The full declaration (about 279 words, UK Hansard, vol. 385, cc2082–7) is printed in full in the book chapter. Australia is not named in the list of governments in Eden’s text.</li><li><em>Australian Jewish News</em> (Melbourne), 11 August 1944, headed its article “Inside Details Of The Mass Slaughter In Oswiecim,” and began: “LONDON. We recently received certain inside information on the horrible crimes committed by the Nazis in the Oswiecim camp. Some of these details we present here.” The article then gave figures and named alleged methods and officials. Those details are not repeated here. This was a Jewish community newspaper, printing, in 1944, what it said it had received via London. It is not the general press.</li><li>The Jewish community’s own leaders in Australia did not speak with one voice for taking refugees in. In 1938 the Australian Jewish Welfare Society’s leaders opposed large-scale refugee intake. Sir Isaac Isaacs said: “It is no part of the objects or purposes of the Jewish Welfare Society to procure the immigration of these unfortunates into Australia…” In Melbourne, in April 1938, Isaac Herbert Boas said only “carefully selected Jews” should be assisted. That is not a voice in favour of taking refugees in. It is shown because it is what the record says.</li><li>Isaac N. Steinberg arrived in Australia in May 1939, for the Freeland League, to investigate a Jewish settlement in the Kimberley — seven million acres, for 75,000 refugees. The Western Australian government approved it in principle. The Commonwealth rejected it in 1944. He wrote about it in <em>Australia: The Unpromised Land</em> (Victor Gollancz, London, 1948) — a book written in 1948, looking back at a visit in 1939–43. It is not a wartime statement, and Steinberg was a visiting representative, not an Australian Jewish leader.</li><li>In July 1940 Britain deported 2,542 people as “enemy aliens” on HMT <em>Dunera</em> — most of them Jewish refugees, with Italian and German prisoners of war and some Nazi sympathisers among them. They were robbed and beaten on the voyage, and interned at Hay in New South Wales and then Tatura in Victoria, some until 1945. This is paraphrased from Benzion Patkin, <em>The Dunera Internees</em> (Cassell Australia, 1979), based on interviews and memories of the internees. No lines are quoted from the interviews.</li><li>The United States Holocaust Memorial Museum states that Nazi Germany, its allies and collaborators murdered six million Jewish people.</li></ul></div>
+<div class="box amber"><h3>Disputed / not settled</h3><ul><li><span class="amber-mark" aria-hidden="true"></span><strong>What did any one Australian know, or believe?</strong> These papers cannot settle that, or how widely each report was read or trusted.</li><li><span class="amber-mark" aria-hidden="true"></span><strong>The Evian wording, absolutely.</strong> The 1938 printed proceedings and the National Archives file A434, 50/2/41837 were not inspected for the book draft; they would settle the wording absolutely. The wording used here is the fullest reproduction found, citing the printed proceedings directly.</li><li><span class="amber-mark" aria-hidden="true"></span><strong>McEwen’s Hansard citation.</strong> <em>Commonwealth Parliamentary Debates</em>, vol. 158, pp. 2534–36, should still be checked against the printed Hansard before print.</li><li><span class="amber-mark" aria-hidden="true"></span><strong>The Dunera book.</strong> <em>The Dunera Internees</em> is out of print, and the rights-holder has not yet been traced. This case paraphrases the facts; it does not quote from the interviews.</li><li><span class="amber-mark" aria-hidden="true"></span><strong>An Australian Jewish voice from the time.</strong> The Executive Council of Australian Jewry did not exist during the period in question — it was created in 1944 — so there is no ECAJ statement from 1938–42 to cite.</li></ul></div></div></section><!-- 4 --><section class="card" aria-labelledby="h-witnesses"><h2 id="h-witnesses">Three witnesses</h2>
+<p>Each witness is asked the same three questions: <strong>What did they say they saw? · Could they really have seen it? · Why might they say it?</strong> The figures below are plain silhouettes — they are not likenesses.</p>
+<p>A note on the language of the records: the Évian extract uses racist language of 1938 about Jewish refugees and about a “racial problem”. It is quoted short because it was Australia’s official statement.</p>
+<article class="witness"><svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette, not a likeness of T. W. White"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#3a2e20"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#3a2e20"/><path d="M28 30h54v6H28z" fill="#3a2e20"/></svg><div><h3>Witness 1 — T. W. White, Australia’s delegate at Évian, 7 July 1938</h3><p>Australia’s statement at Évian — Lieutenant-Colonel T. W. White, Minister for Trade and Customs, speaking for the Commonwealth to other governments, in public:</p><blockquote>“It will no doubt be appreciated also that, as we have no real racial problem, we are not desirous of importing one by encouraging any scheme of large-scale foreign migration.”</blockquote>
+<p class="q">What did they say they saw?</p><p>That Australia could not do more for “the unhappy plight of German and Austrian Jews”, and did not want to import a “racial problem” by large-scale foreign migration.</p>
+<p class="q">Could they really have seen it?</p><p>White was in Évian as Australia’s delegate. He was stating government policy on migration, not reporting as a witness from Germany or Austria. In July 1938 the later mass murder of 1941–45 had not yet taken the form it later took. He could know there was a refugee crisis. He was not an eyewitness of the death camps.</p>
+<p class="q">Why might they say it?</p><p>He was speaking for the Commonwealth Government, to other governments, in public. The wording defends a limited intake and a preference for British migration.</p>
+<p class="cite">Citation: Speech of Lieutenant-Colonel the Hon. T. W. White, Évian, 7 July 1938, <em>Proceedings of the Intergovernmental Committee, Evian, July 6th to 15th, 1938</em> (Imprimeries réunies de Chambéry, 1938), as reproduced by 70 Voices.</p></div></article><article class="witness"><svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette, not a likeness of a newspaper editor"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#2e3a2e"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#2e3a2e"/><path d="M30 28h50l-6-12H36z" fill="#2e3a2e"/></svg><div><h3>Witness 2 — The Argus (Melbourne), 18 December 1942</h3><p>A Melbourne morning paper, front-page report of the Allied declaration, under the heading “ANNIHILATION OF JEWS”:</p><blockquote>“Governments of the Allied nations have made a joint declaration on the German extermination of the Jews in German occupied Europe.”</blockquote><blockquote>“The Allied Governments condemned in the strongest terms these brutalities. They reaffirmed their solemn resolution to ensure that those responsible for these crimes would not escape retribution.”</blockquote>
+<p class="q">What did they say they saw?</p><p>That the Allied governments had declared Germany was carrying out Hitler’s intention to exterminate the Jewish people, and had resolved that those responsible would not escape retribution.</p>
+<p class="q">Could they really have seen it?</p><p>The paper was reporting a formal Allied declaration, on the front page, the day after it was made. It was in Melbourne, reporting from London — not at the camps. The item is short, and it sits among longer war stories.</p>
+<p class="q">Why might they say it?</p><p>The paper was reporting a formal declaration, not making its own claim. A front page shows what readers could read. It does not show what they believed.</p>
+<p class="cite">Citation: <em>The Argus</em> (Melbourne), 18 December 1942, p. 1 (Trove nla.news-article12010026). The declaration itself: Joint Declaration by Members of the United Nations, read by Anthony Eden, House of Commons, 17 December 1942, UK Hansard, vol. 385, cc2082–7.</p></div></article><article class="witness"><svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette, not a likeness of a Dunera internee"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#4a3520"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#4a3520"/><path d="M28 30h54l-8-14H36z" fill="#4a3520"/></svg><div><h3>Witness 3 — The men of the Dunera, 1940</h3><p>Jewish refugees and others deported from Britain as “enemy aliens” in July 1940. Their story is told here in paraphrase only — no lines are quoted from the interviews their account is based on:</p>
+<p class="q">What did they say they saw?</p><p>That 2,542 people were put aboard HMT <em>Dunera</em> at Liverpool — most of them Jewish refugees — were robbed and beaten on the voyage, and were interned at Hay in New South Wales and then Tatura in Victoria, some until 1945.</p>
+<p class="q">Could they really have seen it?</p><p>They lived it. Their accounts are in Benzion Patkin’s <em>The Dunera Internees</em> (1979), based on interviews and memories. This case paraphrases the facts; it does not quote from the interviews.</p>
+<p class="q">Why might they say it?</p><p>Because they are the refugee voice this chapter was missing — people Australia locked up while it was turning refugees away.</p>
+<p class="cite">Citation: Benzion Patkin, <em>The Dunera Internees</em> (Cassell Australia, 1979), based on interviews and memories of the internees. The book is out of print, and the rights-holder has not yet been traced.</p></div></article></section><!-- 5 --><section class="card" aria-labelledby="h-finding"><h2 id="h-finding">My finding</h2>
+<p>Circle one — tap the finding you think the evidence supports best. You can change your mind.</p>
+<ul class="finding" id="findingList"><li><button type="button" aria-pressed="false">Australia knew enough by December 1942, and did too little</button></li><li><button type="button" aria-pressed="false">Australia knew what was printed — but knowing and acting are different things</button></li><li><button type="button" aria-pressed="false">The Évian words show the door was shut before the worst was known</button></li><li><button type="button" aria-pressed="false">The papers show a country divided even inside its own Jewish community</button></li><li><button type="button" aria-pressed="false">We can’t know what any one Australian knew or believed</button></li></ul><p class="small" id="findingStatus" aria-live="polite"></p>
+<label class="notes-label" for="note-evidence">The one piece of evidence that most changed my mind</label>
+<p class="small" style="margin:0 0 6px">Your notes — kept in this browser while you read.</p>
+<textarea id="note-evidence" placeholder="Write your notes here…"></textarea>
+<label class="notes-label" for="note-unknown">What I still can't know</label>
+<p class="small" style="margin:0 0 6px">Your notes — kept in this browser while you read.</p>
+<textarea id="note-unknown" placeholder="Write your notes here…"></textarea></section><!-- 6 --><section class="card" aria-labelledby="h-matters"><h2 id="h-matters">Why it still matters</h2><p>By December 1942 a Melbourne morning paper had put “ANNIHILATION OF JEWS” on its front page. In 1938 Australia’s official words at Évian had been about not “importing” a “racial problem.” In 1944 a Jewish weekly in Melbourne was printing what it said it had received about a named camp. The papers show what was said, and what was in print. They do not show what was in every head. They also show who Australia would take in, and who it would not — a Jewish welfare leader who said it was not the Society’s business to bring refugees here, a visitor looking for land in the Kimberley, and the men of the <em>Dunera</em>, locked up as enemy aliens. Six million people were murdered. How a country reads that, and what it does with what it reads, is still the question.</p></section><!-- 7 --><section class="card" aria-labelledby="h-sleuths"><h2 id="h-sleuths">Super Sleuths</h2>
+<p>Six questions to investigate. There are no set answers here — use the evidence in this case, and write what you find.</p><div class="sleuth"><p class="qtext">1. White’s sentence uses the singular — “no real racial problem” — while a 2008 parliamentary motion quotes it in the plural. Why does one word matter, and which source would you trust?</p><label class="notes-label" for="s1">Your notes</label><textarea id="s1" placeholder="Write your notes here…"></textarea></div><div class="sleuth"><p class="qtext">2. McEwen promised up to 15,000 refugees over three years. About 7,000–8,000 arrived between 1933 and 1939. What closed the gap between the promise and the arrivals?</p><label class="notes-label" for="s2">Your notes</label><textarea id="s2" placeholder="Write your notes here…"></textarea></div><div class="sleuth"><p class="qtext">3. The Argus put the declaration on its front page on 18 December 1942. Does a front page prove that readers knew — or only that they could have known?</p><label class="notes-label" for="s3">Your notes</label><textarea id="s3" placeholder="Write your notes here…"></textarea></div><div class="sleuth"><p class="qtext">4. Sir Isaac Isaacs said it was no part of the Welfare Society’s objects to bring refugees to Australia. How do you weigh a community leader’s words against a government’s?</p><label class="notes-label" for="s4">Your notes</label><textarea id="s4" placeholder="Write your notes here…"></textarea></div><div class="sleuth"><p class="qtext">5. The men of the Dunera were brought here as “enemy aliens” and locked up — most of them Jewish refugees. What does that say about who Australia feared, and who it protected?</p><label class="notes-label" for="s5">Your notes</label><textarea id="s5" placeholder="Write your notes here…"></textarea></div><div class="sleuth"><p class="qtext">6. What is missing from all three witnesses — whose voice is not in the papers at all, and where would you look for it?</p><label class="notes-label" for="s6">Your notes</label><textarea id="s6" placeholder="Write your notes here…"></textarea></div></section><!-- 8 --><section class="card" aria-labelledby="h-teacher"><h2 id="h-teacher">Teacher notes</h2>
+<h3>Age guidance</h3><p>Readers 12+</p>
+<h3>Australian Curriculum v9</h3><p><strong>Year 10</strong> — the Second World War and the Holocaust (suggested codes AC9HH10K03, AC9HH10K04). Skills: AC9HH10S03 (origin, content, purpose and context of sources) and AC9HH10S04 (usefulness and reliability of sources as evidence).<br>Teachers should check codes against their current v9 release.</p>
+<h3>Country, and care</h3><p>This case is set in Australia — Canberra and Melbourne — and at Évian, in France. No single Aboriginal Country is named in this chapter. It does not retell Indigenous oral accounts; follow the AIATSIS Code of Ethics (2020) and local community protocols before adding community voices. Content warning: this case is about persecution and mass murder. There are no graphic images and no photographs of victims.</p>
+<h3>Source conflicts, flagged</h3><ul class="plain"><li>What any one Australian knew or believed, and how widely each report was read or trusted, is not settled.</li><li>The Évian wording would be settled absolutely only by the 1938 printed proceedings or National Archives file A434, 50/2/41837, neither inspected for the book draft.</li><li>McEwen’s Hansard citation (vol. 158, pp. 2534–36) should still be checked against the printed Hansard before print.</li><li>The Dunera account is paraphrase only; the rights-holder of Patkin’s book has not yet been traced.</li></ul>
+<p>This case was built from published colonial and archaeological sources only, and no consultation has taken place.</p></section><!-- 9 --><section class="card" aria-labelledby="h-sources"><h2 id="h-sources">Sources</h2>
+<ul class="plain"><li>T. W. White, Évian, 7 July 1938, <em>Proceedings of the Intergovernmental Committee, Evian, July 6th to 15th, 1938</em> (Imprimeries réunies de Chambéry, 1938), as reproduced by 70 Voices.</li><li>Commonwealth, House of Representatives, 1 December 1938 — <em>Commonwealth Parliamentary Debates</em>, vol. 158, pp. 2534–36 (John McEwen, up to 15,000 refugees over three years).</li><li>Joint Declaration by Members of the United Nations, read by Anthony Eden, House of Commons, 17 December 1942, UK Hansard, vol. 385, cc2082–7.</li><li><em>The Argus</em> (Melbourne), 18 December 1942, p. 1 (Trove nla.news-article12010026).</li><li><em>Australian Jewish News</em> (Melbourne), 11 August 1944, p. 4 (Trove nla.news-article262121951).</li><li>Benzion Patkin, <em>The Dunera Internees</em> (Cassell Australia, 1979) — paraphrased only; rights-holder not yet traced.</li><li>Isaac N. Steinberg, <em>Australia: The Unpromised Land</em> (Victor Gollancz, London, 1948) — a post-war memoir of a 1939–43 visit, labelled as such.</li><li><em>Journal of the Australian Jewish Historical Society</em>, June 1993 — the Australian Jewish Welfare Society’s 1938 position (Isaacs; Boas).</li><li>United States Holocaust Memorial Museum — six million Jewish people murdered.</li><li>Robin McKean, <em>Are We There Yet?</em> (Reopen the Record, Book Three), chapter “The Holocaust, and what Australia knew, 1938–1945”.</li></ul>
+<h3>Linked cases by the same author</h3><ul class="plain"><li><a href="https://robmac10.github.io/centaur-case/" target="_blank" rel="noopener">The hospital ship Centaur, 1943</a> — for the war brought close to home, off the Queensland coast.</li><li><a href="https://robmac10.github.io/atomic-bomb-case/" target="_blank" rel="noopener">The atomic bomb and the end of the war, August 1945</a> — for how the war ended, and what Australia was told about it.</li></ul>
+<p class="small">Reopen the Record: Australian Histories — by Robin McKean.</p></section></div>
+<script>
+(function(){
+  var easyBtn=document.getElementById('easyBtn');
+  easyBtn.addEventListener('click',function(){
+    var on=document.documentElement.classList.toggle('easy');
+    easyBtn.setAttribute('aria-pressed', on?'true':'false');
+    easyBtn.textContent= on?'Turn off':'Turn on';
+  });
+  // Timeline: tap to hold place
+  var items=document.querySelectorAll('#timeline li');
+  items.forEach(function(li){
+    var btn=li.querySelector('button');
+    btn.addEventListener('click',function(){
+      items.forEach(function(x){x.classList.remove('active');});
+      li.classList.add('active');
+    });
+  });
+  // My finding: circle one (in-memory only for this reading session)
+  var findingBtns=document.querySelectorAll('#findingList button');
+  var status=document.getElementById('findingStatus');
+  findingBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      findingBtns.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      b.setAttribute('aria-pressed','true');
+      status.textContent='Your finding: '+b.textContent.trim();
+    });
+  });
+  // Notes are held in this browser tab only while reading — nothing is sent anywhere.
+  // (In-memory state only; no storage is used.)
+  var notes={};
+  document.querySelectorAll('textarea').forEach(function(t){
+    t.addEventListener('input',function(){ notes[t.id]=t.value; });
+  });
+})();
+</script>
+</body>
+</html>

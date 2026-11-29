@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>The 1967 referendum</title>
+<style>
+:root{
+  --parchment:#f6ead0; --parchment2:#efe0bc; --paper:#fffaf0; --ink:#2b2118; --muted:#6b5d4f;
+  --green:#1f6b3a; --green-bg:#e3f0e3; --green-border:#7fb08a;
+  --amber:#8a5a00; --amber-bg:#fdf0d0; --amber-border:#d9a441;
+  --accent:#7a3b1e; --line:#d8c49a; --card:#fffdf7;
+  --radius:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --parchment:#221c14; --parchment2:#2a2318; --paper:#2e271c; --ink:#f3e9d2; --muted:#c9b99a; --green-bg:#1e3524; --amber-bg:#3a2e12; --card:#2e271c; --line:#5a4a2e; }
+}
+*{box-sizing:border-box}
+html{font-size:17px}
+html.easy{font-size:20px}
+body{margin:0;background:var(--parchment);color:var(--ink);font-family: Georgia, "Times New Roman", serif;line-height:1.65}
+a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:20px 18px 48px}
+.series{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 6px}
+h1{font-size:2rem;line-height:1.2;margin:0 0 10px}
+.sub{font-size:1.05rem;color:var(--muted);margin:0 0 18px;max-width:42em}
+.age{display:inline-block;font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:.85rem;font-weight:700;letter-spacing:.04em;background:var(--paper);border:2px solid var(--accent);color:var(--accent);padding:4px 12px;border-radius:999px;margin:0 0 12px}
+h2{font-size:1.45rem;line-height:1.25;margin:0 0 12px;border-bottom:2px solid var(--line);padding-bottom:8px}
+h3{font-size:1.1rem;margin:18px 0 6px}
+p,li{font-size:1rem}
+.topbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px;margin-bottom:18px}
+.toggle{display:flex;align-items:center;gap:10px;font-family:system-ui,sans-serif;font-size:.95rem}
+.toggle button{min-height:44px;min-width:44px;padding:8px 16px;border-radius:999px;border:2px solid var(--accent);background:var(--accent);color:#fff;font-weight:700;cursor:pointer;font-size:.95rem}
+.toggle button[aria-pressed="true"]{background:var(--paper);color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 20px 8px;margin-bottom:18px}
+.notebook{background:#fff8e6;border:1px dashed #b89a5a;border-radius:10px;padding:18px}
+.badge{display:inline-block;font-family:system-ui,sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--amber-bg);border:1px solid var(--amber-border);color:var(--amber);padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.notebook p{font-style:italic}
+.notebook p:last-child{font-style:normal;font-weight:700;text-align:right;font-size:1.2rem}
+.timeline{list-style:none;margin:14px 0 16px;padding:0}
+.timeline li{margin:0}
+.timeline button{width:100%;text-align:left;display:flex;gap:14px;align-items:flex-start;background:transparent;border:0;border-left:3px solid var(--line);padding:12px 12px 12px 16px;cursor:pointer;color:var(--ink);font-family:inherit;font-size:1rem;line-height:1.5;min-height:44px}
+.timeline button:hover,.timeline button:focus-visible{background:var(--paper)}
+.timeline li.active button{border-left-color:var(--accent);background:var(--paper)}
+.tdate{flex:0 0 148px;font-weight:700;color:var(--accent)}
+@media(max-width:560px){.timeline button{flex-direction:column;gap:2px}.tdate{flex:none} h1{font-size:1.7rem}}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:12px}
+@media(max-width:640px){.cols{grid-template-columns:1fr}}
+.box{border-radius:10px;padding:14px 16px 6px}
+.box.green{background:var(--green-bg);border:1px solid var(--green-border)}
+.box.amber{background:var(--amber-bg);border:1px solid var(--amber-border)}
+.box h3{margin-top:0}
+.box.green h3{color:var(--green)} .box.amber h3{color:var(--amber)}
+.box ul{padding-left:20px;margin:0 0 10px} .box li{margin-bottom:8px}
+.amber-mark{display:inline-block;width:10px;height:10px;border-radius:50%;background:#d9a441;border:1px solid #8a5a00;vertical-align:middle;margin-right:6px}
+.witness{display:grid;grid-template-columns:110px 1fr;gap:18px;margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.witness:last-child{border-bottom:0}
+@media(max-width:560px){.witness{grid-template-columns:1fr}.silhouette{margin:0 auto}}
+.silhouette{width:110px;height:140px}
+.q{font-weight:700;margin:12px 0 2px}
+.cite{font-size:.92rem;color:var(--muted);border-left:3px solid var(--line);padding-left:12px;margin:12px 0}
+blockquote{margin:10px 0;padding:12px 16px;background:var(--paper);border:1px solid var(--line);border-radius:8px;font-style:italic}
+.finding{list-style:none;padding:0;margin:0 0 14px}
+.finding li{margin-bottom:10px}
+.finding button{width:100%;text-align:left;padding:14px 16px 14px 48px;position:relative;background:var(--paper);border:2px solid var(--line);border-radius:999px;cursor:pointer;font-family:inherit;font-size:1rem;color:var(--ink);min-height:52px;line-height:1.45}
+.finding button::before{content:"";position:absolute;left:14px;top:50%;transform:translateY(-50%);width:20px;height:20px;border-radius:50%;border:2px solid var(--muted);background:transparent}
+.finding button[aria-pressed="true"]{border-color:var(--accent);font-weight:700}
+.finding button[aria-pressed="true"]::before{background:var(--accent);border-color:var(--accent);box-shadow:inset 0 0 0 4px var(--paper)}
+label.notes-label{display:block;font-weight:700;margin:16px 0 6px}
+textarea{width:100%;min-height:96px;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font-family:inherit;font-size:1rem;line-height:1.5;resize:vertical}
+.sleuth{margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.sleuth:last-child{border-bottom:0}
+.sleuth p.qtext{font-weight:700;margin:0 0 4px}
+.small{font-size:.9rem;color:var(--muted)}
+ul.plain{padding-left:20px} ul.plain li{margin-bottom:8px}
+.links-box{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.box.then{background:var(--paper);border:1px solid var(--line)}
+.box.now{background:var(--amber-bg);border:1px solid var(--amber-border)}
+.box.then h3,.box.now h3{color:var(--accent)}
+.box p{margin:0 0 10px}
+table.res{width:100%;border-collapse:collapse;font-size:.92rem;margin:0 0 12px}
+table.res th,table.res td{border:1px solid var(--line);padding:6px 8px;text-align:right}
+table.res th:first-child,table.res td:first-child{text-align:left}
+table.res caption{text-align:left;font-weight:700;margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="series">Reopen the Record: Australian Histories</p>
+<h1>What did Australians vote for in 1967 — and what did they think they were voting for?</h1><p class="age">Readers 12+</p><p class="sub">The 1967 referendum. A cold case for readers in Years 9–10, about a ballot paper, a very large Yes, and the gap between memory and what was actually asked.</p>
+<div class="topbar"><span class="small">Reading help</span><div class="toggle">
+<span id="easy-label">Easy-read — larger text</span>
+<button type="button" id="easyBtn" aria-pressed="false" aria-labelledby="easy-label">Turn on</button></div></div>
+<div class="links-box"><strong>Two cases that go with this one — read them there, not remade here:</strong>
+<ul class="plain" style="margin-bottom:4px"><li><a href="https://robmac10.github.io/mabo-case/" target="_blank" rel="noopener">Mabo, 1982–1992</a> — for the land question that was still to be argued after 1967.</li><li><a href="https://robmac10.github.io/federation-case/" target="_blank" rel="noopener">Federation</a> — for the Constitution the referendum changed.</li></ul></div>
+<!-- 1 --><section class="card" aria-labelledby="h-notebook"><h2 id="h-notebook">A notebook found on the shelf</h2>
+<div class="notebook"><span class="badge">A constructed notebook · not a historical document</span><p>On a shelf at home there is a ballot paper, kept flat between two sheets of card. Nobody remembers who kept it. The paper is soft at the edges, and the print is small.</p><p>On the front someone has written one date: 27 May 1967. And one number, underlined twice: <em>90.77%</em>.</p><p>It is still remembered as a great national Yes. But the paper asks a narrower question than the memory does — and the vote was not about what most people think it was about.</p><p>This case tries to follow the record, step by step, and to say plainly what is agreed, and what is still not settled.</p><p>Read</p></div></section><!-- 2 --><section class="card" aria-labelledby="h-place"><h2 id="h-place">Place and time</h2>
+<p>This case is set across <strong>Australia</strong>, at ballot boxes in every state on 27 May 1967. People in the Australian Capital Territory and the Northern Territory did not vote — the Constitution did not allow it until 1977. No single Aboriginal Country is named in this chapter; the change it follows was to the Constitution itself.</p><p>The story runs as below. Tap a date to hold your place in the timeline.</p>
+<ul class="timeline" id="timeline"><li><button type="button"><span class="tdate">21 May 1962</span><span>The Commonwealth Electoral Act 1962 is assented to — it had already given Aboriginal and Torres Strait Islander people the federal vote.</span></button></li><li><button type="button"><span class="tdate">18 June 1962</span><span>The 1962 Act comes into force. Enrolment is voluntary, not compulsory, until 1984.</span></button></li><li><button type="button"><span class="tdate">27 May 1967</span><span>Polling day. Two questions are asked. This case is about Constitution Alteration (Aboriginals) 1967. The other question, about the size of Parliament, is not carried.</span></button></li><li><button type="button"><span class="tdate">26 June 1967</span><span>The official result is published in the Commonwealth of Australia Gazette, No. 55 — Yes 5,183,113 (90.77%).</span></button></li><li><button type="button"><span class="tdate">10 August 1967</span><span>Assent — Constitution Alteration (Aboriginals) 1967 (Act No. 55 of 1967).</span></button></li></ul></section><!-- 3 --><section class="card" aria-labelledby="h-agreed"><h2 id="h-agreed">What is agreed</h2><p class="small">A note on the language of the records: the official papers, and one campaign recording, use the constitutional and campaign language of 1967, including “Aboriginals”, “the Aboriginal race”, “white Australian” and “dark Australian”. Those words are quoted short because they are the wording of the time, not because they should be used now.</p>
+<p>A Western Australian ballot paper, held by the National Archives, puts the question in these words:</p>
+<blockquote>“DO YOU APPROVE the proposed law for the alteration of the Constitution entitled — ‘An Act to alter the Constitution so as to omit certain words relating to the People of the Aboriginal Race in any State and so that Aboriginals are to be counted in reckoning the Population’?”</blockquote>
+<div class="cols"><div class="box green"><h3>✓ Agreed</h3><ul><li>Polling day was 27 May 1967. Two questions were asked. This case is about Constitution Alteration (Aboriginals) 1967. The other question, about the size of Parliament, was not carried (in favour 2,298,669; not in favour 3,411,940; informal 90,975).</li><li>The change was to two parts of the Constitution. Words were to be removed from section 51(xxvi), which had given the Commonwealth power to make special laws for “the people of any race, other than the Aboriginal race in any State.” Repealing those words would make it possible for the Commonwealth Parliament to make special laws for Aboriginal people wherever they lived. Section 127, which said that “Aboriginal natives shall not be counted” when reckoning the numbers of the people, was to be repealed.</li><li>The official Yes case was authorised by Harold Holt, as Prime Minister; John McEwen, as Deputy Prime Minister; and Gough Whitlam, as Leader of the Opposition. Parliament had passed the bill unanimously. There was no official No case.</li><li>The official Yes case opened by stating the purposes of the amendments: “to remove any ground for the belief that, as at present worded, the Constitution discriminates in some ways against people of the Aboriginal race, and, at the same time, to make it possible for the Commonwealth Parliament to make special laws for the people of the Aboriginal race, wherever they may live, if the Commonwealth Parliament considers this desirable or necessary.” On section 51 it said: “This would not mean that the States would automatically lose their existing powers.” On section 127 it said: “Our personal sense of justice, our commonsense, and our international reputation in a world in which racial issues are being highlighted every day, require that we get rid of this out-moded provision.”</li><li>It was not about the right to vote. The <em>Commonwealth Electoral Act 1962</em> (No. 31 of 1962), assented to on 21 May 1962, had already given Aboriginal and Torres Strait Islander people the federal vote. The Yes case said so itself: “for some years now Aboriginals have been entitled to enrol for, and vote at, Federal Elections. Yet Section 127 prevents them from being reckoned as ‘people’ for the purpose of calculating our population, even for electoral purposes.”</li><li>Official result, as gazetted by F. L. Ley, Chief Electoral Officer: enrolment 6,182,585; ballots issued 5,801,584 (turnout 93.84%); valid votes 5,710,120; informal 91,464 (1.58%). Yes 5,183,113 (90.77%); No 527,007 (9.23%). Every state was Yes. The AEC records the vote as Carried. Assent was on 10 August 1967, Act No. 55 of 1967.</li><li><table class="res"><caption>1967 — Yes vote by state</caption><tr><th>State</th><th>Yes</th><th>No</th><th>Yes %</th></tr>
+<tr><td>New South Wales</td><td>1,949,036</td><td>182,010</td><td>91.46</td></tr>
+<tr><td>Victoria</td><td>1,525,026</td><td>85,611</td><td>94.68</td></tr>
+<tr><td>Queensland</td><td>748,612</td><td>90,587</td><td>89.21</td></tr>
+<tr><td>South Australia</td><td>473,440</td><td>75,383</td><td>86.26</td></tr>
+<tr><td>Western Australia</td><td>319,823</td><td>75,282</td><td>80.95</td></tr>
+<tr><td>Tasmania</td><td>167,176</td><td>18,134</td><td>90.21</td></tr></table>
+People in the ACT and the Northern Territory did not vote in the 1967 referendum. The Constitution did not allow it until 1977. Territory votes today count toward the national total, not toward the majority of states.</li><li>Faith Bandler, a leading campaigner for Yes, later recalled the Yes figure as “90.2 per cent.” The official figure, as a share of formal votes, is 90.77 per cent. Use the Gazette and the AEC for the result, not that later memory.</li></ul></div>
+<div class="box amber"><h3>Disputed / not settled</h3><ul><li><span class="amber-mark" aria-hidden="true"></span><strong>How far did life change after the law changed?</strong> These papers cannot settle that.</li><li><span class="amber-mark" aria-hidden="true"></span><strong>What did any one voter believe the question meant?</strong> That is not settled either. The official case said what the change would do; it cannot show what each voter took the question to mean, or what governments would later do with the new power.</li><li><span class="amber-mark" aria-hidden="true"></span><strong>Bandler’s 90.2 per cent.</strong> No published source explains the difference from the official 90.77 per cent; it is not a simple rounding. It is presented as her recalled figure, not the official one.</li></ul></div></div></section><!-- 4 --><section class="card" aria-labelledby="h-witnesses"><h2 id="h-witnesses">Three witnesses</h2>
+<p>Each witness is asked the same three questions: <strong>What did they say they saw? · Could they really have seen it? · Why might they say it?</strong> The figures below are plain silhouettes — they are not likenesses.</p>
+<p>Faith Bandler is deceased. A silhouette is used, not a photograph.</p>
+<article class="witness"><svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette, not a likeness of the official Yes case"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#3a2e20"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#3a2e20"/><path d="M28 30h54v6H28z" fill="#3a2e20"/></svg><div><h3>Witness 1 — The official Yes case, authorised by Holt, McEwen and Whitlam</h3><p>The official argument sent to enrolled voters, authorised by Harold Holt, John McEwen and Gough Whitlam:</p><blockquote>“to remove any ground for the belief that, as at present worded, the Constitution discriminates in some ways against people of the Aboriginal race, and, at the same time, to make it possible for the Commonwealth Parliament to make special laws for the people of the Aboriginal race, wherever they may live, if the Commonwealth Parliament considers this desirable or necessary.”</blockquote><blockquote>“Our personal sense of justice, our commonsense, and our international reputation in a world in which racial issues are being highlighted every day, require that we get rid of this out-moded provision.”</blockquote>
+<p class="q">What did they say they saw?</p><p>That the change would remove a discriminatory wording and let the Commonwealth make special laws; that the States would not automatically lose their existing powers; and that Aboriginal people had already been entitled, for some years, to enrol and vote at federal elections.</p>
+<p class="q">Could they really have seen it?</p><p>This is not an eyewitness account of a counting place. It is the official argument authorised by the leaders of the three parties. It can show what voters were formally told. It cannot show what each voter took the question to mean, or what governments would later do with the new power.</p>
+<p class="q">Why might they say it?</p><p>Parliament was unanimous, and the authors said they had not heard opposition “from any quarter.” The wording is meant to persuade, and to explain two technical changes in plain terms.</p>
+<p class="cite">Citation: Argument in favour of the proposed Constitution Alteration (Aboriginals) 1967, authorised by Harold Holt, John McEwen and Gough Whitlam; National Archives of Australia, A1209, 1967/7251.</p></div></article><article class="witness"><svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette, not a likeness of Faith Bandler"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#2e3a2e"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#2e3a2e"/><path d="M28 30h54l-8-14H36z" fill="#2e3a2e"/></svg><div><h3>Witness 2 — Faith Bandler, campaigner for Yes, speaking before polling day</h3><p>A leading campaigner for Yes, in 1967 campaign footage later included in an ABC program. Her campaign wording, not a later memory of the result:</p><blockquote>“The referendum is on Saturday and it’s important that we should have the maximum vote because the eyes of the world are on Australia. They’re waiting to see whether or not the white Australian will take with him as one people the dark Australian. It seems to us that the time is long overdue and we hope that the Australian people will by all means rally on Saturday and do their job.”</blockquote>
+<p class="q">What did they say they saw?</p><p>That the eyes of the world were on Australia, that the time was long overdue, and that Australians should rally on Saturday and do their job.</p>
+<p class="q">Could they really have seen it?</p><p>Bandler was a leading campaigner in 1967. She was speaking to the public, before the result was known, about why she wanted a large Yes vote. She was not stating the legal effect of sections 51 and 127. Use the Gazette and the AEC for the result, not her later memory of “90.2 per cent.”</p>
+<p class="q">Why might they say it?</p><p>She was campaigning for the largest possible Yes, and placing the vote in the eyes of the world. The wording is a campaign appeal, not the official legal explanation in the Yes case.</p>
+<p class="cite">Citation: Faith Bandler, 1967 campaign footage included in ABC Timeframe: Australia’s 1967 Referendum, broadcast 27 February 1997; ABC Education transcript. Faith Bandler was of South Sea Islander descent. She is deceased. A silhouette is used, not a photograph.</p></div></article><article class="witness"><svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette, not a likeness of the Chief Electoral Officer"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#4a3520"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#4a3520"/><path d="M30 28h50l-6-12H36z" fill="#4a3520"/></svg><div><h3>Witness 3 — The official result — F. L. Ley, Chief Electoral Officer</h3><p>The official result, as F. L. Ley published it in the Gazette:</p>
+<p class="q">What did they say they saw?</p><p>That Yes won 5,183,113 votes (90.77%) to No’s 527,007 (9.23%), with 91,464 informal ballot-papers; that every state was Yes; and that the AEC records the vote as Carried.</p>
+<p class="q">Could they really have seen it?</p><p>This is the official, gazetted return, described in the Gazette as conclusive evidence of the result, subject to the Act. It can show how the formal vote fell, in each state and for the Commonwealth. It cannot show why people voted Yes, or what they thought the change would do.</p>
+<p class="q">Why might they say it?</p><p>Ley was publishing the statement endorsed on the writ, as the law required. The AEC is later summarising that result. Neither is a campaign argument.</p>
+<p class="cite">Citation: Commonwealth of Australia Gazette, No. 55, 26 June 1967, statement dated 22 June 1967; AEC, referendum dates and results.</p></div></article></section><!-- 5 --><section class="card" aria-labelledby="h-finding"><h2 id="h-finding">My finding</h2>
+<p>Circle one — tap the finding you think the evidence supports best. You can change your mind.</p>
+<ul class="finding" id="findingList"><li><button type="button" aria-pressed="false">Australians voted to end discrimination in the Constitution</button></li><li><button type="button" aria-pressed="false">Australians voted for something bigger than the ballot — and the ballot can’t carry that</button></li><li><button type="button" aria-pressed="false">The vote is remembered as giving the vote, but the vote was given in 1962</button></li><li><button type="button" aria-pressed="false">The Yes case told voters plainly what would change — and they believed it</button></li><li><button type="button" aria-pressed="false">We can’t know what each voter thought the question meant</button></li></ul><p class="small" id="findingStatus" aria-live="polite"></p>
+<label class="notes-label" for="note-evidence">The one piece of evidence that most changed my mind</label>
+<p class="small" style="margin:0 0 6px">Your notes — kept in this browser while you read.</p>
+<textarea id="note-evidence" placeholder="Write your notes here…"></textarea>
+<label class="notes-label" for="note-unknown">What I still can't know</label>
+<p class="small" style="margin:0 0 6px">Your notes — kept in this browser while you read.</p>
+<textarea id="note-unknown" placeholder="Write your notes here…"></textarea></section><!-- 6 --><section class="card" aria-labelledby="h-matters"><h2 id="h-matters">Why it still matters</h2><p>The official Yes was very large, and every state carried it. The official case said the change would remove a discriminatory wording and let the Commonwealth make special laws. It also said, plainly, that enrolment and voting at federal elections already existed. There was no official No case. Faith Bandler, campaigning, said the time was long overdue, and that the eyes of the world were on Australia. The vote changed two sections of the Constitution. The land was still to be argued. What 1967 is remembered as, and what was actually on the ballot, are not the same thing — and that gap is the case.</p></section><!-- 7 --><section class="card" aria-labelledby="h-sleuths"><h2 id="h-sleuths">Super Sleuths</h2>
+<p>Six questions to investigate. There are no set answers here — use the evidence in this case, and write what you find.</p><div class="sleuth"><p class="qtext">1. The ballot question is about two sections — 51(xxvi) and 127. In your own words, what did each change actually do?</p><label class="notes-label" for="s1">Your notes</label><textarea id="s1" placeholder="Write your notes here…"></textarea></div><div class="sleuth"><p class="qtext">2. The Yes case said Aboriginal people had already been entitled to enrol and vote “for some years now.” Why do so many people still remember 1967 as the vote that gave the vote?</p><label class="notes-label" for="s2">Your notes</label><textarea id="s2" placeholder="Write your notes here…"></textarea></div><div class="sleuth"><p class="qtext">3. Western Australia had the lowest Yes share, 80.95%, and Victoria the highest, 94.68%. What might explain a gap like that — and can these papers tell you?</p><label class="notes-label" for="s3">Your notes</label><textarea id="s3" placeholder="Write your notes here…"></textarea></div><div class="sleuth"><p class="qtext">4. People in the ACT and the Northern Territory did not vote in 1967. How would the result have looked if they had — and why does the Constitution still count territory votes differently?</p><label class="notes-label" for="s4">Your notes</label><textarea id="s4" placeholder="Write your notes here…"></textarea></div><div class="sleuth"><p class="qtext">5. Bandler later recalled the result as 90.2 per cent. The official figure is 90.77 per cent. Why does it matter which one you use, and which one would you put in a school essay?</p><label class="notes-label" for="s5">Your notes</label><textarea id="s5" placeholder="Write your notes here…"></textarea></div><div class="sleuth"><p class="qtext">6. What is missing from all three witnesses — whose voice is not in the papers at all, and where would you look for it?</p><label class="notes-label" for="s6">Your notes</label><textarea id="s6" placeholder="Write your notes here…"></textarea></div></section><!-- 8 --><section class="card" aria-labelledby="h-teacher"><h2 id="h-teacher">Teacher notes</h2>
+<h3>Age guidance</h3><p>Readers 12+</p>
+<h3>Australian Curriculum v9</h3><p><strong>Year 10</strong> — rights and freedoms, and the 1967 referendum (suggested codes AC9HH10K04, AC9HH10K05). Skills: AC9HH10S03 (origin, content, purpose and context of sources) and AC9HH10S04 (usefulness and reliability of sources as evidence).<br>Teachers should check codes against their current v9 release.</p>
+<h3>Country, and care</h3><p>This case is set across Australia. No single Aboriginal Country is named in this chapter. It does not retell Indigenous oral accounts; follow the AIATSIS Code of Ethics (2020) and local community protocols before adding community voices. Faith Bandler is deceased; a silhouette is used, not a photograph. The language of the records — “Aboriginals”, “the Aboriginal race” — is quoted short because it is the wording of the time, not because it should be used now.</p>
+<h3>Source conflicts, flagged</h3><ul class="plain"><li>How far life changed after the law changed is not settled by these papers.</li><li>What any one voter believed the question meant is not settled.</li><li>Bandler’s recalled 90.2 per cent differs from the official 90.77 per cent, with no published explanation; use the Gazette and the AEC for the result.</li></ul>
+<p>This case was built from published colonial and archaeological sources only, and no consultation has taken place.</p></section><!-- 9 --><section class="card" aria-labelledby="h-sources"><h2 id="h-sources">Sources</h2>
+<ul class="plain"><li>Western Australian ballot paper, National Archives of Australia, PP631/1, WE1967/523 — the question on the ballot, 27 May 1967.</li><li>Argument in favour of the proposed Constitution Alteration (Aboriginals) 1967, authorised by Harold Holt, John McEwen and Gough Whitlam; NAA A1209, 1967/7251.</li><li>Faith Bandler, 1967 campaign footage included in ABC Timeframe: Australia’s 1967 Referendum, broadcast 27 February 1997; ABC Education transcript.</li><li>Commonwealth of Australia Gazette, No. 55, 26 June 1967, statement dated 22 June 1967 (F. L. Ley, Chief Electoral Officer); AEC, referendum dates and results.</li><li><em>Commonwealth Electoral Act 1962</em> (No. 31 of 1962), Federal Register of Legislation — the federal vote, assented to 21 May 1962, in force 18 June 1962.</li><li>Robin McKean, <em>Are We There Yet?</em> (Reopen the Record, Book Three), chapter “The 1967 referendum”.</li></ul>
+<h3>Linked cases by the same author</h3><ul class="plain"><li><a href="https://robmac10.github.io/mabo-case/" target="_blank" rel="noopener">Mabo, 1982–1992</a> — for the land question that was still to be argued after 1967.</li><li><a href="https://robmac10.github.io/federation-case/" target="_blank" rel="noopener">Federation</a> — for the Constitution the referendum changed.</li></ul>
+<p class="small">Reopen the Record: Australian Histories — by Robin McKean.</p></section></div>
+<script>
+(function(){
+  var easyBtn=document.getElementById('easyBtn');
+  easyBtn.addEventListener('click',function(){
+    var on=document.documentElement.classList.toggle('easy');
+    easyBtn.setAttribute('aria-pressed', on?'true':'false');
+    easyBtn.textContent= on?'Turn off':'Turn on';
+  });
+  // Timeline: tap to hold place
+  var items=document.querySelectorAll('#timeline li');
+  items.forEach(function(li){
+    var btn=li.querySelector('button');
+    btn.addEventListener('click',function(){
+      items.forEach(function(x){x.classList.remove('active');});
+      li.classList.add('active');
+    });
+  });
+  // My finding: circle one (in-memory only for this reading session)
+  var findingBtns=document.querySelectorAll('#findingList button');
+  var status=document.getElementById('findingStatus');
+  findingBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      findingBtns.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      b.setAttribute('aria-pressed','true');
+      status.textContent='Your finding: '+b.textContent.trim();
+    });
+  });
+  // Notes are held in this browser tab only while reading — nothing is sent anywhere.
+  // (In-memory state only; no storage is used.)
+  var notes={};
+  document.querySelectorAll('textarea').forEach(function(t){
+    t.addEventListener('input',function(){ notes[t.id]=t.value; });
+  });
+})();
+</script>
+</body>
+</html>
