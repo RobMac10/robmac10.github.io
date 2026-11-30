@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Budj Bim</title>
+<style>
+:root{
+  --parchment:#f6ead0; --parchment2:#efe0bc; --paper:#fffaf0; --ink:#2b2118; --muted:#6b5d4f;
+  --green:#1f6b3a; --green-bg:#e3f0e3; --green-border:#7fb08a;
+  --amber:#8a5a00; --amber-bg:#fdf0d0; --amber-border:#d9a441;
+  --accent:#7a3b1e; --line:#d8c49a; --card:#fffdf7;
+  --radius:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --parchment:#221c14; --parchment2:#2a2318; --paper:#2e271c; --ink:#f3e9d2; --muted:#c9b99a; --green-bg:#1e3524; --amber-bg:#3a2e12; --card:#2e271c; --line:#5a4a2e; }
+}
+*{box-sizing:border-box}
+html{font-size:17px}
+html.easy{font-size:20px}
+body{margin:0;background:var(--parchment);color:var(--ink);font-family: Georgia, "Times New Roman", serif;line-height:1.65}
+a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:20px 18px 48px}
+.series{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 6px}
+h1{font-size:2rem;line-height:1.2;margin:0 0 10px}
+.sub{font-size:1.05rem;color:var(--muted);margin:0 0 18px;max-width:42em}
+.age{display:inline-block;font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:.85rem;font-weight:700;letter-spacing:.04em;background:var(--paper);border:2px solid var(--accent);color:var(--accent);padding:4px 12px;border-radius:999px;margin:0 0 12px}
+h2{font-size:1.45rem;line-height:1.25;margin:0 0 12px;border-bottom:2px solid var(--line);padding-bottom:8px}
+h3{font-size:1.1rem;margin:18px 0 6px}
+p,li{font-size:1rem}
+.topbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px;margin-bottom:18px}
+.toggle{display:flex;align-items:center;gap:10px;font-family:system-ui,sans-serif;font-size:.95rem}
+.toggle button{min-height:44px;min-width:44px;padding:8px 16px;border-radius:999px;border:2px solid var(--accent);background:var(--accent);color:#fff;font-weight:700;cursor:pointer;font-size:.95rem}
+.toggle button[aria-pressed="true"]{background:var(--paper);color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 20px 8px;margin-bottom:18px}
+.notebook{background:#fff8e6;border:1px dashed #b89a5a;border-radius:10px;padding:18px}
+.badge{display:inline-block;font-family:system-ui,sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--amber-bg);border:1px solid var(--amber-border);color:var(--amber);padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.notebook p{font-style:italic}
+.notebook p:last-child{font-style:normal;font-weight:700;text-align:right;font-size:1.2rem}
+.timeline{list-style:none;margin:14px 0 16px;padding:0}
+.timeline li{margin:0}
+.timeline button{width:100%;text-align:left;display:flex;gap:14px;align-items:flex-start;background:transparent;border:0;border-left:3px solid var(--line);padding:12px 12px 12px 16px;cursor:pointer;color:var(--ink);font-family:inherit;font-size:1rem;line-height:1.5;min-height:44px}
+.timeline button:hover,.timeline button:focus-visible{background:var(--paper)}
+.timeline li.active button{border-left-color:var(--accent);background:var(--paper)}
+.tdate{flex:0 0 148px;font-weight:700;color:var(--accent)}
+@media(max-width:560px){.timeline button{flex-direction:column;gap:2px}.tdate{flex:none} h1{font-size:1.7rem}}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:12px}
+@media(max-width:640px){.cols{grid-template-columns:1fr}}
+.box{border-radius:10px;padding:14px 16px 6px}
+.box.green{background:var(--green-bg);border:1px solid var(--green-border)}
+.box.amber{background:var(--amber-bg);border:1px solid var(--amber-border)}
+.box h3{margin-top:0}
+.box.green h3{color:var(--green)} .box.amber h3{color:var(--amber)}
+.box ul{padding-left:20px;margin:0 0 10px} .box li{margin-bottom:8px}
+.amber-mark{display:inline-block;width:10px;height:10px;border-radius:50%;background:#d9a441;border:1px solid #8a5a00;vertical-align:middle;margin-right:6px}
+.witness{display:grid;grid-template-columns:110px 1fr;gap:18px;margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.witness:last-child{border-bottom:0}
+@media(max-width:560px){.witness{grid-template-columns:1fr}.silhouette{margin:0 auto}}
+.silhouette{width:110px;height:140px}
+.q{font-weight:700;margin:12px 0 2px}
+.cite{font-size:.92rem;color:var(--muted);border-left:3px solid var(--line);padding-left:12px;margin:12px 0}
+blockquote{margin:10px 0;padding:12px 16px;background:var(--paper);border:1px solid var(--line);border-radius:8px;font-style:italic}
+.finding{list-style:none;padding:0;margin:0 0 14px}
+.finding li{margin-bottom:10px}
+.finding button{width:100%;text-align:left;padding:14px 16px 14px 48px;position:relative;background:var(--paper);border:2px solid var(--line);border-radius:999px;cursor:pointer;font-family:inherit;font-size:1rem;color:var(--ink);min-height:52px;line-height:1.45}
+.finding button::before{content:"";position:absolute;left:14px;top:50%;transform:translateY(-50%);width:20px;height:20px;border-radius:50%;border:2px solid var(--muted);background:transparent}
+.finding button[aria-pressed="true"]{border-color:var(--accent);font-weight:700}
+.finding button[aria-pressed="true"]::before{background:var(--accent);border-color:var(--accent);box-shadow:inset 0 0 0 4px var(--paper)}
+label.notes-label{display:block;font-weight:700;margin:16px 0 6px}
+textarea{width:100%;min-height:96px;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font-family:inherit;font-size:1rem;line-height:1.5;resize:vertical}
+.sleuth{margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.sleuth:last-child{border-bottom:0}
+.sleuth p.qtext{font-weight:700;margin:0 0 4px}
+.small{font-size:.9rem;color:var(--muted)}
+ul.plain{padding-left:20px} ul.plain li{margin-bottom:8px}
+.links-box{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.box.then{background:var(--paper);border:1px solid var(--line)}
+.box.now{background:var(--amber-bg);border:1px solid var(--amber-border)}
+.box.then h3,.box.now h3{color:var(--accent)}
+.box p{margin:0 0 10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="series">Reopen the Record: Australian Histories</p>
+  <h1>What did the Gunditjmara build at Budj Bim, and how old is it?</h1>
+  <p class="age">Readers 12+</p>
+  <p class="sub">Budj Bim. A cold case for readers in Years 7–9, about the Gunditjmara aquaculture system in south-west Victoria — channels, weirs and dams for kooyang — and the dates the papers give for it.</p>
+
+  <div class="topbar">
+    <span class="small">Reading help</span>
+    <div class="toggle">
+      <span id="easy-label">Easy-read — larger text</span>
+      <button type="button" id="easyBtn" aria-pressed="false" aria-labelledby="easy-label">Turn on</button>
+    </div>
+  </div>
+
+  <div class="links-box">
+    <strong>Two cases that go with this one — read them there, not remade here:</strong>
+    <ul class="plain" style="margin-bottom:4px">
+      <li><a href="https://robmac10.github.io/madjedbebe-case/" target="_blank" rel="noopener">Madjedbebe: dating the sand</a> — for the published date of around 65,000 years, and the challenge to it.</li>
+      <li><a href="https://robmac10.github.io/lake-mungo-case/" target="_blank" rel="noopener">Lake Mungo: how the dates changed</a> — for dates that moved as the clocks changed.</li>
+    </ul>
+  </div>
+
+  <!-- 1 -->
+  <section class="card" aria-labelledby="h-notebook">
+    <h2 id="h-notebook">A notebook found on the shelf</h2>
+    <div class="notebook">
+      <span class="badge">A constructed notebook · not a historical document</span>
+      <p>On a shelf at home there is a printed booklet, stapled at the spine. It is the World Heritage listing for a place in south-west Victoria called Budj Bim. Nobody remembers who printed it out.</p>
+      <p>On the first page someone has underlined three things: a people&rsquo;s statement, a number, and a system of channels for catching eels.</p>
+      <p>The statement says the Gunditjmara people have always been there. The number says at least 32,000 years &mdash; and a newer paper says at least 34,000. The channels, the listing says, are six thousand years old.</p>
+      <p>This case tries to follow the record, step by step, and to say plainly what is agreed, and what is still not settled. It does not retell a Dreaming story. That story belongs to the Gunditjmara people, and it is not retold here.</p>
+      <p>Read</p>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="card" aria-labelledby="h-place">
+    <h2 id="h-place">Place and time</h2>
+    <p>This case is set on <strong>Gunditjmara Country</strong> in south-west Victoria &mdash; the <strong>Budj Bim Cultural Landscape</strong>, three connected areas in the traditional Country of the Gunditjmara people.</p>
+    <p>The story runs from at least 34,000 years ago to the World Heritage listing in 2019. Tap a date to hold your place in the timeline.</p>
+    <ul class="timeline" id="timeline">
+      <li><button type="button"><span class="tdate">At least 34,000 years ago</span><span>People in the Budj Bim area, on the newer dating of the Budj Bim volcano by Erin Matchan and her team (2020).</span></button></li>
+      <li><button type="button"><span class="tdate">At least 32,000 years ago</span><span>Archaeological figure in UNESCO&rsquo;s World Heritage listing for Aboriginal people living in the Budj Bim Cultural Landscape.</span></button></li>
+      <li><button type="button"><span class="tdate">At least 6,600 years ago</span><span>The eel traps and channels, dated by archaeologists Heather Builth and Ian McNiven and their colleagues. The listing puts the aquaculture system at six millennia.</span></button></li>
+      <li><button type="button"><span class="tdate">1616</span><span>The eel-harvesting system was already old when the <em>Eendracht</em> left a plate at Shark Bay.</span></button></li>
+      <li><button type="button"><span class="tdate">2019</span><span>The Budj Bim Cultural Landscape is placed on UNESCO&rsquo;s World Heritage List.</span></button></li>
+    </ul>
+  </section>
+
+  <!-- 3 -->
+  <section class="card" aria-labelledby="h-agreed">
+    <h2 id="h-agreed">What is agreed</h2>
+    <div class="cols">
+      <div class="box green">
+        <h3>✓ Agreed</h3>
+        <ul>
+          <li>The Budj Bim Cultural Landscape was placed on the World Heritage List in 2019. UNESCO describes it as three connected areas in the traditional Country of the Gunditjmara people.</li>
+          <li>The listing describes one of the world&rsquo;s most extensive and oldest aquaculture systems, of channels, weirs and dams, used to trap, store and harvest kooyang (short-finned eel), and puts that system at six millennia.</li>
+          <li>The listing holds a Gunditjmara statement of always having been there beside an archaeological figure of at least 32,000 years.</li>
+          <li>The eel traps and channels are at least 6,600 years old, dated by archaeologists Heather Builth and Ian McNiven and their colleagues.</li>
+          <li>Newer dating of the Budj Bim volcano, by Erin Matchan and her team at the University of Melbourne in 2020, puts people in the area at least 34,000 years ago.</li>
+          <li>The aquaculture system provided an economic and social base for Gunditjmara society for six millennia.</li>
+        </ul>
+      </div>
+      <div class="box amber">
+        <h3>Disputed / not settled</h3>
+        <ul>
+          <li><span class="amber-mark" aria-hidden="true"></span><strong>32,000 years or 34,000 years?</strong> UNESCO&rsquo;s listing says Aboriginal people have lived in the Budj Bim landscape for at least 32,000 years; newer dating of the Budj Bim volcano, by Erin Matchan and her team in 2020, puts people in the area at least 34,000 years ago. Both figures are shown here; this case does not pick one.</li>
+          <li><span class="amber-mark" aria-hidden="true"></span><strong>What can a listing carry?</strong> Whether an official international text can carry a people&rsquo;s own telling of their country is not settled by the listing. The listing records that Gunditjmara people narrate a deep time story of the landscape. That story is theirs. It is not retold here, and a listing is not the same thing as that telling.</li>
+          <li><span class="amber-mark" aria-hidden="true"></span><strong>Who is behind the 32,000-year figure?</strong> The figure is UNESCO&rsquo;s wording in the listing, not the finding of one named archaeologist. The archaeologists this case can name are Builth and McNiven (the eel traps, at least 6,600 years) and Matchan and her team (the volcano dating, at least 34,000 years).</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section class="card" aria-labelledby="h-witnesses">
+    <h2 id="h-witnesses">Three witnesses</h2>
+    <p>Each witness is asked the same three questions: <strong>What did they say they saw? · Could they really have seen it? · Why might they say it?</strong> The figures below are plain silhouettes — they are not likenesses.</p>
+    <p>No Dreaming story is retold in this case, and no rock art is described. The witnesses below speak only from the published listing and the published archaeology.</p>
+
+    <article class="witness">
+      <svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette, not a likeness of any Gunditjmara person"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#3a2e20"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#3a2e20"/><path d="M30 28h50l-6-12H36z" fill="#3a2e20"/></svg>
+      <div>
+        <h3>Witness 1 — The Gunditjmara people, as the listing records them</h3>
+        <p>The listing records their statement, and their aquaculture system for kooyang, of channels, weirs and dams:</p>
+        <blockquote>&ldquo;For the Gunditjmara, deep time refers to the idea that they have always been there.&rdquo;</blockquote>
+        <p class="q">What did they say they saw?</p>
+        <p>That they have always been there, and that the system of channels, weirs and dams to trap, store and harvest kooyang is theirs.</p>
+        <p class="q">Could they really have seen it?</p>
+        <p>They are the people of this Country, and the listing reports their view. But the listing is an official text, written in the voice of a committee, even when it reports a Gunditjmara view. This case does not go past the listing into a story it has no permission to tell.</p>
+        <p class="q">Why might they say it?</p>
+        <p>Their statement is in the record because the listing put it there. Whether a listing can carry a people&rsquo;s own telling is a question for your finding, not a fact this file decides.</p>
+        <p class="cite">Citation: UNESCO World Heritage Centre, &ldquo;Budj Bim Cultural Landscape&rdquo;, Statement of Outstanding Universal Value, inscribed 2019, whc.unesco.org/en/list/1577 — the listing&rsquo;s record of the Gunditjmara statement. The deep time story the listing refers to is not retold here.</p>
+      </div>
+    </article>
+
+    <article class="witness">
+      <svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette, not a likeness of any person"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#2e3a2e"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#2e3a2e"/><path d="M28 30h54v6H28z" fill="#2e3a2e"/></svg>
+      <div>
+        <h3>Witness 2 — UNESCO World Heritage Centre, 2019</h3>
+        <p>The United Nations body that keeps the World Heritage List. Its Statement of Outstanding Universal Value describes the aquaculture system:</p>
+        <blockquote>&ldquo;The Budj Bim lava flows provide the basis for the complex system of channels, weirs and dams developed by the Gunditjmara in order to trap, store and harvest kooyang (short-finned eel &ndash; Anguilla australis).&rdquo;</blockquote>
+        <p class="q">What did they say they saw?</p>
+        <p>One of the world&rsquo;s most extensive and oldest aquaculture systems, in three connected areas, which provided an economic and social base for Gunditjmara society for six millennia.</p>
+        <p class="q">Could they really have seen it?</p>
+        <p>This is an official international text, written later, looking back. It can show what the listing says, and when it was inscribed. It is not a Gunditjmara telling, and it is not an eighteenth-century journal.</p>
+        <p class="q">Why might they say it?</p>
+        <p>UNESCO was putting into official words a landscape and a practice much older than the colony. Whether those words are enough is a question for your finding, not a fact this file decides.</p>
+        <p class="cite">Citation: UNESCO World Heritage Centre, &ldquo;Budj Bim Cultural Landscape&rdquo;, Statement of Outstanding Universal Value, inscribed 2019, whc.unesco.org/en/list/1577. Kooyang is the word used in the listing for the short-finned eel.</p>
+      </div>
+    </article>
+
+    <article class="witness">
+      <svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette, not a likeness of any archaeologist"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#4a3520"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#4a3520"/><rect x="78" y="70" width="4" height="52" fill="#4a3520"/><path d="M70 70h20l-10 14z" fill="#4a3520"/></svg>
+      <div>
+        <h3>Witness 3 — Erin Matchan and colleagues, 2020 (with Heather Builth and Ian McNiven on the eel traps)</h3>
+        <p>The published archaeology behind the dates. Matchan and her team at the University of Melbourne dated the Budj Bim volcano; Builth and McNiven and their colleagues dated the eel traps and channels. The listing reports the archaeological view in these words:</p>
+        <blockquote>&ldquo;From an archaeological perspective, deep time refers to a period of at least 32,000 years that Aboriginal people have lived in the Budj Bim Cultural Landscape.&rdquo;</blockquote>
+        <p class="q">What did they say they saw?</p>
+        <p>Matchan and her team dated the Budj Bim eruption to 36,900 &plusmn; 3,100 years ago, and the nearby Tower Hill eruption, which buried a stone axe in its ash, to 36,800 &plusmn; 3,800 years ago — putting people in the area at least 34,000 years ago. Builth and McNiven dated the eel traps and channels to at least 6,600 years.</p>
+        <p class="q">Could they really have seen it?</p>
+        <p>They dated volcanoes and traps, not people themselves. The dates are measurements, and they are newer than the listing&rsquo;s figure — which is why the two figures, 32,000 and 34,000, sit side by side in this case instead of one replacing the other.</p>
+        <p class="q">Why might they say it?</p>
+        <p>They were reporting what the dating showed. Whether a newer date should replace the listing&rsquo;s figure is a question for your finding, not a fact this file decides.</p>
+        <p class="cite">Citation: Erin L. Matchan, David Phillips, Fred Jourdan and Korien Oostingh, &ldquo;Early human occupation of southeastern Australia: New insights from 40Ar/39Ar dating of young volcanoes&rdquo;, <em>Geology</em> 48(4) (2020), pp. 390&ndash;394; UNESCO World Heritage Centre, &ldquo;Budj Bim Cultural Landscape&rdquo;, Statement of Outstanding Universal Value, inscribed 2019 (for the &ldquo;at least 32,000 years&rdquo; wording); Heather Builth and Ian J. McNiven and colleagues on the aquaculture system, at least 6,600 years.</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- 5 -->
+  <section class="card" aria-labelledby="h-finding">
+    <h2 id="h-finding">My finding</h2>
+    <p>Circle one — tap the finding you think the evidence supports best. You can change your mind.</p>
+    <ul class="finding" id="findingList">
+      <li><button type="button" aria-pressed="false">The Gunditjmara built one of the world&rsquo;s oldest aquaculture systems, and people have lived there for at least 32,000 years — the listing&rsquo;s figure</button></li>
+      <li><button type="button" aria-pressed="false">The newer dating is right, and people have been there for at least 34,000 years</button></li>
+      <li><button type="button" aria-pressed="false">Both figures stand: the listing says 32,000 and the newer paper says 34,000 — the disagreement is the finding</button></li>
+      <li><button type="button" aria-pressed="false">We can&rsquo;t know yet — the papers settle the system, not the full story</button></li>
+    </ul>
+    <p class="small" id="findingStatus" aria-live="polite"></p>
+
+    <label class="notes-label" for="note-evidence">The one piece of evidence that most changed my mind</label>
+    <p class="small" style="margin:0 0 6px">Your notes — kept in this browser while you read.</p>
+    <textarea id="note-evidence" placeholder="Write your notes here…"></textarea>
+
+    <label class="notes-label" for="note-unknown">What I still can't know</label>
+    <p class="small" style="margin:0 0 6px">Your notes — kept in this browser while you read.</p>
+    <textarea id="note-unknown" placeholder="Write your notes here…"></textarea>
+  </section>
+
+
+  <!-- 6 -->
+  <section class="card" aria-labelledby="h-matters">
+    <h2 id="h-matters">Why it still matters</h2>
+    <p>Budj Bim is on the World Heritage List, and Gunditjmara people still care for that Country. The channels, weirs and dams are not a ruin to look at — they are a system that fed people for six millennia, and the listing says so in official words. The eel-harvesting system the listing puts at six thousand years was already old when the <em>Eendracht</em> left a plate in 1616, and older still when a flag was raised at the other end of the continent. That is enough to settle one thing before any ship arrives in the later chapters: this continent was already occupied, and had been for a very long time. But a listing is not the same thing as a people&rsquo;s own telling of their country, and the record is still open.</p>
+  </section>
+
+  <!-- 7 -->
+  <section class="card" aria-labelledby="h-sleuths">
+    <h2 id="h-sleuths">Super Sleuths</h2>
+    <p>Six questions to investigate. There are no set answers here — use the evidence in this case, and write what you find.</p>
+
+    <div class="sleuth"><p class="qtext">1. The listing says the system is six millennia old, and the archaeologists say the traps are at least 6,600 years old — are those two figures the same claim, or two different ones?</p><label class="notes-label" for="s1">Your notes</label><textarea id="s1" placeholder="Write your notes here…"></textarea></div>
+    <div class="sleuth"><p class="qtext">2. UNESCO says &ldquo;at least 32,000 years&rdquo; and Matchan&rsquo;s team says &ldquo;at least 34,000 years&rdquo; — what would settle which number to use?</p><label class="notes-label" for="s2">Your notes</label><textarea id="s2" placeholder="Write your notes here…"></textarea></div>
+    <div class="sleuth"><p class="qtext">3. What does the listing tell us about the Gunditjmara system, and what can a listing not tell us?</p><label class="notes-label" for="s3">Your notes</label><textarea id="s3" placeholder="Write your notes here…"></textarea></div>
+    <div class="sleuth"><p class="qtext">4. The listing holds &ldquo;always been there&rdquo; beside &ldquo;at least 32,000 years&rdquo; — what does it mean to hold two kinds of time side by side?</p><label class="notes-label" for="s4">Your notes</label><textarea id="s4" placeholder="Write your notes here…"></textarea></div>
+    <div class="sleuth"><p class="qtext">5. Why does it matter that the listing describes channels, weirs and dams — what does a built system prove that a single find cannot?</p><label class="notes-label" for="s5">Your notes</label><textarea id="s5" placeholder="Write your notes here…"></textarea></div>
+    <div class="sleuth"><p class="qtext">6. What is missing from all three witnesses — whose telling of this Country is not in the papers at all, and where would you look for it?</p><label class="notes-label" for="s6">Your notes</label><textarea id="s6" placeholder="Write your notes here…"></textarea></div>
+  </section>
+
+  <!-- 8 -->
+  <section class="card" aria-labelledby="h-teacher">
+    <h2 id="h-teacher">Teacher notes</h2>
+    <h3>Age guidance</h3>
+    <p>Readers 12+</p>
+    <h3>Australian Curriculum v9</h3>
+    <p><strong>Year 7</strong> — Deep time history of Australia (suggested codes AC9HH7K03, AC9HH7K05, AC9HH7K08). Skills: AC9HH7S03 (origin, content, context and purpose of sources) and AC9HH7S04 (accuracy and usefulness of sources).<br>
+    Teachers should check codes against their current v9 release.</p>
+    <h3>Country, and care</h3>
+    <p>This case is set on Gunditjmara Country, south-west Victoria. It does not retell Dreaming stories and it describes no rock art; it describes the aquaculture system (channels, weirs and dams, kooyang) only from the published UNESCO listing and the published archaeology. Follow the AIATSIS Code of Ethics (2020) and local community protocols before adding community voices. No personal names are used for Aboriginal people who have died.</p>
+    <h3>Source conflicts, flagged</h3>
+    <ul class="plain">
+      <li>The occupation figure: UNESCO&rsquo;s listing says at least 32,000 years; newer dating (Matchan et al. 2020) says at least 34,000 years. Both figures are shown.</li>
+      <li>The system&rsquo;s age: the listing puts it at six millennia; the eel traps and channels are dated to at least 6,600 years.</li>
+      <li>A World Heritage listing is not the same thing as a people&rsquo;s own telling of their country.</li>
+    </ul>
+    <p>This case was built from published colonial and archaeological sources only, and no consultation has taken place.</p>
+  </section>
+
+  <!-- 9 -->
+  <section class="card" aria-labelledby="h-sources">
+    <h2 id="h-sources">Sources</h2>
+    <ul class="plain">
+      <li>UNESCO World Heritage Centre, &ldquo;Budj Bim Cultural Landscape&rdquo;, inscribed 2019, Statement of Outstanding Universal Value, whc.unesco.org/en/list/1577.</li>
+      <li>Heather Builth and Ian J. McNiven and colleagues on the aquaculture system, at least 6,600 years.</li>
+      <li>Erin L. Matchan, David Phillips, Fred Jourdan and Korien Oostingh, &ldquo;Early human occupation of southeastern Australia: New insights from 40Ar/39Ar dating of young volcanoes&rdquo;, <em>Geology</em> 48(4) (2020), pp. 390&ndash;394.</li>
+      <li>Robin McKean, <em>Once Upon a Deep Time</em> (Reopen the Record, Book One), chapter &ldquo;Budj Bim: what the listing says&rdquo;.</li>
+      <li>AIATSIS Code of Ethics for Aboriginal and Torres Strait Islander Research (2020).</li>
+    </ul>
+    <h3>Linked cases by the same author</h3>
+    <ul class="plain">
+      <li><a href="https://robmac10.github.io/madjedbebe-case/" target="_blank" rel="noopener">Madjedbebe: dating the sand</a></li>
+      <li><a href="https://robmac10.github.io/lake-mungo-case/" target="_blank" rel="noopener">Lake Mungo: how the dates changed</a></li>
+      <li><a href="https://robmac10.github.io/first-steps-cold-case/" target="_blank" rel="noopener">First Steps — Deep Time and First Arrival</a></li>
+    </ul>
+    <p class="small">Reopen the Record: Australian Histories — by Robin McKean.</p>
+  </section>
+</div>
+<script>
+(function(){
+  var easyBtn=document.getElementById('easyBtn');
+  easyBtn.addEventListener('click',function(){
+    var on=document.documentElement.classList.toggle('easy');
+    easyBtn.setAttribute('aria-pressed', on?'true':'false');
+    easyBtn.textContent= on?'Turn off':'Turn on';
+  });
+  // Timeline: tap to hold place
+  var items=document.querySelectorAll('#timeline li');
+  items.forEach(function(li){
+    var btn=li.querySelector('button');
+    btn.addEventListener('click',function(){
+      items.forEach(function(x){x.classList.remove('active');});
+      li.classList.add('active');
+    });
+  });
+  // My finding: circle one (in-memory only for this reading session)
+  var findingBtns=document.querySelectorAll('#findingList button');
+  var status=document.getElementById('findingStatus');
+  findingBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      findingBtns.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      b.setAttribute('aria-pressed','true');
+      status.textContent='Your finding: '+b.textContent.trim();
+    });
+  });
+  // Notes are held in this browser tab only while reading — nothing is sent anywhere.
+  // (In-memory state only; no storage is used.)
+  var notes={};
+  document.querySelectorAll('textarea').forEach(function(t){
+    t.addEventListener('input',function(){ notes[t.id]=t.value; });
+  });
+})();
+</script>
+</body>
+</html>

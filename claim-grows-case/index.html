@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>The claim grows, 1824–1829</title>
+<style>
+:root{
+  --parchment:#f6ead0; --parchment2:#efe0bc; --paper:#fffaf0; --ink:#2b2118; --muted:#6b5d4f;
+  --green:#1f6b3a; --green-bg:#e3f0e3; --green-border:#7fb08a;
+  --amber:#8a5a00; --amber-bg:#fdf0d0; --amber-border:#d9a441;
+  --accent:#7a3b1e; --line:#d8c49a; --card:#fffdf7;
+  --radius:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --parchment:#221c14; --parchment2:#2a2318; --paper:#2e271c; --ink:#f3e9d2; --muted:#c9b99a; --green-bg:#1e3524; --amber-bg:#3a2e12; --card:#2e271c; --line:#5a4a2e; }
+}
+*{box-sizing:border-box}
+html{font-size:17px}
+html.easy{font-size:20px}
+body{margin:0;background:var(--parchment);color:var(--ink);font-family: Georgia, "Times New Roman", serif;line-height:1.65}
+a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:20px 18px 48px}
+.series{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 6px}
+h1{font-size:2rem;line-height:1.2;margin:0 0 10px}
+.sub{font-size:1.05rem;color:var(--muted);margin:0 0 18px;max-width:42em}
+.age{display:inline-block;font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:.85rem;font-weight:700;letter-spacing:.04em;background:var(--paper);border:2px solid var(--accent);color:var(--accent);padding:4px 12px;border-radius:999px;margin:0 0 12px}
+h2{font-size:1.45rem;line-height:1.25;margin:0 0 12px;border-bottom:2px solid var(--line);padding-bottom:8px}
+h3{font-size:1.1rem;margin:18px 0 6px}
+p,li{font-size:1rem}
+.topbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px;margin-bottom:18px}
+.toggle{display:flex;align-items:center;gap:10px;font-family:system-ui,sans-serif;font-size:.95rem}
+.toggle button{min-height:44px;min-width:44px;padding:8px 16px;border-radius:999px;border:2px solid var(--accent);background:var(--accent);color:#fff;font-weight:700;cursor:pointer;font-size:.95rem}
+.toggle button[aria-pressed="true"]{background:var(--paper);color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 20px 8px;margin-bottom:18px}
+.notebook{background:#fff8e6;border:1px dashed #b89a5a;border-radius:10px;padding:18px}
+.badge{display:inline-block;font-family:system-ui,sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--amber-bg);border:1px solid var(--amber-border);color:var(--amber);padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.notebook p{font-style:italic}
+.notebook p:last-child{font-style:normal;font-weight:700;text-align:right;font-size:1.2rem}
+.timeline{list-style:none;margin:14px 0 16px;padding:0}
+.timeline li{margin:0}
+.timeline button{width:100%;text-align:left;display:flex;gap:14px;align-items:flex-start;background:transparent;border:0;border-left:3px solid var(--line);padding:12px 12px 12px 16px;cursor:pointer;color:var(--ink);font-family:inherit;font-size:1rem;line-height:1.5;min-height:44px}
+.timeline button:hover,.timeline button:focus-visible{background:var(--paper)}
+.timeline li.active button{border-left-color:var(--accent);background:var(--paper)}
+.tdate{flex:0 0 148px;font-weight:700;color:var(--accent)}
+@media(max-width:560px){.timeline button{flex-direction:column;gap:2px}.tdate{flex:none} h1{font-size:1.7rem}}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:12px}
+@media(max-width:640px){.cols{grid-template-columns:1fr}}
+.box{border-radius:10px;padding:14px 16px 6px}
+.box.green{background:var(--green-bg);border:1px solid var(--green-border)}
+.box.amber{background:var(--amber-bg);border:1px solid var(--amber-border)}
+.box h3{margin-top:0}
+.box.green h3{color:var(--green)} .box.amber h3{color:var(--amber)}
+.box ul{padding-left:20px;margin:0 0 10px} .box li{margin-bottom:8px}
+.amber-mark{display:inline-block;width:10px;height:10px;border-radius:50%;background:#d9a441;border:1px solid #8a5a00;vertical-align:middle;margin-right:6px}
+.witness{display:grid;grid-template-columns:110px 1fr;gap:18px;margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.witness:last-child{border-bottom:0}
+@media(max-width:560px){.witness{grid-template-columns:1fr}.silhouette{margin:0 auto}}
+.silhouette{width:110px;height:140px}
+.q{font-weight:700;margin:12px 0 2px}
+.cite{font-size:.92rem;color:var(--muted);border-left:3px solid var(--line);padding-left:12px;margin:12px 0}
+blockquote{margin:10px 0;padding:12px 16px;background:var(--paper);border:1px solid var(--line);border-radius:8px;font-style:italic}
+.finding{list-style:none;padding:0;margin:0 0 14px}
+.finding li{margin-bottom:10px}
+.finding button{width:100%;text-align:left;padding:14px 16px 14px 48px;position:relative;background:var(--paper);border:2px solid var(--line);border-radius:999px;cursor:pointer;font-family:inherit;font-size:1rem;color:var(--ink);min-height:52px;line-height:1.45}
+.finding button::before{content:"";position:absolute;left:14px;top:50%;transform:translateY(-50%);width:20px;height:20px;border-radius:50%;border:2px solid var(--muted);background:transparent}
+.finding button[aria-pressed="true"]{border-color:var(--accent);font-weight:700}
+.finding button[aria-pressed="true"]::before{background:var(--accent);border-color:var(--accent);box-shadow:inset 0 0 0 4px var(--paper)}
+label.notes-label{display:block;font-weight:700;margin:16px 0 6px}
+textarea{width:100%;min-height:96px;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font-family:inherit;font-size:1rem;line-height:1.5;resize:vertical}
+.sleuth{margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.sleuth:last-child{border-bottom:0}
+.sleuth p.qtext{font-weight:700;margin:0 0 4px}
+.small{font-size:.9rem;color:var(--muted)}
+ul.plain{padding-left:20px} ul.plain li{margin-bottom:8px}
+.links-box{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.box.then{background:var(--paper);border:1px solid var(--line)}
+.box.now{background:var(--amber-bg);border:1px solid var(--amber-border)}
+.box.then h3,.box.now h3{color:var(--accent)}
+.box p{margin:0 0 10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="series">Reopen the Record: Australian Histories</p>
+  <h1>How did Britain’s claim grow from a strip of coast to a continent, 1824–1829?</h1>
+  <p class="age">Readers 12+</p>
+  <p class="sub">The claim grows, 1824–1829. A cold case for readers in Years 7–9, about the paper-and-flag steps that took the claim from Cook’s east coast in 1770 to the whole continent in 1829 — and the consent the papers never asked for.</p>
+
+  <div class="topbar">
+    <span class="small">Reading help</span>
+    <div class="toggle">
+      <span id="easy-label">Easy-read — larger text</span>
+      <button type="button" id="easyBtn" aria-pressed="false" aria-labelledby="easy-label">Turn on</button>
+    </div>
+  </div>
+
+  <div class="links-box">
+    <strong>Two cases that go with this one — read them there, not remade here:</strong>
+    <ul class="plain" style="margin-bottom:4px">
+      <li><a href="https://robmac10.github.io/hartog-plate-case/" target="_blank" rel="noopener">Hartog’s Plate, 1616</a> — for the first European mark left on the coast.</li>
+      <li><a href="https://robmac10.github.io/first-steps-in-wa/" target="_blank" rel="noopener">First Steps in WA — Early Settlement Before Federation</a> — for Fremantle’s claim and Stirling’s colony, told from the Noongar Country side.</li>
+    </ul>
+  </div>
+
+  <!-- 1 -->
+  <section class="card" aria-labelledby="h-notebook">
+    <h2 id="h-notebook">A notebook found on the shelf</h2>
+    <div class="notebook">
+      <span class="badge">A constructed notebook · not a historical document</span>
+      <p>On a shelf at home there is a folder of papers, tied with string. On the front someone has written four dates: 1770, 1787, 1825, 1829.</p>
+      <p>Inside are a journal entry, two commissions from the King, an order to send a warship, and a report that a flag was raised at the mouth of a river.</p>
+      <p>None of the papers is a treaty. None of them records anyone being asked.</p>
+      <p>This case tries to follow the record, step by step, and to say plainly what is agreed, and what is still not settled.</p>
+      <p>Read</p>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="card" aria-labelledby="h-place">
+    <h2 id="h-place">Place and time</h2>
+    <p>This case is set across the continent — the north coast and Melville Island, the Swan River (Walyalup) in the west, and the River Derwent in the south — and in London, where the commissions and the order were written. The papers name places, but they name no Aboriginal Country: the lines were drawn in London, across Countries the papers did not name.</p>
+    <p>The story runs from Cook’s claim in 1770 to Stirling’s proclamation on 18 June 1829 — fifty-nine years, in four paper-and-flag steps. Tap a date to hold your place in the timeline.</p>
+    <ul class="timeline" id="timeline">
+      <li><button type="button"><span class="tdate">22 August 1770</span><span>Cook claims the east coast only, at Possession Island (Bedanug). He sets no western boundary.</span></button></li>
+      <li><button type="button"><span class="tdate">2 April 1787</span><span>Phillip’s second commission extends New South Wales inland to 135° east — roughly the middle of the continent. (His first commission was 12 October 1786.)</span></button></li>
+      <li><button type="button"><span class="tdate">13 September 1803</span><span>Lieutenant John Bowen’s party begins a settlement at Risdon Cove on the River Derwent — the second permanent European settlement in Australia.</span></button></li>
+      <li><button type="button"><span class="tdate">20 September 1824</span><span>Bremer takes possession of the north coast at Port Essington; at Melville and Bathurst Islands on 26 September 1824. One account gives 25 September for Melville Island.</span></button></li>
+      <li><button type="button"><span class="tdate">16 July 1825</span><span>Darling’s commission pushes the line west to 129° east. That 129° line is still the eastern border of Western Australia.</span></button></li>
+      <li><button type="button"><span class="tdate">3 December 1825</span><span>Van Diemen’s Land is proclaimed a colony of its own, separate from New South Wales.</span></button></li>
+      <li><button type="button"><span class="tdate">5 November 1828</span><span>Sir George Murray orders the Admiralty to send a warship to take formal possession of the western coast at or near the Swan River.</span></button></li>
+      <li><button type="button"><span class="tdate">2 May 1829</span><span>Captain Charles Fremantle, at the Swan River (Walyalup), raises the flag and reports that “formal possession was taken of the whole of the west coast of New Holland”.</span></button></li>
+      <li><button type="button"><span class="tdate">18 June 1829</span><span>Stirling’s proclamation of the Swan River Colony, six weeks after Fremantle’s flag-raising.</span></button></li>
+    </ul>
+  </section>
+
+  <!-- 3 -->
+  <section class="card" aria-labelledby="h-agreed">
+    <h2 id="h-agreed">What is agreed</h2>
+    <p class="small">Content warning: this case includes the firing at Risdon Cove on 3 May 1804, when soldiers fired on Aboriginal people. How many died is disputed.</p>
+    <div class="cols">
+      <div class="box green">
+        <h3>✓ Agreed</h3>
+        <ul>
+          <li>The claim was made in four paper-and-flag steps over fifty-nine years. None of them is a treaty.</li>
+          <li>In September 1824 Captain Bremer took possession of the north coast between 135°E and 129°E and set up a post on Melville Island.</li>
+          <li>Governor Darling’s commission of 16 July 1825 then extended New South Wales west to 129°E and south only as far as Wilsons Promontory. That 129° line is still the eastern border of Western Australia.</li>
+          <li>In September 1803 Lieutenant John Bowen landed a small party at Risdon Cove on the River Derwent — the second permanent European settlement in Australia. Within a year the settlement had moved to Sullivan’s Cove, where Hobart now stands. On 3 December 1825 Van Diemen’s Land was proclaimed a colony of its own, separate from New South Wales.</li>
+          <li>On 2 May 1829 Captain Charles Fremantle of HMS <em>Challenger</em> hoisted the Union Flag at the mouth of the Swan River (Walyalup), and reported that “formal possession was taken of the whole of the west coast of New Holland in the name of His Britannic Majesty.” Captain Stirling’s Swan River Colony followed in June.</li>
+          <li>Britain signed no treaty with any First Nations people in Australia at the point of these claims. The land was not purchased. No existing sovereignty was recognised in the papers that set the meridians and raised the flag.</li>
+        </ul>
+      </div>
+      <div class="box amber">
+        <h3>Disputed / not settled</h3>
+        <ul>
+          <li><span class="amber-mark" aria-hidden="true"></span><strong>Which day for Melville Island?</strong> The day for Melville Island itself is given as 25 September in one account and 26 September in another. Fort Dundas was formally proclaimed on 21 October.</li>
+          <li><span class="amber-mark" aria-hidden="true"></span><strong>How many died at Risdon on 3 May 1804?</strong> Soldiers at Risdon fired on Aboriginal people; how many died is disputed, from three or four to fifty eyewitness accounts.</li>
+          <li><span class="amber-mark" aria-hidden="true"></span><strong>Consent.</strong> What is not agreed, and what these papers cannot settle, is consent. The papers did not ask for it, and they did not record it.</li>
+          <li><span class="amber-mark" aria-hidden="true"></span><strong>Whose words are &ldquo;all that part of New Holland&rdquo;?</strong> The words “all that part of New Holland which is not included within the territory of New South Wales” are a later summary, from <em>Year Book Australia</em>, not Fremantle’s own words.</li>
+        </ul>
+      </div>
+    </div>
+    <h3>The form of taking possession, as published in the <em>Sydney Gazette</em> — Bremer’s claim, September 1824</h3>
+    <blockquote>“The north coast of New Holland, or Australia, contained between the meridian of 129 and 135 degrees East of Greenwich with all the bays, rivers, harbours, creeks, therein and all the islands laying off were taken possession of in the name and right of His most Excellent Majesty, George the IV, King of Great Britain and Ireland, and His Majesty’s colours hoisted at Port Essington, on 20th September, 1824, and at Melville and Bathurst Islands on 26th September, 1824, by James John Gordon Bremer… Captain of H.M.S. Tamar…”</blockquote>
+    <p class="cite">Citation: <em>Sydney Gazette</em> account, as printed in Ida Lee, <em>The Logbooks of the Lady Nelson</em> (1915), ch. 14; the order to take formal possession was Earl Bathurst to Governor Brisbane, 17 February 1824, <em>Historical Records of Australia</em>, Series 1, Vol. 2, pp. 227–228. In plain words: the whole north coast between 129° and 135° east, with all its islands, was claimed for King George IV.</p>
+  </section>
+
+  <!-- 4 -->
+  <section class="card" aria-labelledby="h-witnesses">
+    <h2 id="h-witnesses">Three witnesses</h2>
+    <p>Each witness is asked the same three questions: <strong>What did they say they saw? · Could they really have seen it? · Why might they say it?</strong> The figures below are plain silhouettes — they are not likenesses.</p>
+
+    <article class="witness">
+      <svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette of a sailor, not a likeness of James Cook"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#3a2e20"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#3a2e20"/><path d="M30 28h50l-6-12H36z" fill="#3a2e20"/></svg>
+      <div>
+        <h3>Witness 1 — Cook’s 1770 claim, Possession Island, 22 August 1770</h3>
+        <p>The claim of the east coast, recorded at Possession Island on 22 August 1770. It was of the east coast only, from 38° south to Possession Island. Cook set no western boundary.</p>
+        <p class="q">What did they say they saw?</p>
+        <p>A coast to claim for the King, from the south to Possession Island at the top of the continent — and nothing, in that claim, about what lay inland to the west.</p>
+        <p class="q">Could they really have seen it?</p>
+        <p>This is a claim in a journal, written on the voyage. It can show what Cook said he claimed, and where. It cannot say what the claim meant to the people who were already there, and it set no western boundary.</p>
+        <p class="q">Why might they say it?</p>
+        <p>He was recording a claim for the King, on an island at the top of the continent. Whether the claim was good in law, or in fact, is a question for your finding, not a fact this file decides.</p>
+        <p class="cite">Citation: James Cook, <em>Endeavour</em> journal, 22 August 1770 (Possession Island); Robin McKean, <em>Once Upon a Deep Time</em> (Reopen the Record, Book One), chapter “The claim grows, 1824 to 1829”. The Kaurareg account of that day — that Cook did not come ashore and did not raise a flag — is told in the book’s Possession Island chapter.</p>
+      </div>
+    </article>
+
+    <article class="witness">
+      <svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette of a governor, not a likeness of Ralph Darling"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#2e3a2e"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#2e3a2e"/><path d="M28 30h54v6H28z" fill="#2e3a2e"/></svg>
+      <div>
+        <h3>Witness 2 — The commissions: Phillip 1787 and Darling 1825</h3>
+        <p>Papers from the King, appointing governors and drawing lines. Phillip’s commission of 2 April 1787 ran inland to 135 degrees east. Darling’s commission of 16 July 1825 pushed the line west to 129 degrees east, and south only as far as Wilsons Promontory, because Van Diemen’s Land was now a colony of its own, after Bremer’s 1824 taking of possession on the north coast. Here is the commission’s own sentence for the new line:</p>
+        <blockquote>“…we… have thought fit to constitute and appoint… you the said Ralph Darling to be our Captain General and Governor in Chief in and over our Territory called New South Wales extending from… Cape York… to… Wilson Promontory… and of all the Country inland to the Westward as far as the hundred and twenty ninth degree of east longitude…”</blockquote>
+        <p class="q">What did they say they saw?</p>
+        <p>Where the colony was said to run: from Cape York to Wilsons Promontory, and inland west as far as 129 degrees east. The same paper set up an Executive Council to advise the Governor.</p>
+        <p class="q">Could they really have seen it?</p>
+        <p>These are papers of authority, written in London. They can show where the colony was said to run, and when the line moved. They cannot say what happened on the ground, or what the people whose Country the meridians cut across made of them.</p>
+        <p class="q">Why might they say it?</p>
+        <p>They were commissions, giving governors their authority. Whether they made a colony in fact, or only on paper, is a question for your finding, not a fact this file decides.</p>
+        <p class="cite">Citation: Governor Darling’s Commission, 16 July 1825, transcript: Documenting a Democracy, foundingdocs.gov.au (original: State Records NSW, X23; copy in <em>Historical Records of Australia</em>). In plain words: New South Wales now ran west to 129° east, and south only as far as Wilsons Promontory — Van Diemen’s Land was now a colony of its own. Governor Phillip’s second commission, 2 April 1787, <em>Historical Records of Australia</em>, Series 1, Vol. 1, p. 8 (first commission, 12 October 1786, HRA Series 1, Vol. 1, pp. 1–2).</p>
+      </div>
+    </article>
+
+    <article class="witness">
+      <svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette of a naval officer, not a likeness of Charles Fremantle"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#4a3520"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#4a3520"/><rect x="78" y="70" width="4" height="52" fill="#4a3520"/><path d="M70 70h20l-10 14z" fill="#4a3520"/></svg>
+      <div>
+        <h3>Witness 3 — Captain Charles Fremantle, Swan River, 2 May 1829</h3>
+        <p>Captain of HMS <em>Challenger</em>. On 2 May 1829, at the mouth of the Swan River (Walyalup), he hoisted the Union Flag and took the rest of the continent for King George IV. Fremantle left no proclamation of his own in the papers. What he did was raise the flag, and then report it. His report to the Admiralty said:</p>
+        <blockquote>“formal possession was taken of the whole of the west coast of New Holland in the name of His Britannic Majesty.”</blockquote>
+        <p>The order that sent him was short — the whole of it. On 5 November 1828 the Colonial Secretary, Sir George Murray, wrote to the Admiralty:</p>
+        <blockquote>“My Lords<br>I have the honour of signifying to your Lordships His Majesty’s pleasure that you will give immediate orders to the officer commanding His Majesty’s Naval Forces at the Cape of Good Hope to dispatch one of the Ships of War under his command, without the smallest loss of time, to the Western Coast of New Holland, with directions that he take formal possession of the Western side of New Holland in His Majesty’s name. It is desirable that the place, on which he shall take the possession, be at, or as near as possible to Swan River, and that he maintains, on that spot, an uninterrupted possession, on behalf of His Majesty, until the arrival of further Instructions, which I will very shortly enable your Lordships to communicate.<br>I am, My Lords<br>Your Lordships<br>Most Obedient<br>Humble Servant<br>G. Murray”</blockquote>
+        <p>The written proclamation came six weeks later, from Stirling, on 18 June 1829:</p>
+        <blockquote>“whereas… Possession of the Territory having been taken, and the Settlement therein being now actually effected, I do hereby make the same Known to all Persons whom it may concern…”</blockquote>
+        <p class="q">What did they say they saw?</p>
+        <p>A flag raised at the Swan River, a warship anchored offshore, and a sentence sent to the Admiralty. Later books sum the act up as taking “all that part of New Holland which is not included within the territory of New South Wales” — but those are not Fremantle’s own words.</p>
+        <p class="q">Could they really have seen it?</p>
+        <p>He was at the Swan River, with a warship anchored offshore. He could raise a flag, and write a sentence. He could not, from that sentence, say what the people whose Country it was made of it. Stirling had warned London that the French might get there first.</p>
+        <p class="q">Why might they say it?</p>
+        <p>He was taking the rest of the continent for the King. Whether a flag and a sentence could do that is a question for your finding, not a fact this file decides.</p>
+        <p class="cite">Citation: Fremantle’s report to the Admiralty, as quoted in J. K. Ewers; <em>Year Book Australia</em>, Australian Bureau of Statistics (“Taking Possession of Australia”); Sir George Murray to the Lords Commissioners of the Admiralty, 5 November 1828, transcript: Documenting a Democracy, foundingdocs.gov.au (original: The National Archives (UK), ADM/1/4242); Lieutenant-Governor Stirling’s Proclamation of the Colony, 18 June 1829, transcript: Documenting a Democracy, foundingdocs.gov.au (original: State Records Office of Western Australia, WAS 1243, Cons 620/1).</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- 5 -->
+  <section class="card" aria-labelledby="h-finding">
+    <h2 id="h-finding">My finding</h2>
+    <p>Circle one — tap the finding you think the evidence supports best. You can change your mind.</p>
+    <ul class="finding" id="findingList">
+      <li><button type="button" aria-pressed="false">Four steps, none of them a treaty — the papers made the claim</button></li>
+      <li><button type="button" aria-pressed="false">A flag and a sentence could not take a continent — the claim was paper only</button></li>
+      <li><button type="button" aria-pressed="false">Both — the papers drew lines we still live with, and they never asked consent</button></li>
+      <li><button type="button" aria-pressed="false">We can’t know yet — the papers leave out the people whose Country was claimed</button></li>
+    </ul>
+    <p class="small" id="findingStatus" aria-live="polite"></p>
+
+    <label class="notes-label" for="note-evidence">The one piece of evidence that most changed my mind</label>
+    <p class="small" style="margin:0 0 6px">Your notes — kept in this browser while you read.</p>
+    <textarea id="note-evidence" placeholder="Write your notes here…"></textarea>
+
+    <label class="notes-label" for="note-unknown">What I still can't know</label>
+    <p class="small" style="margin:0 0 6px">Your notes — kept in this browser while you read.</p>
+    <textarea id="note-unknown" placeholder="Write your notes here…"></textarea>
+  </section>
+
+
+  <!-- 6 -->
+  <section class="card" aria-labelledby="h-matters">
+    <h2 id="h-matters">Why it still matters</h2>
+    <p>If you look at a map of Australia now, you can still see one of those official lines. The eastern border of Western Australia is the 129th meridian, the line written into Darling’s commission in 1825. A paper in London, and a later flag at the Swan River, became a line on the ground that we still live with. That is one measure of what a claim can do. Another measure is what it did not do. It did not ask, and it did not record, the consent of the people whose Country those meridians cut across. The papers say what they say: a coast, a territory, a rest of New Holland not already included. One later attempt to make a deal on paper, at Port Phillip in 1835, is the next file. A governor in Sydney would say it did not count.</p>
+  </section>
+
+  <!-- 7 -->
+  <section class="card" aria-labelledby="h-sleuths">
+    <h2 id="h-sleuths">Super Sleuths</h2>
+    <p>Six questions to investigate. There are no set answers here — use the evidence in this case, and write what you find.</p>
+
+    <div class="sleuth"><p class="qtext">1. Cook claimed the east coast only and set no western boundary — what did that leave open, and who filled it in?</p><label class="notes-label" for="s1">Your notes</label><textarea id="s1" placeholder="Write your notes here…"></textarea></div>
+    <div class="sleuth"><p class="qtext">2. Darling’s commission moved the line from 135° to 129° east — why would a line on paper in London change where a colony ran?</p><label class="notes-label" for="s2">Your notes</label><textarea id="s2" placeholder="Write your notes here…"></textarea></div>
+    <div class="sleuth"><p class="qtext">3. Murray’s order of 5 November 1828 says “without the smallest loss of time” — what was the hurry, and who were the British worried might get there first?</p><label class="notes-label" for="s3">Your notes</label><textarea id="s3" placeholder="Write your notes here…"></textarea></div>
+    <div class="sleuth"><p class="qtext">4. Fremantle left no proclamation of his own — only a flag and a report. What is the difference between raising a flag and writing a proclamation?</p><label class="notes-label" for="s4">Your notes</label><textarea id="s4" placeholder="Write your notes here…"></textarea></div>
+    <div class="sleuth"><p class="qtext">5. The papers say “all that part of New Holland which is not included within the territory of New South Wales” — who is left out of that sentence?</p><label class="notes-label" for="s5">Your notes</label><textarea id="s5" placeholder="Write your notes here…"></textarea></div>
+    <div class="sleuth"><p class="qtext">6. What is missing from all three witnesses — whose voice is not in the papers at all, and where would you look for it?</p><label class="notes-label" for="s6">Your notes</label><textarea id="s6" placeholder="Write your notes here…"></textarea></div>
+  </section>
+
+  <!-- 8 -->
+  <section class="card" aria-labelledby="h-teacher">
+    <h2 id="h-teacher">Teacher notes</h2>
+    <h3>Age guidance</h3>
+    <p>Readers 12+</p>
+    <h3>Australian Curriculum v9</h3>
+    <p><strong>Year 9</strong> — the growth of the colony and the making of the nation (suggested codes AC9HH9K01, AC9HH9K03). Skills: AC9HH9S03 (origin, content, purpose and context of sources) and AC9HH9S04 (usefulness and reliability of sources as evidence).<br>
+    Teachers should check codes against their current v9 release.</p>
+    <h3>Country, and care</h3>
+    <p>This case is set across the continent, and the claim was drawn in London across many Countries the papers did not name. The papers name places — Port Essington, Melville Island, the Swan River (Walyalup), the River Derwent — but no Aboriginal Country by name. It does not retell Indigenous oral accounts; follow the AIATSIS Code of Ethics (2020) and local community protocols before adding community voices. The firing at Risdon Cove on 3 May 1804 is included with a content warning and a disputed death toll (three or four to fifty); no Aboriginal people killed there are named. No personal names are used for Aboriginal people who have died.</p>
+    <h3>Source conflicts, flagged</h3>
+    <ul class="plain">
+      <li>The Melville Island date (25 September in one account, 26 September in another; Fort Dundas proclaimed 21 October).</li>
+      <li>The Risdon death toll (three or four to fifty eyewitness accounts).</li>
+      <li>Fremantle’s own words against the later <em>Year Book Australia</em> summary (“all that part of New Holland…”).</li>
+      <li>Consent: the papers did not ask for it, and did not record it.</li>
+    </ul>
+    <p>This case was built from published colonial and archaeological sources only, and no consultation has taken place.</p>
+  </section>
+
+  <!-- 9 -->
+  <section class="card" aria-labelledby="h-sources">
+    <h2 id="h-sources">Sources</h2>
+    <ul class="plain">
+      <li>The form of taking possession, as published in the <em>Sydney Gazette</em>, printed in Ida Lee, <em>The Logbooks of the Lady Nelson</em> (1915), ch. 14; the order to take formal possession was Earl Bathurst to Governor Brisbane, 17 February 1824, <em>Historical Records of Australia</em>, Series 1, Vol. 2, pp. 227–228.</li>
+      <li>Governor Darling’s Commission, 16 July 1825, transcript: Documenting a Democracy, foundingdocs.gov.au (original: State Records NSW, X23; copy in <em>Historical Records of Australia</em>).</li>
+      <li>Sir George Murray to the Lords Commissioners of the Admiralty, 5 November 1828, transcript: Documenting a Democracy, foundingdocs.gov.au (original: The National Archives (UK), ADM/1/4242).</li>
+      <li>Fremantle’s report to the Admiralty, as quoted in J. K. Ewers; <em>Year Book Australia</em>, Australian Bureau of Statistics (“Taking Possession of Australia”); Lieutenant-Governor Stirling’s Proclamation of the Colony, 18 June 1829, transcript: Documenting a Democracy, foundingdocs.gov.au (original: State Records Office of Western Australia, WAS 1243, Cons 620/1).</li>
+      <li>Risdon Cove, 1803, and the separation of Van Diemen’s Land, 1825: ABS, <em>Statistics — Tasmania, 2005</em>; Tasmanian Legislation Online, “Historical Notes: Administration and Law”.</li>
+      <li>Governor Phillip’s second commission, 2 April 1787, <em>Historical Records of Australia</em>, Series 1, Vol. 1, p. 8 (first commission, 12 October 1786, HRA Series 1, Vol. 1, pp. 1–2).</li>
+      <li>Robin McKean, <em>Once Upon a Deep Time</em> (Reopen the Record, Book One), chapter “The claim grows, 1824 to 1829”.</li>
+    </ul>
+    <h3>Linked cases by the same author</h3>
+    <ul class="plain">
+      <li><a href="https://robmac10.github.io/hartog-plate-case/" target="_blank" rel="noopener">Hartog’s Plate, 1616</a></li>
+      <li><a href="https://robmac10.github.io/first-steps-in-wa/" target="_blank" rel="noopener">First Steps in WA — Early Settlement Before Federation</a></li>
+      <li><a href="https://robmac10.github.io/cook-case/" target="_blank" rel="noopener">Cook at Kamay, 1770</a></li>
+    </ul>
+    <p class="small">Reopen the Record: Australian Histories — by Robin McKean.</p>
+  </section>
+</div>
+<script>
+(function(){
+  var easyBtn=document.getElementById('easyBtn');
+  easyBtn.addEventListener('click',function(){
+    var on=document.documentElement.classList.toggle('easy');
+    easyBtn.setAttribute('aria-pressed', on?'true':'false');
+    easyBtn.textContent= on?'Turn off':'Turn on';
+  });
+  // Timeline: tap to hold place
+  var items=document.querySelectorAll('#timeline li');
+  items.forEach(function(li){
+    var btn=li.querySelector('button');
+    btn.addEventListener('click',function(){
+      items.forEach(function(x){x.classList.remove('active');});
+      li.classList.add('active');
+    });
+  });
+  // My finding: circle one (in-memory only for this reading session)
+  var findingBtns=document.querySelectorAll('#findingList button');
+  var status=document.getElementById('findingStatus');
+  findingBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      findingBtns.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      b.setAttribute('aria-pressed','true');
+      status.textContent='Your finding: '+b.textContent.trim();
+    });
+  });
+  // Notes are held in this browser tab only while reading — nothing is sent anywhere.
+  // (In-memory state only; no storage is used.)
+  var notes={};
+  document.querySelectorAll('textarea').forEach(function(t){
+    t.addEventListener('input',function(){ notes[t.id]=t.value; });
+  });
+})();
+</script>
+</body>
+</html>

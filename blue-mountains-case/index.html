@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Across the Blue Mountains, 1813</title>
+<style>
+:root{
+  --parchment:#f6ead0; --parchment2:#efe0bc; --paper:#fffaf0; --ink:#2b2118; --muted:#6b5d4f;
+  --green:#1f6b3a; --green-bg:#e3f0e3; --green-border:#7fb08a;
+  --amber:#8a5a00; --amber-bg:#fdf0d0; --amber-border:#d9a441;
+  --accent:#7a3b1e; --line:#d8c49a; --card:#fffdf7;
+  --radius:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --parchment:#221c14; --parchment2:#2a2318; --paper:#2e271c; --ink:#f3e9d2; --muted:#c9b99a; --green-bg:#1e3524; --amber-bg:#3a2e12; --card:#2e271c; --line:#5a4a2e; }
+}
+*{box-sizing:border-box}
+html{font-size:17px}
+html.easy{font-size:20px}
+body{margin:0;background:var(--parchment);color:var(--ink);font-family: Georgia, "Times New Roman", serif;line-height:1.65}
+a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:20px 18px 48px}
+.series{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 6px}
+h1{font-size:2rem;line-height:1.2;margin:0 0 10px}
+.sub{font-size:1.05rem;color:var(--muted);margin:0 0 18px;max-width:42em}
+.age{display:inline-block;font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:.85rem;font-weight:700;letter-spacing:.04em;background:var(--paper);border:2px solid var(--accent);color:var(--accent);padding:4px 12px;border-radius:999px;margin:0 0 12px}
+h2{font-size:1.45rem;line-height:1.25;margin:0 0 12px;border-bottom:2px solid var(--line);padding-bottom:8px}
+h3{font-size:1.1rem;margin:18px 0 6px}
+p,li{font-size:1rem}
+.topbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px;margin-bottom:18px}
+.toggle{display:flex;align-items:center;gap:10px;font-family:system-ui,sans-serif;font-size:.95rem}
+.toggle button{min-height:44px;min-width:44px;padding:8px 16px;border-radius:999px;border:2px solid var(--accent);background:var(--accent);color:#fff;font-weight:700;cursor:pointer;font-size:.95rem}
+.toggle button[aria-pressed="true"]{background:var(--paper);color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 20px 8px;margin-bottom:18px}
+.notebook{background:#fff8e6;border:1px dashed #b89a5a;border-radius:10px;padding:18px}
+.badge{display:inline-block;font-family:system-ui,sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--amber-bg);border:1px solid var(--amber-border);color:var(--amber);padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.notebook p{font-style:italic}
+.notebook p:last-child{font-style:normal;font-weight:700;text-align:right;font-size:1.2rem}
+.timeline{list-style:none;margin:14px 0 16px;padding:0}
+.timeline li{margin:0}
+.timeline button{width:100%;text-align:left;display:flex;gap:14px;align-items:flex-start;background:transparent;border:0;border-left:3px solid var(--line);padding:12px 12px 12px 16px;cursor:pointer;color:var(--ink);font-family:inherit;font-size:1rem;line-height:1.5;min-height:44px}
+.timeline button:hover,.timeline button:focus-visible{background:var(--paper)}
+.timeline li.active button{border-left-color:var(--accent);background:var(--paper)}
+.tdate{flex:0 0 148px;font-weight:700;color:var(--accent)}
+@media(max-width:560px){.timeline button{flex-direction:column;gap:2px}.tdate{flex:none} h1{font-size:1.7rem}}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:12px}
+@media(max-width:640px){.cols{grid-template-columns:1fr}}
+.box{border-radius:10px;padding:14px 16px 6px}
+.box.green{background:var(--green-bg);border:1px solid var(--green-border)}
+.box.amber{background:var(--amber-bg);border:1px solid var(--amber-border)}
+.box h3{margin-top:0}
+.box.green h3{color:var(--green)} .box.amber h3{color:var(--amber)}
+.box ul{padding-left:20px;margin:0 0 10px} .box li{margin-bottom:8px}
+.amber-mark{display:inline-block;width:10px;height:10px;border-radius:50%;background:#d9a441;border:1px solid #8a5a00;vertical-align:middle;margin-right:6px}
+.witness{display:grid;grid-template-columns:110px 1fr;gap:18px;margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.witness:last-child{border-bottom:0}
+@media(max-width:560px){.witness{grid-template-columns:1fr}.silhouette{margin:0 auto}}
+.silhouette{width:110px;height:140px}
+.q{font-weight:700;margin:12px 0 2px}
+.cite{font-size:.92rem;color:var(--muted);border-left:3px solid var(--line);padding-left:12px;margin:12px 0}
+blockquote{margin:10px 0;padding:12px 16px;background:var(--paper);border:1px solid var(--line);border-radius:8px;font-style:italic}
+.finding{list-style:none;padding:0;margin:0 0 14px}
+.finding li{margin-bottom:10px}
+.finding button{width:100%;text-align:left;padding:14px 16px 14px 48px;position:relative;background:var(--paper);border:2px solid var(--line);border-radius:999px;cursor:pointer;font-family:inherit;font-size:1rem;color:var(--ink);min-height:52px;line-height:1.45}
+.finding button::before{content:"";position:absolute;left:14px;top:50%;transform:translateY(-50%);width:20px;height:20px;border-radius:50%;border:2px solid var(--muted);background:transparent}
+.finding button[aria-pressed="true"]{border-color:var(--accent);font-weight:700}
+.finding button[aria-pressed="true"]::before{background:var(--accent);border-color:var(--accent);box-shadow:inset 0 0 0 4px var(--paper)}
+label.notes-label{display:block;font-weight:700;margin:16px 0 6px}
+textarea{width:100%;min-height:96px;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font-family:inherit;font-size:1rem;line-height:1.5;resize:vertical}
+.sleuth{margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.sleuth:last-child{border-bottom:0}
+.sleuth p.qtext{font-weight:700;margin:0 0 4px}
+.small{font-size:.9rem;color:var(--muted)}
+ul.plain{padding-left:20px} ul.plain li{margin-bottom:8px}
+.links-box{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.box.then{background:var(--paper);border:1px solid var(--line)}
+.box.now{background:var(--amber-bg);border:1px solid var(--amber-border)}
+.box.then h3,.box.now h3{color:var(--accent)}
+.box p{margin:0 0 10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="series">Reopen the Record: Australian Histories</p>
+  <h1>How did three men cross the Blue Mountains in 1813, and what did it open?</h1>
+  <p class="age">Readers 12+</p>
+  <p class="sub">Across the Blue Mountains, 1813. A cold case for readers in Years 7–9, about Blaxland, Lawson and Wentworth, the journals they kept, and the road that followed — across Darug and Gundungurra Country, to Wiradjuri Country.</p>
+
+  <div class="topbar">
+    <span class="small">Reading help</span>
+    <div class="toggle">
+      <span id="easy-label">Easy-read — larger text</span>
+      <button type="button" id="easyBtn" aria-pressed="false" aria-labelledby="easy-label">Turn on</button>
+    </div>
+  </div>
+
+  <div class="links-box">
+    <strong>Two cases that go with this one — read them there, not remade here:</strong>
+    <ul class="plain" style="margin-bottom:4px">
+      <li><a href="https://robmac10.github.io/the-frontier/" target="_blank" rel="noopener">The Frontier</a> — for the wider frontier story, including the conflict west of the range, which is taken up in Book Two. Its &ldquo;Explore more&rdquo; link points to this case.</li>
+      <li><a href="https://robmac10.github.io/cook-case/" target="_blank" rel="noopener">Cook at Kamay, 1770</a> — for the claim that started the colony whose growth the crossing served.</li>
+    </ul>
+  </div>
+
+  <!-- 1 -->
+  <section class="card" aria-labelledby="h-notebook">
+    <h2 id="h-notebook">A notebook found on the shelf</h2>
+    <div class="notebook">
+      <span class="badge">A constructed notebook · not a historical document</span>
+      <p>On a shelf at home there is a photocopy of a journal, in old spelling and with no full stops where you would expect them. The handwriting is William Lawson&rsquo;s, and the dates run from May to June 1813.</p>
+      <p>On the first page someone has written three names &mdash; Blaxland, Lawson, Wentworth &mdash; and underneath, in pencil: four servants, four horses, five dogs.</p>
+      <p>The journal talks about grazing country, worn-out shoes, and a road. It says almost nothing about the people who had already crossed those mountains.</p>
+      <p>This case tries to follow the record, step by step, and to say plainly what is agreed, and what is still not settled.</p>
+      <p>Read</p>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="card" aria-labelledby="h-place">
+    <h2 id="h-place">Place and time</h2>
+    <p>This case is set in the Blue Mountains, west of Sydney &mdash; on <strong>Darug and Gundungurra Country</strong>, and, west of the range, <strong>Wiradjuri Country</strong>.</p>
+    <p>The story runs from long before 1813 to the proclamation of Bathurst on 7 May 1815. Tap a date to hold your place in the timeline.</p>
+    <ul class="timeline" id="timeline">
+      <li><button type="button"><span class="tdate">Long before 1813</span><span>Darug, Gundungurra and neighbouring peoples had lived in and crossed the Blue Mountains. Published museum accounts record at least two main First Nations routes across the range.</span></button></li>
+      <li><button type="button"><span class="tdate">Tuesday 11 May 1813</span><span>Blaxland, Lawson and Wentworth leave Blaxland&rsquo;s farm at South Creek with four servants, four horses and five dogs, and cross the Nepean River at Emu Island late that afternoon.</span></button></li>
+      <li><button type="button"><span class="tdate">31 May 1813</span><span>Lawson writes that they have entered &ldquo;a fine grazing Country&rdquo;.</span></button></li>
+      <li><button type="button"><span class="tdate">6 June 1813</span><span>They return, &ldquo;all in good health&rdquo;.</span></button></li>
+      <li><button type="button"><span class="tdate">19 November – 9 December 1813</span><span>George Evans checks the route. His journal begins on 19 November, at the Nepean. On 26 November he camps at Mount Blaxland. On 9 December he reaches the site of Bathurst.</span></button></li>
+      <li><button type="button"><span class="tdate">18 July 1814 – 14 January 1815</span><span>William Cox&rsquo;s party builds about 163 kilometres of road from Emu Ford to Bathurst.</span></button></li>
+      <li><button type="button"><span class="tdate">7 May 1815</span><span>Macquarie proclaims Bathurst.</span></button></li>
+    </ul>
+  </section>
+
+  <!-- 3 -->
+  <section class="card" aria-labelledby="h-agreed">
+    <h2 id="h-agreed">What is agreed</h2>
+    <div class="cols">
+      <div class="box green">
+        <h3>✓ Agreed</h3>
+        <ul>
+          <li>On Tuesday 11 May 1813 Blaxland, Lawson and Wentworth left Blaxland&rsquo;s farm at South Creek with four servants &mdash; James Burne, Samuel Fairs, and two others whose names have never been found &mdash; four horses and five dogs. They crossed the Nepean at Emu Island late that afternoon, and returned on 6 June, &ldquo;all in good health.&rdquo;</li>
+          <li>On 31 May Lawson wrote that they had entered &ldquo;a fine grazing Country,&rdquo; that their shoes were worn out and their provisions nearly expended, and that the country &ldquo;will I have no doubt be a great acquisition to this Colony.&rdquo;</li>
+          <li>George Evans left in mid-November 1813 to check the route and go further. His journal begins on 19 November, at the Nepean. On 26 November he camped at Mount Blaxland. On 9 December he reached the site of Bathurst.</li>
+          <li>Macquarie rewarded the three men with 1,000 acres each, then ordered a road. William Cox&rsquo;s party built about 163 kilometres of road from Emu Ford to Bathurst between 18 July 1814 and 14 January 1815. Macquarie proclaimed Bathurst on 7 May 1815.</li>
+          <li>Darug, Gundungurra and neighbouring peoples had lived in and crossed the Blue Mountains long before 1813. Published museum accounts record at least two main First Nations routes across the range.</li>
+        </ul>
+      </div>
+      <div class="box amber">
+        <h3>Disputed / not settled</h3>
+        <ul>
+          <li><span class="amber-mark" aria-hidden="true"></span><strong>Did the three men follow one named Aboriginal track?</strong> Not settled. The 1813 journals say little about those routes, and this case does not claim that they did.</li>
+          <li><span class="amber-mark" aria-hidden="true"></span><strong>Who were the other two servants?</strong> Also thought to be convicts, their names have never been found in the published sources.</li>
+          <li><span class="amber-mark" aria-hidden="true"></span><strong>When did Samuel Fairs arrive?</strong> Sources disagree (1809 or 1810), so no arrival year is given for him here. Fairs was identified by researcher Brenda Cunningham-Lewis in 2013.</li>
+          <li><span class="amber-mark" aria-hidden="true"></span><strong>&ldquo;Emma Island&rdquo; or Emu Island?</strong> Lawson wrote &ldquo;Emma Island&rdquo;, at Mr Chapman&rsquo;s farm. The crossing place is Emu Island.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section class="card" aria-labelledby="h-witnesses">
+    <h2 id="h-witnesses">Three witnesses</h2>
+    <p>Each witness is asked the same three questions: <strong>What did they say they saw? · Could they really have seen it? · Why might they say it?</strong> The figures below are plain silhouettes — they are not likenesses.</p>
+
+    <article class="witness">
+      <svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette of a surveyor, not a likeness of William Lawson"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#3a2e20"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#3a2e20"/><path d="M30 28h50l-6-12H36z" fill="#3a2e20"/></svg>
+      <div>
+        <h3>Witness 1 — William Lawson, journal, 11 May and 31 May 1813</h3>
+        <p>One of the three men who crossed the Blue Mountains in 1813. His journal is the fullest account of the crossing. On the day they left he wrote:</p>
+        <blockquote>&ldquo;Mr. Blaxland Wentworth and myself with four men and four Horses- Laden with Provisions etc- took our Departure on Tuesday the 11th May 1813. Crossed the Nepean River at Mr. Chapman&rsquo;s Farm Emma Island at four oclock&hellip;&rdquo;</blockquote>
+        <p>Three weeks later, on 31 May, he wrote down what the country looked like, and what it would be for the colony:</p>
+        <blockquote>&ldquo;we have now Entered a fine grazing Country&hellip; our shoes worn out and provisions nearly Expended Obliged us to Return home&hellip; this Country will I have no doubt be a great acquisition to this Colony and no difficulty in making a good Road to it&hellip;&rdquo;</blockquote>
+        <p class="q">What did they say they saw?</p>
+        <p>That they left on Tuesday 11 May 1813, crossed the Nepean at Mr Chapman&rsquo;s farm, Emma Island, at four o&rsquo;clock, and that on 31 May they had entered &ldquo;a fine grazing Country,&rdquo; and that the country would be &ldquo;a great acquisition to this Colony.&rdquo; On 6 June he wrote that they arrived &ldquo;all in good health.&rdquo;</p>
+        <p class="q">Could they really have seen it?</p>
+        <p>He was on the crossing, and he kept a journal. He could say where they went, what they saw, and what the country would be for the colony. He could not, from his journal, say what the routes already known to Darug, Gundungurra and neighbouring peoples were.</p>
+        <p class="q">Why might they say it?</p>
+        <p>He was keeping a journal of the crossing, for the colony. Whether his reading of the country was the whole story is a question for your finding, not a fact this file decides.</p>
+        <p class="cite">Citation: William Lawson, journal, 11 May and 31 May 1813, State Library of New South Wales transcript. In plain words: we have now entered fine grazing country. Our shoes are worn out and our food is nearly gone, so we have to go home. This country will be a great gain for the colony, and a good road to it should not be hard to make.</p>
+      </div>
+    </article>
+
+    <article class="witness">
+      <svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette of a surveyor, not a likeness of George Evans"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#4a3520"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#4a3520"/><rect x="78" y="70" width="4" height="52" fill="#4a3520"/><path d="M70 70h20l-10 14z" fill="#4a3520"/></svg>
+      <div>
+        <h3>Witness 2 — George Evans, Assistant Surveyor, November–December 1813</h3>
+        <p>Sent by Macquarie to check the route and go further. His journal begins on 19 November 1813, at the Nepean. On 26 November he camped at Mount Blaxland. On 9 December he reached the site of Bathurst.</p>
+        <p class="q">What did they say they saw?</p>
+        <p>That the route held, and where it led — further than the three men had gone, to the site of Bathurst.</p>
+        <p class="q">Could they really have seen it?</p>
+        <p>He was sent to check the route, and he went further than the three men. He could show that the route held, and where it led. He could not, from his journal, say what the routes already known to Darug, Gundungurra and neighbouring peoples were.</p>
+        <p class="q">Why might they say it?</p>
+        <p>He was a surveyor, checking a route for the governor. Whether his journal is the whole story is a question for your finding, not a fact this file decides.</p>
+        <p class="cite">Citation: George Evans, journal, 19 November – 9 December 1813, as set out in Robin McKean, <em>Once Upon a Deep Time</em> (Reopen the Record, Book One), chapter &ldquo;Across the Blue Mountains, 1813&rdquo;; National Museum of Australia, Defining Moments, &ldquo;Blue Mountains crossing&rdquo;.</p>
+      </div>
+    </article>
+
+    <article class="witness">
+      <svg class="silhouette" viewBox="0 0 110 140" role="img" aria-label="Plain silhouette of a governor, not a likeness of Lachlan Macquarie"><rect width="110" height="140" rx="10" fill="#e8dcc0"/><circle cx="55" cy="42" r="20" fill="#2e3a2e"/><path d="M20 140c0-38 14-58 35-58s35 20 35 58z" fill="#2e3a2e"/><path d="M28 30h54v6H28z" fill="#2e3a2e"/></svg>
+      <div>
+        <h3>Witness 3 — Lachlan Macquarie, Governor of New South Wales</h3>
+        <p>He sent Evans to check the route, rewarded the three men with 1,000 acres each, ordered the road, and proclaimed Bathurst on 7 May 1815.</p>
+        <p class="q">What did they say they saw?</p>
+        <p>A route worth rewarding, a road worth building, and a town worth proclaiming — the crossing turned into a road, and the road into Bathurst.</p>
+        <p class="q">Could they really have seen it?</p>
+        <p>He was the governor, and he ordered the road. He could reward the men, and proclaim a town. He could not, from his orders, say what the land already was, west of the range.</p>
+        <p class="q">Why might they say it?</p>
+        <p>He was governing a colony, and opening country to pastoral settlement. Whether the road was a gain, or something else, is a question for your finding, not a fact this file decides.</p>
+        <p class="cite">Citation: Robin McKean, <em>Once Upon a Deep Time</em> (Reopen the Record, Book One), chapter &ldquo;Across the Blue Mountains, 1813&rdquo;; National Museum of Australia, Defining Moments, &ldquo;Blue Mountains crossing&rdquo; (grant of 1,000 acres each; Cox&rsquo;s road, 18 July 1814 – 14 January 1815, about 163 kilometres; proclamation of Bathurst, 7 May 1815).</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- 5 -->
+  <section class="card" aria-labelledby="h-finding">
+    <h2 id="h-finding">My finding</h2>
+    <p>Circle one — tap the finding you think the evidence supports best. You can change your mind.</p>
+    <ul class="finding" id="findingList">
+      <li><button type="button" aria-pressed="false">The crossing opened grazing country and a road — that is what the journals prove</button></li>
+      <li><button type="button" aria-pressed="false">The crossing was not a first crossing — the mountains had been walked long before 1813</button></li>
+      <li><button type="button" aria-pressed="false">Both — a real crossing, and a road through a country already walked</button></li>
+      <li><button type="button" aria-pressed="false">We can&rsquo;t know yet — the journals leave too much out: the routes, and the two unnamed servants</button></li>
+    </ul>
+    <p class="small" id="findingStatus" aria-live="polite"></p>
+
+    <label class="notes-label" for="note-evidence">The one piece of evidence that most changed my mind</label>
+    <p class="small" style="margin:0 0 6px">Your notes — kept in this browser while you read.</p>
+    <textarea id="note-evidence" placeholder="Write your notes here…"></textarea>
+
+    <label class="notes-label" for="note-unknown">What I still can't know</label>
+    <p class="small" style="margin:0 0 6px">Your notes — kept in this browser while you read.</p>
+    <textarea id="note-unknown" placeholder="Write your notes here…"></textarea>
+  </section>
+
+
+  <!-- 6 -->
+  <section class="card" aria-labelledby="h-matters">
+    <h2 id="h-matters">Why it still matters</h2>
+    <p>West of the range is Wiradjuri Country. The road opened that Country to pastoral settlement. Conflict followed. The wars that came of it belong in Book Two. This case stops at the road, and at what Lawson said the country would be for the colony: a great acquisition. Lawson&rsquo;s &ldquo;great acquisition&rdquo; is a settler&rsquo;s sentence. It tells you what the colony wanted the land for: grazing, a road, a gain. It does not tell you what the land already was. The journals are silent, or almost silent, on the routes already known to Darug, Gundungurra and neighbouring peoples. That silence is itself part of the record. A road can be built in a few months and still run through a country that has been walked for thousands of years.</p>
+  </section>
+
+  <!-- 7 -->
+  <section class="card" aria-labelledby="h-sleuths">
+    <h2 id="h-sleuths">Super Sleuths</h2>
+    <p>Six questions to investigate. There are no set answers here — use the evidence in this case, and write what you find.</p>
+
+    <div class="sleuth"><p class="qtext">1. Lawson wrote &ldquo;Emma Island&rdquo; — the place is Emu Island. What does a misspelt name in a journal tell you about who was writing, and for whom?</p><label class="notes-label" for="s1">Your notes</label><textarea id="s1" placeholder="Write your notes here…"></textarea></div>
+    <div class="sleuth"><p class="qtext">2. Two of the four servants are named and two are not — what does it mean that the men who did the work are the ones the papers forget?</p><label class="notes-label" for="s2">Your notes</label><textarea id="s2" placeholder="Write your notes here…"></textarea></div>
+    <div class="sleuth"><p class="qtext">3. Lawson calls the country &ldquo;a great acquisition&rdquo; — what is being acquired, and from whom, in that one word?</p><label class="notes-label" for="s3">Your notes</label><textarea id="s3" placeholder="Write your notes here…"></textarea></div>
+    <div class="sleuth"><p class="qtext">4. Evans went further than the three men and reached the site of Bathurst — why did Macquarie send a surveyor to check a route others had already walked?</p><label class="notes-label" for="s4">Your notes</label><textarea id="s4" placeholder="Write your notes here…"></textarea></div>
+    <div class="sleuth"><p class="qtext">5. The chapter says the three men may not have followed a named Aboriginal track — what evidence would settle that, and where would you look?</p><label class="notes-label" for="s5">Your notes</label><textarea id="s5" placeholder="Write your notes here…"></textarea></div>
+    <div class="sleuth"><p class="qtext">6. What is missing from all three witnesses — whose voice is not in the papers at all, and where would you look for it?</p><label class="notes-label" for="s6">Your notes</label><textarea id="s6" placeholder="Write your notes here…"></textarea></div>
+  </section>
+
+  <!-- 8 -->
+  <section class="card" aria-labelledby="h-teacher">
+    <h2 id="h-teacher">Teacher notes</h2>
+    <h3>Age guidance</h3>
+    <p>Readers 12+</p>
+    <h3>Australian Curriculum v9</h3>
+    <p><strong>Year 9</strong> — the growth of the colony and the making of the nation (suggested codes AC9HH9K01, AC9HH9K03). Skills: AC9HH9S03 (origin, content, purpose and context of sources) and AC9HH9S04 (usefulness and reliability of sources as evidence).<br>
+    Teachers should check codes against their current v9 release.</p>
+    <h3>Country, and care</h3>
+    <p>This case is set on Darug and Gundungurra Country in the Blue Mountains, and Wiradjuri Country west of the range. It does not retell Indigenous oral accounts; follow the AIATSIS Code of Ethics (2020) and local community protocols before adding community voices. The conflict that followed the road west of the range is taken up in Book Two, not told here. No personal names are used for Aboriginal people who have died.</p>
+    <h3>Source conflicts, flagged</h3>
+    <ul class="plain">
+      <li>Whether the three men followed one named Aboriginal track (not settled; the journals say little about those routes).</li>
+      <li>The two unnamed servants (also thought to be convicts; names never found).</li>
+      <li>Samuel Fairs&rsquo;s arrival year (sources disagree, 1809 or 1810; no year is given here).</li>
+      <li>Lawson&rsquo;s &ldquo;Emma Island&rdquo; against Emu Island.</li>
+    </ul>
+    <p>This case was built from published colonial and archaeological sources only, and no consultation has taken place.</p>
+  </section>
+
+  <!-- 9 -->
+  <section class="card" aria-labelledby="h-sources">
+    <h2 id="h-sources">Sources</h2>
+    <ul class="plain">
+      <li>William Lawson, journal, 11 May and 31 May 1813, and the return &ldquo;all in good health&rdquo; on 6 June, State Library of New South Wales transcript.</li>
+      <li>National Museum of Australia, Defining Moments, &ldquo;Blue Mountains crossing&rdquo;, for First Nations routes, the naming of James Burne and Samuel Fairs (Fairs identified by researcher Brenda Cunningham-Lewis in 2013), and later conflict west of the range.</li>
+      <li>Dates for Evans, Cox&rsquo;s road (18 July 1814 – 14 January 1815, about 163 kilometres / 101&frac12; miles), the grant of 1,000 acres each, and the proclamation of Bathurst on 7 May 1815 follow that published account and the Book One research file.</li>
+      <li>Robin McKean, <em>Once Upon a Deep Time</em> (Reopen the Record, Book One), chapter &ldquo;Across the Blue Mountains, 1813&rdquo;.</li>
+    </ul>
+    <h3>Linked cases by the same author</h3>
+    <ul class="plain">
+      <li><a href="https://robmac10.github.io/the-frontier/" target="_blank" rel="noopener">The Frontier</a></li>
+      <li><a href="https://robmac10.github.io/cook-case/" target="_blank" rel="noopener">Cook at Kamay, 1770</a></li>
+    </ul>
+    <p class="small">Reopen the Record: Australian Histories — by Robin McKean.</p>
+  </section>
+</div>
+<script>
+(function(){
+  var easyBtn=document.getElementById('easyBtn');
+  easyBtn.addEventListener('click',function(){
+    var on=document.documentElement.classList.toggle('easy');
+    easyBtn.setAttribute('aria-pressed', on?'true':'false');
+    easyBtn.textContent= on?'Turn off':'Turn on';
+  });
+  // Timeline: tap to hold place
+  var items=document.querySelectorAll('#timeline li');
+  items.forEach(function(li){
+    var btn=li.querySelector('button');
+    btn.addEventListener('click',function(){
+      items.forEach(function(x){x.classList.remove('active');});
+      li.classList.add('active');
+    });
+  });
+  // My finding: circle one (in-memory only for this reading session)
+  var findingBtns=document.querySelectorAll('#findingList button');
+  var status=document.getElementById('findingStatus');
+  findingBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      findingBtns.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      b.setAttribute('aria-pressed','true');
+      status.textContent='Your finding: '+b.textContent.trim();
+    });
+  });
+  // Notes are held in this browser tab only while reading — nothing is sent anywhere.
+  // (In-memory state only; no storage is used.)
+  var notes={};
+  document.querySelectorAll('textarea').forEach(function(t){
+    t.addEventListener('input',function(){ notes[t.id]=t.value; });
+  });
+})();
+</script>
+</body>
+</html>
