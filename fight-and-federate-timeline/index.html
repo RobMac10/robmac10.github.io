@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fight and Federate &mdash; A timeline</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; padding: 0 12px 40px; background: #f6efdd; color: #3b2a1e;
+  font-family: Georgia, 'Times New Roman', serif; font-size: 17px; line-height: 1.55; }
+.wrap { max-width: 640px; margin: 0 auto; }
+.ack { text-align: center; font-size: 13px; color: #6b5844; padding: 14px 8px 4px; }
+.titlecard { background: #e9d9a8; border: 1px solid #c9a86a; border-radius: 6px;
+  padding: 18px 18px 14px; margin: 10px 0 6px; position: relative; }
+.histab { position: absolute; top: -1px; left: 14px; background: #7d2a1e; color: #f6efdd;
+  font-size: 12px; letter-spacing: 2px; padding: 3px 10px; border-radius: 0 0 4px 4px; }
+.titlecard h1 { font-size: 27px; line-height: 1.2; color: #3b2a1e; margin: 16px 0 4px; }
+.titlecard .sub { font-size: 15px; font-style: italic; color: #5a4632; margin: 0 0 8px; }
+.titlecard .kicker { font-size: 12px; letter-spacing: 2px; color: #7d2a1e; margin: 0; }
+.intro { text-align: center; font-style: italic; color: #5a4632; margin: 12px 4px 4px; }
+.tools { text-align: center; margin: 10px 0 4px; }
+.tools button { font-family: inherit; font-size: 14px; background: #fffdf5; color: #7d2a1e;
+  border: 1px solid #7d2a1e; border-radius: 4px; padding: 6px 12px; margin: 2px; cursor: pointer; }
+.tools button:hover { background: #7d2a1e; color: #f6efdd; }
+.partnav { text-align: center; margin: 8px 0 18px; }
+.partnav a { display: inline-block; font-size: 14px; color: #7d2a1e; text-decoration: none;
+  border: 1px solid #b98d5f; background: #fffdf5; border-radius: 20px; padding: 5px 12px; margin: 3px; }
+.partnav a:hover { background: #7d2a1e; color: #f6efdd; }
+h2.part { color: #7d2a1e; font-size: 22px; margin: 26px 0 2px; border-bottom: 2px solid #c9a86a; padding-bottom: 4px; }
+.art { text-align: center; margin: 8px 0 0; }
+.art svg { height: 56px; width: auto; }
+.titleart svg { height: 64px; }
+.partdesc { font-style: italic; color: #6b5844; font-size: 15px; margin: 2px 0 14px; }
+.timeline { position: relative; margin: 0; padding: 0 0 0 26px; border-left: 3px solid #c9a86a; }
+.event { position: relative; background: #fffdf5; border: 1px solid #d8c49a; border-radius: 6px;
+  padding: 12px 14px; margin: 0 0 14px; }
+.event::before { content: ""; position: absolute; left: -33px; top: 18px; width: 11px; height: 11px;
+  background: #7d2a1e; border: 2px solid #f6efdd; border-radius: 50%; }
+.event .date { font-size: 13px; letter-spacing: 1px; text-transform: uppercase; color: #7d2a1e; font-weight: bold; }
+.event .entry { margin: 4px 0 6px; }
+.event .chapter { font-size: 13px; font-style: italic; color: #6b5844; margin: 0 0 6px; }
+.event .more { font-family: inherit; font-size: 14px; background: none; color: #7d2a1e;
+  border: 1px solid #7d2a1e; border-radius: 4px; padding: 4px 10px; cursor: pointer; margin: 2px 0; }
+.event .more:hover { background: #7d2a1e; color: #f6efdd; }
+.event .detail { display: none; margin: 8px 0 2px; border-left: 3px solid #c9a86a; padding: 2px 0 2px 10px; font-style: italic; }
+.event .detail.open { display: block; }
+.event .detail .from { font-size: 13px; font-style: normal; color: #6b5844; display: block; margin-top: 4px; }
+.event .caselink { display: inline-block; margin-top: 8px; font-size: 15px; color: #7d2a1e; font-weight: bold; }
+.closing { background: #e9d9a8; border: 1px solid #c9a86a; border-radius: 6px; padding: 14px; margin: 6px 0 14px; }
+.closing .date { font-size: 13px; letter-spacing: 1px; text-transform: uppercase; color: #7d2a1e; font-weight: bold; }
+.closing .entry { margin: 4px 0 6px; }
+footer { font-size: 13px; color: #6b5844; text-align: center; margin-top: 24px; border-top: 1px solid #c9a86a; padding-top: 12px; }
+@media print {
+  body { background: #fff; }
+  .tools, .partnav { display: none; }
+  .event .detail { display: block !important; }
+  .event .more { display: none; }
+  .event, .closing { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="ack">This timeline follows the book&rsquo;s own words. The book names Aboriginal people who have died, and places that are Aboriginal Country. This app shows no photographs.</p>
+<div class="titlecard">
+<span class="histab">HISTORY</span>
+<p class="kicker">REOPEN THE RECORD &middot; BOOK TWO</p>
+<h1>Fight and Federate &mdash; A timeline</h1>
+<p class="sub">From a cornfield at Appin in 1814 to a letter in 1903. Forty-two events, in the book&rsquo;s own words.</p>
+<div class="art titleart" aria-hidden="true"><svg viewBox="0 0 60 84" fill="none" stroke="#7d2a1e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8 H46 M46 8 L31 40 L46 68 M46 76 H14 M14 68 L29 40 L14 8"/><path d="M24 34 H36 M27 44 H33 M22 62 H38" stroke-width="2"/></svg></div>
+</div>
+<p class="intro">The printed timeline at the back of the book links here. Tap a card to read more from its chapter. Where an event has a cold-case app, the card links to it.</p>
+<div class="tools">
+<button type="button" onclick="expandAll()">Show all the chapter lines</button>
+<button type="button" onclick="collapseAll()">Hide them again</button>
+<button type="button" onclick="printAll()">Print</button>
+</div>
+<nav class="partnav" aria-label="Jump to a part">
+<a href="#part-frontier">The Frontier Starts Here</a>
+<a href="#part-federation">What Do We Want? Federation</a>
+<a href="#closing">The story goes on</a>
+</nav>
+<section id="part-frontier">
+<h2 class="part">The Frontier Starts Here</h2>
+<div class="art" aria-hidden="true"><svg viewBox="0 0 84 60" fill="none" stroke="#7d2a1e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="66" cy="14" r="6"/><path d="M6 44 L26 26 L40 38 L54 24 L78 44"/><path d="M6 52 H78" stroke-width="2"/><path d="M14 52 v-6 M30 52 v-6 M46 52 v-6 M62 52 v-6" stroke-width="2"/></svg></div>
+<p class="partdesc">Martial law, the Native Police, and a newspaper that asked for another way.</p>
+<div class="timeline">
+<article class="event" id="event-1">
+<p class="date">May 1814</p>
+<p class="entry">The Sydney Gazette reports a boy shot and a soldier, Isaac Eustace, killed at Appin.</p>
+<p class="chapter">From the chapter &ldquo;Appin, 1814 to 1816&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">Isaac Eustace, a private in the Veteran Company.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Appin, 1814 to 1816&rdquo;.</span></div>
+</article>
+<article class="event" id="event-2">
+<p class="date">10 April 1816</p>
+<p class="entry">Macquarie sends three detachments of the 46th Regiment out, and writes his orders in his diary.</p>
+<p class="chapter">From the chapter &ldquo;Appin, 1814 to 1816&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">Three detachments of the 46th Regiment marched out that day, under Captain William Schaw, Captain James Wallis and Lieutenant Charles Dawe.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Appin, 1814 to 1816&rdquo;.</span></div>
+</article>
+<article class="event" id="event-3">
+<p class="date">17 April 1816</p>
+<p class="entry">Captain Wallis&rsquo;s party kills at least 14 people at a camp in the Appin district.</p>
+<p class="chapter">From the chapter &ldquo;Appin, 1814 to 1816&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">Wallis&rsquo;s own report counted fourteen bodies.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Appin, 1814 to 1816&rdquo;.</span></div>
+</article>
+<article class="event" id="event-4">
+<p class="date">8 June 1816</p>
+<p class="entry">Macquarie reports &ldquo;14&rdquo; killed and &ldquo;5 Prisoners&rdquo; to London.</p>
+<p class="chapter">From the chapter &ldquo;Appin, 1814 to 1816&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">In June, Macquarie reported to London.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Appin, 1814 to 1816&rdquo;.</span></div>
+</article>
+<article class="event" id="event-5">
+<p class="date">6 August 1824</p>
+<p class="entry">Five colonists tried in Sydney for the death of an Aboriginal woman near Bathurst are found not guilty.</p>
+<p class="chapter">From the chapter &ldquo;Martial law at Bathurst, 1824&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">Not guilty, said the jury.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Martial law at Bathurst, 1824&rdquo;.</span></div>
+<a class="caselink" href="https://robmac10.github.io/myall-creek-case/">Open the cold-case app: Bathurst to Myall Creek, 1824&ndash;1838 &rarr;</a>
+</article>
+<article class="event" id="event-6">
+<p class="date">14 August 1824</p>
+<p class="entry">Brisbane proclaims martial law west of Mount York.</p>
+<p class="chapter">From the chapter &ldquo;Martial law at Bathurst, 1824&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">Eight days later, on 14 August 1824, the governor, Sir Thomas Brisbane, signed a proclamation of martial law for all the country westward of Mount York.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Martial law at Bathurst, 1824&rdquo;.</span></div>
+<a class="caselink" href="https://robmac10.github.io/myall-creek-case/">Open the cold-case app: Bathurst to Myall Creek, 1824&ndash;1838 &rarr;</a>
+</article>
+<article class="event" id="event-7">
+<p class="date">11 December 1824</p>
+<p class="entry">Martial law at Bathurst ends.</p>
+<p class="chapter">From the chapter &ldquo;Martial law at Bathurst, 1824&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">Martial law was lifted on 11 December 1824.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Martial law at Bathurst, 1824&rdquo;.</span></div>
+<a class="caselink" href="https://robmac10.github.io/myall-creek-case/">Open the cold-case app: Bathurst to Myall Creek, 1824&ndash;1838 &rarr;</a>
+</article>
+<article class="event" id="event-8">
+<p class="date">28 December 1824</p>
+<p class="entry">Windradyne is pardoned at Parramatta.</p>
+<p class="chapter">From the chapter &ldquo;Martial law at Bathurst, 1824&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">We write his name now as Windradyne.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Martial law at Bathurst, 1824&rdquo;.</span></div>
+<a class="caselink" href="https://robmac10.github.io/myall-creek-case/">Open the cold-case app: Bathurst to Myall Creek, 1824&ndash;1838 &rarr;</a>
+</article>
+<article class="event" id="event-9">
+<p class="date">15 April 1828</p>
+<p class="entry">Arthur orders Aboriginal people out of the settled districts of Van Diemen&rsquo;s Land.</p>
+<p class="chapter">From the chapter &ldquo;Martial law in Van Diemen&rsquo;s Land, 1828 to 1832&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">In April 1828 Arthur ordered Aboriginal people to keep out of the settled districts.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Martial law in Van Diemen&rsquo;s Land, 1828 to 1832&rdquo;.</span></div>
+</article>
+<article class="event" id="event-10">
+<p class="date">1 November 1828</p>
+<p class="entry">Arthur proclaims martial law in Van Diemen&rsquo;s Land.</p>
+<p class="chapter">From the chapter &ldquo;Martial law in Van Diemen&rsquo;s Land, 1828 to 1832&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">In Van Diemen&rsquo;s Land, now Tasmania, the governor tried proclamations, then martial law, then painted pictures nailed to trees, and then a line of more than two thousand men.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Martial law in Van Diemen&rsquo;s Land, 1828 to 1832&rdquo;.</span></div>
+</article>
+<article class="event" id="event-11">
+<p class="date">7 October 1830</p>
+<p class="entry">The Line begins to move across the settled districts.</p>
+<p class="chapter">From the chapter &ldquo;Martial law in Van Diemen&rsquo;s Land, 1828 to 1832&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">Colonists called it the Line.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Martial law in Van Diemen&rsquo;s Land, 1828 to 1832&rdquo;.</span></div>
+</article>
+<article class="event" id="event-12">
+<p class="date">1830&ndash;1834</p>
+<p class="entry">Robinson&rsquo;s missions; most survivors are moved to Bass Strait and later Wybalenna.</p>
+<p class="chapter">From the chapter &ldquo;Martial law in Van Diemen&rsquo;s Land, 1828 to 1832&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">They were taken to the islands of Bass Strait, and in the end to a settlement on Flinders Island called Wybalenna.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Martial law in Van Diemen&rsquo;s Land, 1828 to 1832&rdquo;.</span></div>
+</article>
+<article class="event" id="event-13">
+<p class="date">1832</p>
+<p class="entry">Martial law in Van Diemen&rsquo;s Land ends.</p>
+<p class="chapter">From the chapter &ldquo;Martial law in Van Diemen&rsquo;s Land, 1828 to 1832&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">Martial law ended in 1832.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Martial law in Van Diemen&rsquo;s Land, 1828 to 1832&rdquo;.</span></div>
+</article>
+<article class="event" id="event-14">
+<p class="date">28 October 1834</p>
+<p class="entry">Stirling&rsquo;s party attacks a Bindjareb Noongar camp at Pinjarra.</p>
+<p class="chapter">From the chapter &ldquo;Pinjarra, 1834&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">The next morning, near the place called Pinjarra, they came on a camp of about seventy people.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Pinjarra, 1834&rdquo;.</span></div>
+</article>
+<article class="event" id="event-15">
+<p class="date">26 January 1838</p>
+<p class="entry">Mounted police under Major Nunn kill Aboriginal people at Waterloo Creek.</p>
+<p class="chapter">From the chapter &ldquo;Waterloo Creek and Myall Creek, 1838&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">Somewhere on the Gwydir, at a place later called Waterloo Creek, Nunn&rsquo;s men attacked a large group of Aboriginal people.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Waterloo Creek and Myall Creek, 1838&rdquo;.</span></div>
+<a class="caselink" href="https://robmac10.github.io/myall-creek-case/">Open the cold-case app: Bathurst to Myall Creek, 1824&ndash;1838 &rarr;</a>
+</article>
+<article class="event" id="event-16">
+<p class="date">10 June 1838</p>
+<p class="entry">At least 28 Wirrayaraay people are killed at Myall Creek station.</p>
+<p class="chapter">From the chapter &ldquo;Waterloo Creek and Myall Creek, 1838&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">Then came Myall Creek.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Waterloo Creek and Myall Creek, 1838&rdquo;.</span></div>
+<a class="caselink" href="https://robmac10.github.io/myall-creek-case/">Open the cold-case app: Bathurst to Myall Creek, 1824&ndash;1838 &rarr;</a>
+</article>
+<article class="event" id="event-17">
+<p class="date">15 November 1838</p>
+<p class="entry">Eleven men are acquitted at the first Myall Creek trial.</p>
+<p class="chapter">From the chapter &ldquo;Waterloo Creek and Myall Creek, 1838&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">They were acquitted.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Waterloo Creek and Myall Creek, 1838&rdquo;.</span></div>
+<a class="caselink" href="https://robmac10.github.io/myall-creek-case/">Open the cold-case app: Bathurst to Myall Creek, 1824&ndash;1838 &rarr;</a>
+</article>
+<article class="event" id="event-18">
+<p class="date">29 November 1838</p>
+<p class="entry">Seven men are convicted at the second trial.</p>
+<p class="chapter">From the chapter &ldquo;Waterloo Creek and Myall Creek, 1838&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">Seven were tried again, and convicted on 29 November.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Waterloo Creek and Myall Creek, 1838&rdquo;.</span></div>
+<a class="caselink" href="https://robmac10.github.io/myall-creek-case/">Open the cold-case app: Bathurst to Myall Creek, 1824&ndash;1838 &rarr;</a>
+</article>
+<article class="event" id="event-19">
+<p class="date">18 December 1838</p>
+<p class="entry">The seven are hanged in Sydney.</p>
+<p class="chapter">From the chapter &ldquo;Waterloo Creek and Myall Creek, 1838&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">Seven men were hanged in Sydney on 18 December 1838: Charles Kilmeister, James Oates, Edward Foley, John Russell, John Johnstone, William Hawkins and James Parry.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Waterloo Creek and Myall Creek, 1838&rdquo;.</span></div>
+<a class="caselink" href="https://robmac10.github.io/myall-creek-case/">Open the cold-case app: Bathurst to Myall Creek, 1824&ndash;1838 &rarr;</a>
+</article>
+<article class="event" id="event-20">
+<p class="date">1848</p>
+<p class="entry">A Native Police force is set up for the northern districts of New South Wales.</p>
+<p class="chapter">From the chapter &ldquo;The Native Police inquiry, 1861&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">In 1848 New South Wales set one up for the northern districts that later became Queensland.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The Native Police inquiry, 1861&rdquo;.</span></div>
+</article>
+<article class="event" id="event-21">
+<p class="date">10 December 1859</p>
+<p class="entry">Queensland becomes a separate colony.</p>
+<p class="chapter">From the chapter &ldquo;The Native Police inquiry, 1861&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">Queensland became a separate colony in December 1859.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The Native Police inquiry, 1861&rdquo;.</span></div>
+</article>
+<article class="event" id="event-22">
+<p class="date">December 1860</p>
+<p class="entry">Shootings in the Logan and Fassifern districts by Lieutenant Wheeler&rsquo;s detachment.</p>
+<p class="chapter">From the chapter &ldquo;The Native Police inquiry, 1861&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">He wrote to the Attorney-General that the shooting was distinctly and unequivocally traced to Lieutenant Wheeler, and the detachment of the Native Police under his command, on the 24th day of December last.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The Native Police inquiry, 1861&rdquo;.</span></div>
+</article>
+<article class="event" id="event-23">
+<p class="date">17 July 1861</p>
+<p class="entry">The Queensland select committee reports on the Native Police.</p>
+<p class="chapter">From the chapter &ldquo;The Native Police inquiry, 1861&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">In May 1861 a Queensland officer sat before a parliamentary committee and was asked a plain question: what do you mean by dispersing?</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The Native Police inquiry, 1861&rdquo;.</span></div>
+</article>
+<article class="event" id="event-24">
+<p class="date">1879</p>
+<p class="entry">Lowe Kong Meng, Cheok Hong Cheong and Louis Ah Mouy publish The Chinese Question in Australia.</p>
+<p class="chapter">From the chapter &ldquo;The first laws on who could come and who could stay, 1901&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">In 1879 three Chinese merchants in Melbourne &mdash; Lowe Kong Meng, Cheok Hong Cheong and Louis Ah Mouy &mdash; published a pamphlet answering their critics.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The first laws on who could come and who could stay, 1901&rdquo;.</span></div>
+</article>
+<article class="event" id="event-25">
+<p class="date">1 May 1880</p>
+<p class="entry">The Queenslander publishes &ldquo;The Way We Civilise.&rdquo;</p>
+<p class="chapter">From the chapter &ldquo;The Queenslander articles, 1880&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">The Queenslander was the weekly companion to the Brisbane Courier.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The Queenslander articles, 1880&rdquo;.</span></div>
+<a class="caselink" href="https://robmac10.github.io/queenslander-case/">Open the cold-case app: The Queenslander articles, 1880 &rarr;</a>
+</article>
+</div>
+</section>
+<section id="part-federation">
+<h2 class="part">What Do We Want? Federation</h2>
+<div class="art" aria-hidden="true"><svg viewBox="0 0 84 60" fill="none" stroke="#7d2a1e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 V54"/><path d="M20 8 H58 L50 15 L58 22 H20"/><path d="M28 12 l2 2 M36 18 l2 2 M44 11 l1.5 1.5" stroke-width="2"/><path d="M8 54 H76" stroke-width="2"/></svg></div>
+<p class="partdesc">Speeches, conventions and votes &mdash; and the first laws about who could come, and who could stay.</p>
+<div class="timeline">
+<article class="event" id="event-26">
+<p class="date">24 October 1889</p>
+<p class="entry">Parkes speaks at Tenterfield.</p>
+<p class="chapter">From the chapter &ldquo;Parkes at Tenterfield, 1889&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">On the way home he stopped at Tenterfield, which he&rsquo;d once represented in parliament.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Parkes at Tenterfield, 1889&rdquo;.</span></div>
+<a class="caselink" href="https://robmac10.github.io/federation-case/">Open the cold-case app: Federation, 1901 &rarr;</a>
+</article>
+<article class="event" id="event-27">
+<p class="date">6 February 1890</p>
+<p class="entry">The &ldquo;crimson thread of kinship&rdquo; speech in Melbourne.</p>
+<p class="chapter">From the chapter &ldquo;Parkes at Tenterfield, 1889&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">He spoke of a crimson thread of kinship running through them all.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Parkes at Tenterfield, 1889&rdquo;.</span></div>
+<a class="caselink" href="https://robmac10.github.io/federation-case/">Open the cold-case app: Federation, 1901 &rarr;</a>
+</article>
+<article class="event" id="event-28">
+<p class="date">March 1891</p>
+<p class="entry">The first National Australasian Convention meets in Sydney.</p>
+<p class="chapter">From the chapter &ldquo;The conventions and the votes, 1891 to 1900&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">Tenterfield got things moving, but it took more than ten years, two conventions, two rounds of votes and a trip to London to get from a speech to a Constitution.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The conventions and the votes, 1891 to 1900&rdquo;.</span></div>
+<a class="caselink" href="https://robmac10.github.io/federation-case/">Open the cold-case app: Federation, 1901 &rarr;</a>
+</article>
+<article class="event" id="event-29">
+<p class="date">1893</p>
+<p class="entry">The Corowa conference.</p>
+<p class="chapter">From the chapter &ldquo;The conventions and the votes, 1891 to 1900&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">At a conference of federation leagues at Corowa, on the Murray, in 1893, Dr John Quick put up a plan: let the people elect the delegates to a new convention, and then let the people vote on the result.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The conventions and the votes, 1891 to 1900&rdquo;.</span></div>
+<a class="caselink" href="https://robmac10.github.io/federation-case/">Open the cold-case app: Federation, 1901 &rarr;</a>
+</article>
+<article class="event" id="event-30">
+<p class="date">27 April 1896</p>
+<p class="entry">Sir Henry Parkes dies.</p>
+<p class="chapter">From the chapter &ldquo;Parkes at Tenterfield, 1889&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">He died on 27 April 1896, nearly five years before the Commonwealth began.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Parkes at Tenterfield, 1889&rdquo;.</span></div>
+<a class="caselink" href="https://robmac10.github.io/federation-case/">Open the cold-case app: Federation, 1901 &rarr;</a>
+</article>
+<article class="event" id="event-31">
+<p class="date">1897&ndash;1898</p>
+<p class="entry">The second, elected convention meets in Adelaide, Sydney and Melbourne.</p>
+<p class="chapter">From the chapter &ldquo;The conventions and the votes, 1891 to 1900&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">So the second convention, in 1897 and 1898, was different.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The conventions and the votes, 1891 to 1900&rdquo;.</span></div>
+<a class="caselink" href="https://robmac10.github.io/federation-case/">Open the cold-case app: Federation, 1901 &rarr;</a>
+</article>
+<article class="event" id="event-32">
+<p class="date">June 1898</p>
+<p class="entry">First referendums. New South Wales falls short of its 80,000 Yes votes.</p>
+<p class="chapter">From the chapter &ldquo;The conventions and the votes, 1891 to 1900&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">Every colony voted yes, but New South Wales had set a rule that the Yes vote had to reach at least 80,000.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The conventions and the votes, 1891 to 1900&rdquo;.</span></div>
+<a class="caselink" href="https://robmac10.github.io/federation-case/">Open the cold-case app: Federation, 1901 &rarr;</a>
+</article>
+<article class="event" id="event-33">
+<p class="date">1899</p>
+<p class="entry">Second referendums. Five colonies vote Yes.</p>
+<p class="chapter">From the chapter &ldquo;The conventions and the votes, 1891 to 1900&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">In South Australia women already had the vote, and they voted in the referendums there.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The conventions and the votes, 1891 to 1900&rdquo;.</span></div>
+<a class="caselink" href="https://robmac10.github.io/federation-case/">Open the cold-case app: Federation, 1901 &rarr;</a>
+</article>
+<article class="event" id="event-34">
+<p class="date">9 July 1900</p>
+<p class="entry">Queen Victoria assents to the Constitution Act.</p>
+<p class="chapter">From the chapter &ldquo;The conventions and the votes, 1891 to 1900&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">The British Parliament passed the Commonwealth of Australia Constitution Act, and Queen Victoria gave her assent on 9 July 1900.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The conventions and the votes, 1891 to 1900&rdquo;.</span></div>
+<a class="caselink" href="https://robmac10.github.io/federation-case/">Open the cold-case app: Federation, 1901 &rarr;</a>
+</article>
+<article class="event" id="event-35">
+<p class="date">31 July 1900</p>
+<p class="entry">Western Australia votes Yes.</p>
+<p class="chapter">From the chapter &ldquo;The conventions and the votes, 1891 to 1900&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">Western Australia&rsquo;s parliament chose its own.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The conventions and the votes, 1891 to 1900&rdquo;.</span></div>
+<a class="caselink" href="https://robmac10.github.io/federation-case/">Open the cold-case app: Federation, 1901 &rarr;</a>
+</article>
+<article class="event" id="event-36">
+<p class="date">1 January 1901</p>
+<p class="entry">The Commonwealth begins in Centennial Park, Sydney.</p>
+<p class="chapter">From the chapter &ldquo;Inauguration Day, 1 January 1901&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">The procession went from the Domain, through the city, to Centennial Park.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Inauguration Day, 1 January 1901&rdquo;.</span></div>
+<a class="caselink" href="https://robmac10.github.io/federation-case/">Open the cold-case app: Federation, 1901 &rarr;</a>
+</article>
+<article class="event" id="event-37">
+<p class="date">9 May 1901</p>
+<p class="entry">The first federal Parliament opens in Melbourne.</p>
+<p class="chapter">From the chapter &ldquo;Inauguration Day, 1 January 1901&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">The first federal election was held at the end of March, and the Duke of Cornwall and York opened the first Parliament in Melbourne on 9 May 1901.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Inauguration Day, 1 January 1901&rdquo;.</span></div>
+<a class="caselink" href="https://robmac10.github.io/federation-case/">Open the cold-case app: Federation, 1901 &rarr;</a>
+</article>
+<article class="event" id="event-38">
+<p class="date">12 September 1901</p>
+<p class="entry">Deakin speaks on the Immigration Restriction Bill.</p>
+<p class="chapter">From the chapter &ldquo;The first laws on who could come and who could stay, 1901&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">On 12 September 1901 Alfred Deakin, the Attorney-General, gave a long speech for it in the House.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The first laws on who could come and who could stay, 1901&rdquo;.</span></div>
+<a class="caselink" href="https://robmac10.github.io/federation-case/">Open the cold-case app: Federation, 1901 &rarr;</a>
+</article>
+<article class="event" id="event-39">
+<p class="date">17 December 1901</p>
+<p class="entry">The Pacific Island Labourers Act becomes law.</p>
+<p class="chapter">From the chapter &ldquo;The first laws on who could come and who could stay, 1901&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">A week earlier, on 17 December, the Pacific Island Labourers Act had become law.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The first laws on who could come and who could stay, 1901&rdquo;.</span></div>
+<a class="caselink" href="https://robmac10.github.io/federation-case/">Open the cold-case app: Federation, 1901 &rarr;</a>
+</article>
+<article class="event" id="event-40">
+<p class="date">23 December 1901</p>
+<p class="entry">The Immigration Restriction Act becomes law.</p>
+<p class="chapter">From the chapter &ldquo;The first laws on who could come and who could stay, 1901&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">It became law on 23 December 1901.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The first laws on who could come and who could stay, 1901&rdquo;.</span></div>
+<a class="caselink" href="https://robmac10.github.io/federation-case/">Open the cold-case app: Federation, 1901 &rarr;</a>
+</article>
+<article class="event" id="event-41">
+<p class="date">29 December 1902</p>
+<p class="entry">A deputation of Chinese Australians waits on Prime Minister Barton in Sydney.</p>
+<p class="chapter">From the chapter &ldquo;1903 &mdash; A letter from Quong Tart&rdquo;.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">On 29 December 1902 he led a deputation of Chinese Australians to wait on the Prime Minister, Edmund Barton, about the Immigration Restriction Act.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;1903 &mdash; A letter from Quong Tart&rdquo;.</span></div>
+</article>
+</div>
+</section>
+<section id="closing">
+<h2 class="part">The story goes on</h2>
+<p class="partdesc">Where this book stops.</p>
+<article class="closing" id="event-42">
+<p class="date">8 January 1903</p>
+<p class="entry">Quong Tart writes to Barton on the deputation's behalf.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">Quong Tart, whose full name was Moy Quong Tart, was a tea merchant at the Queen Victoria Markets in Sydney.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;1903 &mdash; A letter from Quong Tart&rdquo;.</span></div>
+</article>
+</section>
+<footer>
+<p>From the timeline in <i>Fight and Federate</i>, Book Two of Reopen the Record, by Robin McKean. Where a date is disputed, it is shown here as the book shows it.</p>
+<p>Companion case apps at robmac10.github.io.</p>
+</footer>
+</div>
+<script>
+function toggleDetail(btn) {
+  var d = btn.parentElement.querySelector('.detail');
+  var open = d.classList.toggle('open');
+  btn.textContent = open ? 'Hide the chapter lines \u25b2' : 'Read more from the chapter \u25bc';
+  btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+}
+function expandAll() {
+  document.querySelectorAll('.detail').forEach(function(d){ d.classList.add('open'); });
+  document.querySelectorAll('.more').forEach(function(b){ b.textContent = 'Hide the chapter lines \u25b2'; b.setAttribute('aria-expanded','true'); });
+}
+function collapseAll() {
+  document.querySelectorAll('.detail').forEach(function(d){ d.classList.remove('open'); });
+  document.querySelectorAll('.more').forEach(function(b){ b.textContent = 'Read more from the chapter \u25bc'; b.setAttribute('aria-expanded','false'); });
+}
+function printAll() { expandAll(); window.print(); }
+</script>
+</body>
+</html>

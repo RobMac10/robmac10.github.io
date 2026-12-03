@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Once Upon a Deep Time &mdash; A timeline</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; padding: 0 12px 40px; background: #f6efdd; color: #3b2a1e;
+  font-family: Georgia, 'Times New Roman', serif; font-size: 17px; line-height: 1.55; }
+.wrap { max-width: 640px; margin: 0 auto; }
+.ack { text-align: center; font-size: 13px; color: #6b5844; padding: 14px 8px 4px; }
+.titlecard { background: #e9d9a8; border: 1px solid #c9a86a; border-radius: 6px;
+  padding: 18px 18px 14px; margin: 10px 0 6px; position: relative; }
+.histab { position: absolute; top: -1px; left: 14px; background: #7d2a1e; color: #f6efdd;
+  font-size: 12px; letter-spacing: 2px; padding: 3px 10px; border-radius: 0 0 4px 4px; }
+.titlecard h1 { font-size: 27px; line-height: 1.2; color: #3b2a1e; margin: 16px 0 4px; }
+.titlecard .sub { font-size: 15px; font-style: italic; color: #5a4632; margin: 0 0 8px; }
+.titlecard .kicker { font-size: 12px; letter-spacing: 2px; color: #7d2a1e; margin: 0; }
+.intro { text-align: center; font-style: italic; color: #5a4632; margin: 12px 4px 4px; }
+.tools { text-align: center; margin: 10px 0 4px; }
+.tools button { font-family: inherit; font-size: 14px; background: #fffdf5; color: #7d2a1e;
+  border: 1px solid #7d2a1e; border-radius: 4px; padding: 6px 12px; margin: 2px; cursor: pointer; }
+.tools button:hover { background: #7d2a1e; color: #f6efdd; }
+.partnav { text-align: center; margin: 8px 0 18px; }
+.partnav a { display: inline-block; font-size: 14px; color: #7d2a1e; text-decoration: none;
+  border: 1px solid #b98d5f; background: #fffdf5; border-radius: 20px; padding: 5px 12px; margin: 3px; }
+.partnav a:hover { background: #7d2a1e; color: #f6efdd; }
+h2.part { color: #7d2a1e; font-size: 22px; margin: 26px 0 2px; border-bottom: 2px solid #c9a86a; padding-bottom: 4px; }
+.art { text-align: center; margin: 8px 0 0; }
+.art svg { height: 56px; width: auto; }
+.titleart svg { height: 64px; }
+.partdesc { font-style: italic; color: #6b5844; font-size: 15px; margin: 2px 0 14px; }
+.timeline { position: relative; margin: 0; padding: 0 0 0 26px; border-left: 3px solid #c9a86a; }
+.event { position: relative; background: #fffdf5; border: 1px solid #d8c49a; border-radius: 6px;
+  padding: 12px 14px; margin: 0 0 14px; }
+.event::before { content: ""; position: absolute; left: -33px; top: 18px; width: 11px; height: 11px;
+  background: #7d2a1e; border: 2px solid #f6efdd; border-radius: 50%; }
+.event .date { font-size: 13px; letter-spacing: 1px; text-transform: uppercase; color: #7d2a1e; font-weight: bold; }
+.event .entry { margin: 4px 0 6px; }
+.event .chapter { font-size: 13px; font-style: italic; color: #6b5844; margin: 0 0 6px; }
+.event .more { font-family: inherit; font-size: 14px; background: none; color: #7d2a1e;
+  border: 1px solid #7d2a1e; border-radius: 4px; padding: 4px 10px; cursor: pointer; margin: 2px 0; }
+.event .more:hover { background: #7d2a1e; color: #f6efdd; }
+.event .detail { display: none; margin: 8px 0 2px; border-left: 3px solid #c9a86a; padding: 2px 0 2px 10px; font-style: italic; }
+.event .detail.open { display: block; }
+.event .detail .from { font-size: 13px; font-style: normal; color: #6b5844; display: block; margin-top: 4px; }
+.event .caselink { display: inline-block; margin-top: 8px; font-size: 15px; color: #7d2a1e; font-weight: bold; }
+.closing { background: #e9d9a8; border: 1px solid #c9a86a; border-radius: 6px; padding: 14px; margin: 6px 0 14px; }
+.closing .date { font-size: 13px; letter-spacing: 1px; text-transform: uppercase; color: #7d2a1e; font-weight: bold; }
+.closing .entry { margin: 4px 0 6px; }
+footer { font-size: 13px; color: #6b5844; text-align: center; margin-top: 24px; border-top: 1px solid #c9a86a; padding-top: 12px; }
+@media print {
+  body { background: #fff; }
+  .tools, .partnav { display: none; }
+  .event .detail { display: block !important; }
+  .event .more { display: none; }
+  .event, .closing { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="ack">Madjedbebe is on Mirarr Country, in Arnhem Land. This timeline shows no images of the rock shelter or its art, and no photographs of Aboriginal people who have died.</p>
+<div class="titlecard">
+<span class="histab">HISTORY</span>
+<p class="kicker">REOPEN THE RECORD &middot; BOOK ONE</p>
+<h1>Once Upon a Deep Time &mdash; A timeline</h1>
+<p class="sub">From continuous occupation to the claim of colony. Forty events, in the book&rsquo;s own words.</p>
+<div class="art titleart" aria-hidden="true"><svg viewBox="0 0 60 84" fill="none" stroke="#7d2a1e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8 H46 M46 8 L31 40 L46 68 M46 76 H14 M14 68 L29 40 L14 8"/><path d="M24 34 H36 M27 44 H33 M22 62 H38" stroke-width="2"/></svg></div>
+</div>
+<p class="intro">The printed timeline at the back of the book links here. Tap a card to read more from its chapter. Where an event has a cold-case app, the card links to it.</p>
+<div class="tools">
+<button type="button" onclick="expandAll()">Show all the chapter lines</button>
+<button type="button" onclick="collapseAll()">Hide them again</button>
+<button type="button" onclick="printAll()">Print</button>
+</div>
+<nav class="partnav" aria-label="Jump to a part">
+<a href="#part-deep-time">Deep Time</a>
+<a href="#part-colony">Colony or Country</a>
+<a href="#part-claim">Keep Calm and Claim It</a>
+<a href="#closing">The story goes on</a>
+</nav>
+<section id="part-deep-time">
+<h2 class="part">Deep Time</h2>
+<div class="art" aria-hidden="true"><svg viewBox="0 0 84 60" fill="none" stroke="#7d2a1e" stroke-width="2.5" stroke-linecap="round"><path d="M42 30 m0 -3 a3 3 0 0 1 3 3 a6 6 0 0 1 -6 6 a9 9 0 0 1 -9 -9 a12 12 0 0 1 12 -12 a15 15 0 0 1 15 15 a18 18 0 0 1 -18 18 a21 21 0 0 1 -21 -21"/></svg></div>
+<p class="partdesc">Before any ship arrives. What was already here.</p>
+<div class="timeline">
+<article class="event" id="event-1">
+<p class="date">About 65,000 years ago</p>
+<p class="entry">Date published in 2017 for the start of occupation at Madjedbebe, on Mirarr Country, western Arnhem Land. A 2018 paper called the ages anomalous and argued for arrival in the region about 50,000 to 55,000 years ago.</p>
+<p class="chapter">From the chapter “Madjedbebe: dating the sand”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">The lowest thick band of tools was given a start of about 65,000 years ago. And an end of about 52,700 years ago.</blockquote><span class="from">In the book’s words, from the chapter “Madjedbebe: dating the sand”.</span></div>
+<a class="caselink" href="https://robmac10.github.io/madjedbebe-case/">Open the cold-case app: Madjedbebe: dating the sand →</a>
+</article>
+<article class="event" id="event-2">
+<p class="date">At least 32,000 years ago</p>
+<p class="entry">Archaeological figure in the 2019 UNESCO listing for Aboriginal occupation of the Budj Bim Cultural Landscape, on Gunditjmara Country. Newer dating of the Budj Bim volcano, by Erin Matchan and her team in 2020, puts people in the area at least 34,000 years ago.</p>
+<p class="chapter">From the chapter “Budj Bim: what the listing says”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">The listing speaks in two voices at once. It holds a Gunditjmara view of having always been there, beside an archaeological figure of at least 32,000 years.</blockquote><span class="from">In the book’s words, from the chapter “Budj Bim: what the listing says”.</span></div>
+<a class="caselink" href="https://robmac10.github.io/budj-bim-case/">Open the cold-case app: Budj Bim: what the listing says →</a>
+</article>
+<article class="event" id="event-3">
+<p class="date">50,000 to 46,000 years ago</p>
+<p class="entry">Bowler and colleagues, 2003: people present at Lake Mungo by this time.</p>
+<p class="chapter">From the chapter “Lake Mungo: how the dates changed”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">Both burials, they said, happened about 40,000 years ago, give or take 2,000. And people were present at Lake Mungo by 50,000 to 46,000 years ago.</blockquote><span class="from">In the book’s words, from the chapter “Lake Mungo: how the dates changed”.</span></div>
+<a class="caselink" href="https://robmac10.github.io/lake-mungo-case/">Open the cold-case app: Lake Mungo: how do scientists date the past? →</a>
+</article>
+<article class="event" id="event-4">
+<p class="date">About 40,000 to 42,000 years ago</p>
+<p class="entry">Present widely used dates for Mungo Lady and Mungo Man, from later work including Bowler et al. 2003. A 1999 paper had given about 62,000 years for Mungo Man.</p>
+<p class="chapter">From the chapter “Lake Mungo: how the dates changed”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">So the public figure most often seen now is about 40,000 to 42,000 years for the two people, and earlier occupation at the lake.</blockquote><span class="from">In the book’s words, from the chapter “Lake Mungo: how the dates changed”.</span></div>
+<a class="caselink" href="https://robmac10.github.io/lake-mungo-case/">Open the cold-case app: Lake Mungo: how do scientists date the past? →</a>
+</article>
+<article class="event" id="event-5">
+<p class="date">Six millennia</p>
+<p class="entry">UNESCO&#x27;s figure for the Gunditjmara aquaculture system of channels, weirs and dams at Budj Bim, used to harvest kooyang (short-finned eel). The eel traps and channels are dated to at least 6,600 years, by archaeologists Heather Builth and Ian McNiven and their colleagues.</p>
+<p class="chapter">From the chapter “Budj Bim: what the listing says”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">Here it means a system of channels, weirs and dams, built on the Budj Bim lava flows, to catch, hold and gather kooyang.</blockquote><span class="from">In the book’s words, from the chapter “Budj Bim: what the listing says”.</span></div>
+<a class="caselink" href="https://robmac10.github.io/budj-bim-case/">Open the cold-case app: Budj Bim: what the listing says →</a>
+</article>
+<article class="event" id="event-6">
+<p class="date">When the sea was lower</p>
+<p class="entry">The flooding that cut Tasmania off from the mainland began about 14,000 years ago; by about 12,000 years ago Bass Strait was a wide, rough stretch of water; and by about 11,000 years ago Tasmania was fully cut off. The people of Lutruwita had then been on their own for thousands of years before the British arrived.</p>
+<p class="chapter">From the chapter “When the sea was lower”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">When the sea was lower, Australia, New Guinea and Tasmania were joined as one land. Scientists call that land Sahul.</blockquote><span class="from">In the book’s words, from the chapter “When the sea was lower”.</span></div>
+
+</article>
+</div>
+</section>
+<section id="part-colony">
+<h2 class="part">Colony or Country</h2>
+<div class="art" aria-hidden="true"><svg viewBox="0 0 84 60" fill="none" stroke="#7d2a1e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 46 H58 L54 54 H14 Z"/><path d="M34 46 V12 M20 46 V24"/><path d="M34 14 L50 42 H34 Z M20 26 L32 44 H20 Z"/><path d="M34 12 L44 15 L34 18"/><path d="M8 58 q6 3 12 0 q6 -3 12 0 q6 3 12 0 q6 -3 12 0 q6 3 12 0" stroke-width="2"/></svg></div>
+<p class="partdesc">1606 to 1771. Plates, charts, and a flag.</p>
+<div class="timeline">
+<article class="event" id="event-7">
+<p class="date">1606</p>
+<p class="entry">The Dutch ship Duyfken, Willem Janszoon skipper, charts the west coast of Cape York Peninsula. What happened ashore is known from later reports.</p>
+<p class="chapter">From the chapter “A pewter plate, and other visits”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">What happened when men went ashore is known from later reports, not from a journal written on the Duyfken itself.</blockquote><span class="from">In the book’s words, from the chapter “A pewter plate, and other visits”.</span></div>
+<a class="caselink" href="https://robmac10.github.io/duyfken-case/">Open the cold-case app: The Duyfken on Cape York, 1606 →</a>
+</article>
+<article class="event" id="event-8">
+<p class="date">25–27 October 1616</p>
+<p class="entry">The Dutch ship Eendracht, Dirk Hartog skipper, leaves a pewter plate at Cape Inscription, Shark Bay, on Malgana Country.</p>
+<p class="chapter">From the chapter “A pewter plate, and other visits”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">The oldest known object left by outsiders dates from 1616. It is a pewter plate, nailed to a post on a cliff in Shark Bay, on the west coast.</blockquote><span class="from">In the book’s words, from the chapter “A pewter plate, and other visits”.</span></div>
+<a class="caselink" href="https://robmac10.github.io/hartog-plate-case/">Open the cold-case app: Dirk Hartog’s plate, 1616 →</a>
+</article>
+<article class="event" id="event-9">
+<p class="date">February 1697</p>
+<p class="entry">Willem de Vlamingh finds the 1616 plate and replaces it with a copy, adding his own visit.</p>
+<p class="chapter">From the chapter “A pewter plate, and other visits”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">In February 1697 another Dutch captain, Willem de Vlamingh, found the plate still on its post.</blockquote><span class="from">In the book’s words, from the chapter “A pewter plate, and other visits”.</span></div>
+<a class="caselink" href="https://robmac10.github.io/hartog-plate-case/">Open the cold-case app: Dirk Hartog’s plate, 1616 →</a>
+</article>
+<article class="event" id="event-10">
+<p class="date">From at least the 1700s</p>
+<p class="entry">Makassan praus sail seasonally to Arnhem Land (Marege’) for trepang. The South Australian Government stops giving fishing licences to the Makassans in July 1906; the last prau, under Using Daeng Rangka, sails home in 1907, after the period of this book.</p>
+<p class="chapter">From the chapter “A pewter plate, and other visits”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">From at least the 1700s, fleets from Makassar sailed to Arnhem Land with the monsoon, gathered trepang, and left again.</blockquote><span class="from">In the book’s words, from the chapter “A pewter plate, and other visits”.</span></div>
+<a class="caselink" href="https://robmac10.github.io/makassan-case/">Open the cold-case app: Makassan trepangers in Arnhem Land, 1700s–1907 →</a>
+</article>
+<article class="event" id="event-11">
+<p class="date">30 July 1768</p>
+<p class="entry">Secret instructions to Lieutenant James Cook: take possession with the consent of the people, or if the country is uninhabited.</p>
+<p class="chapter">From the chapter “Cook at Kamay, 1770”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">Take possession of convenient places, in the King’s name, with the consent of the people who live there.</blockquote><span class="from">In the book’s words, from the chapter “Cook at Kamay, 1770”.</span></div>
+<a class="caselink" href="https://robmac10.github.io/cook-case/">Open the cold-case app: Cook at Kamay, 1770 →</a>
+</article>
+<article class="event" id="event-12">
+<p class="date">August 1768</p>
+<p class="entry">The Earl of Morton&#x27;s &quot;Hints&quot;: the people who inhabit a region are its legal possessors.</p>
+<p class="chapter">From the chapter “Cook at Kamay, 1770”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">He wrote that the people who lived in a place were its legal possessors, in the natural sense and in the strictest legal sense.</blockquote><span class="from">In the book’s words, from the chapter “Cook at Kamay, 1770”.</span></div>
+<a class="caselink" href="https://robmac10.github.io/cook-case/">Open the cold-case app: Cook at Kamay, 1770 →</a>
+</article>
+<article class="event" id="event-13">
+<p class="date">28–29 April 1770</p>
+<p class="entry">The Endeavour&#x27;s boats land at Kamay (Botany Bay). Cook&#x27;s journal, in ship&#x27;s time, heads the day 29 April. Two men oppose the landing. Musket fire is recorded.</p>
+<p class="chapter">From the chapter “Cook at Kamay, 1770”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">The journal of the landing does not show an empty country, and it does not show consent.</blockquote><span class="from">In the book’s words, from the chapter “Cook at Kamay, 1770”.</span></div>
+<a class="caselink" href="https://robmac10.github.io/cook-case/">Open the cold-case app: Cook at Kamay, 1770 →</a>
+</article>
+<article class="event" id="event-14">
+<p class="date">30 April 1770</p>
+<p class="entry">Cook records people at the watering place: &quot;all they seem&#x27;d to want was for us to be gone.&quot;</p>
+<p class="chapter">From the chapter “Cook at Kamay, 1770”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">It was to no purpose. They made it plain they wanted the strangers gone.</blockquote><span class="from">In the book’s words, from the chapter “Cook at Kamay, 1770”.</span></div>
+<a class="caselink" href="https://robmac10.github.io/cook-case/">Open the cold-case app: Cook at Kamay, 1770 →</a>
+</article>
+<article class="event" id="event-15">
+<p class="date">21–22 August 1770</p>
+<p class="entry">Cook records taking possession of the east coast at Possession Island (Bedanug). Banks dates the landing 21 August; Cook, keeping ship&#x27;s time, enters 22 August.</p>
+<p class="chapter">From the chapter “Possession Island, 22 August 1770”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">He had already seen that the coast was lived in. On the same day he wrote about smokes on all the nearby lands and islands, a great number of them.</blockquote><span class="from">In the book’s words, from the chapter “Possession Island, 22 August 1770”.</span></div>
+<a class="caselink" href="https://robmac10.github.io/cook-case/">Open the cold-case app: Cook at Kamay, 1770 →</a>
+</article>
+<article class="event" id="event-16">
+<p class="date">13 July 1771</p>
+<p class="entry">The Endeavour reaches England.</p>
+<p class="chapter">From the chapter “Possession Island, 22 August 1770”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">The Endeavour reached England on 13 July 1771. The claim of the east coast was on paper, and in a journal.</blockquote><span class="from">In the book’s words, from the chapter “Possession Island, 22 August 1770”.</span></div>
+<a class="caselink" href="https://robmac10.github.io/cook-case/">Open the cold-case app: Cook at Kamay, 1770 →</a>
+</article>
+</div>
+</section>
+<section id="part-claim">
+<h2 class="part">Keep Calm and Claim It</h2>
+<div class="art" aria-hidden="true"><svg viewBox="0 0 84 60" fill="none" stroke="#7d2a1e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 6 V54"/><path d="M22 8 H56 L48 17 L56 26 H22"/><path d="M14 54 H66" stroke-width="2"/></svg></div>
+<p class="partdesc">1786 to 1836. Commissions, a landing, and the claim.</p>
+<div class="timeline">
+<article class="event" id="event-17">
+<p class="date">18 August 1786</p>
+<p class="entry">Lord Sydney asks for ships to carry 750 convicts to Botany Bay.</p>
+<p class="chapter">From the chapter “Phillip’s orders, and the landing of 1788”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">The prisons were so crowded, he said, that there was danger both of escapes and of sickness breaking out among the prisoners.</blockquote><span class="from">In the book’s words, from the chapter “Phillip’s orders, and the landing of 1788”.</span></div>
+
+</article>
+<article class="event" id="event-18">
+<p class="date">2 April 1787</p>
+<p class="entry">Governor Phillip’s second commission (the first was 12 October 1786) defines New South Wales inland to 135° east.</p>
+<p class="chapter">From the chapter “Phillip’s orders, and the landing of 1788”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">It said the territory ran from Cape York at the top to South Cape at the bottom. And inland as far west as the line of 135 degrees east.</blockquote><span class="from">In the book’s words, from the chapter “Phillip’s orders, and the landing of 1788”.</span></div>
+
+</article>
+<article class="event" id="event-19">
+<p class="date">25 April 1787</p>
+<p class="entry">Phillip&#x27;s instructions: open an intercourse with the people of the country, live in amity and kindness, and punish wanton killing.</p>
+<p class="chapter">From the chapter “Phillip’s orders, and the landing of 1788”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">They told him to make contact with the people of the country by every means he could, and to win their friendship.</blockquote><span class="from">In the book’s words, from the chapter “Phillip’s orders, and the landing of 1788”.</span></div>
+
+</article>
+<article class="event" id="event-20">
+<p class="date">13 May 1787</p>
+<p class="entry">The First Fleet sails from England.</p>
+<p class="chapter">From the chapter “Phillip’s orders, and the landing of 1788”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">The fleet sailed on 13 May 1787.</blockquote><span class="from">In the book’s words, from the chapter “Phillip’s orders, and the landing of 1788”.</span></div>
+
+</article>
+<article class="event" id="event-21">
+<p class="date">18 January 1788</p>
+<p class="entry">Phillip reaches Botany Bay in the Supply.</p>
+<p class="chapter">From the chapter “Phillip’s orders, and the landing of 1788”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">Phillip went ahead in the Supply and reached Botany Bay on 18 January 1788.</blockquote><span class="from">In the book’s words, from the chapter “Phillip’s orders, and the landing of 1788”.</span></div>
+
+</article>
+<article class="event" id="event-22">
+<p class="date">26 January 1788</p>
+<p class="entry">The colours are displayed at Sydney Cove, and the King&#x27;s health is drunk.</p>
+<p class="chapter">From the chapter “Phillip’s orders, and the landing of 1788”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">In the evening of the 26th of January 1788 the colours were displayed on shore.</blockquote><span class="from">In the book’s words, from the chapter “Phillip’s orders, and the landing of 1788”.</span></div>
+
+</article>
+<article class="event" id="event-23">
+<p class="date">31 December 1788</p>
+<p class="entry">A boat party at Manly Cove seizes a man. Tench records the capture. In February 1789 he gives his name: Arabanoo.</p>
+<p class="chapter">From the chapter “The outbreak of 1789”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">In February 1789, the captive finally told them his name: Arabanoo.</blockquote><span class="from">In the book’s words, from the chapter “The outbreak of 1789”.</span></div>
+
+</article>
+<article class="event" id="event-24">
+<p class="date">April 1789</p>
+<p class="entry">Boats find bodies in the coves. Collins records that the disease is pronounced to be smallpox. The people of the harbour, Collins says, called it gal-gal-la. Collins’s boat trip with Arabanoo, when he exclaimed &quot;All dead! all dead!&quot;, was in April 1789.</p>
+<p class="chapter">From the chapter “The outbreak of 1789”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">Then, in April, boats began finding bodies along the harbour.</blockquote><span class="from">In the book’s words, from the chapter “The outbreak of 1789”.</span></div>
+
+</article>
+<article class="event" id="event-25">
+<p class="date">2 May 1789</p>
+<p class="entry">Joseph Jeffries, a Native American sailor from HMS Supply, dies of the disease — the one non-Aboriginal person known to have died.</p>
+<p class="chapter">From the chapter “The outbreak of 1789”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">The one non-Aboriginal person known to have died was Joseph Jeffries, a Native American sailor from HMS Supply, who died of the disease on 2 May 1789.</blockquote><span class="from">In the book’s words, from the chapter “The outbreak of 1789”.</span></div>
+
+</article>
+<article class="event" id="event-26">
+<p class="date">18 May 1789</p>
+<p class="entry">Arabanoo dies of the disease, after six days of illness.</p>
+<p class="chapter">From the chapter “The outbreak of 1789”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">Arabanoo was not so fortunate. He caught the disease himself and died on 18 May 1789, after six days of illness.</blockquote><span class="from">In the book’s words, from the chapter “The outbreak of 1789”.</span></div>
+
+</article>
+<article class="event" id="event-27">
+<p class="date">13 February 1790</p>
+<p class="entry">Phillip writes to Lord Sydney that the number who died &quot;must be great,&quot; and that, from the information of a man then living with the settlers who had recovered before he was taken, &quot;one half of those who inhabit this part of the country died.&quot; Tench lists possible sources, including bottles of variolous matter, and rejects that idea. Historians still disagree.</p>
+<p class="chapter">From the chapter “The outbreak of 1789”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">On 13 February 1790, Phillip wrote to Lord Sydney that the number of deaths could not be counted but must have been great.</blockquote><span class="from">In the book’s words, from the chapter “The outbreak of 1789”.</span></div>
+
+</article>
+<article class="event" id="event-28">
+<p class="date">17 February 1803</p>
+<p class="entry">Matthew Flinders meets six Makassan praus, under Pobassoo, at the English Company&#x27;s Islands.</p>
+<p class="chapter">From the chapter “A pewter plate, and other visits”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">On 17 February 1803 Matthew Flinders, in HMS Investigator, met six praus at the islands he named the English Company’s Islands.</blockquote><span class="from">In the book’s words, from the chapter “A pewter plate, and other visits”.</span></div>
+<a class="caselink" href="https://robmac10.github.io/makassan-case/">Open the cold-case app: Makassan trepangers in Arnhem Land, 1700s–1907 →</a>
+</article>
+<article class="event" id="event-29">
+<p class="date">13 September 1803</p>
+<p class="entry">Lieutenant John Bowen’s party begins a settlement at Risdon Cove on the River Derwent — the second permanent European settlement in Australia.</p>
+<p class="chapter">From the chapter “The claim grows, 1824 to 1829”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">In September 1803, Lieutenant John Bowen landed a small party at Risdon Cove on the River Derwent, partly in response to fears of French interest in the island.</blockquote><span class="from">In the book’s words, from the chapter “The claim grows, 1824 to 1829”.</span></div>
+<a class="caselink" href="https://robmac10.github.io/claim-grows-case/">Open the cold-case app: The claim grows, 1824–1829 →</a>
+</article>
+<article class="event" id="event-30">
+<p class="date">11 May – 6 June 1813</p>
+<p class="entry">Blaxland, Lawson and Wentworth cross the Blue Mountains and return. Lawson writes of &quot;fine grazing Country&quot; and a &quot;great acquisition&quot;.</p>
+<p class="chapter">From the chapter “Across the Blue Mountains, 1813”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">On 31 May, he described good grazing country. But the men’s shoes were worn through and their provisions were running low, so they turned back.</blockquote><span class="from">In the book’s words, from the chapter “Across the Blue Mountains, 1813”.</span></div>
+<a class="caselink" href="https://robmac10.github.io/blue-mountains-case/">Open the cold-case app: Across the Blue Mountains, 1813 →</a>
+</article>
+<article class="event" id="event-31">
+<p class="date">18 July 1814 – 14 January 1815</p>
+<p class="entry">William Cox&#x27;s party builds a road from Emu Ford to Bathurst.</p>
+<p class="chapter">From the chapter “Across the Blue Mountains, 1813”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">William Cox supervised its construction, with much of the work carried out by convict labourers. The road ran about 163 kilometres from Emu Ford to Bathurst, including the descent at Mount York.</blockquote><span class="from">In the book’s words, from the chapter “Across the Blue Mountains, 1813”.</span></div>
+<a class="caselink" href="https://robmac10.github.io/blue-mountains-case/">Open the cold-case app: Across the Blue Mountains, 1813 →</a>
+</article>
+<article class="event" id="event-32">
+<p class="date">7 May 1815</p>
+<p class="entry">Governor Macquarie proclaims Bathurst.</p>
+<p class="chapter">From the chapter “Across the Blue Mountains, 1813”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">Macquarie proclaimed Bathurst on 7 May 1815.</blockquote><span class="from">In the book’s words, from the chapter “Across the Blue Mountains, 1813”.</span></div>
+<a class="caselink" href="https://robmac10.github.io/blue-mountains-case/">Open the cold-case app: Across the Blue Mountains, 1813 →</a>
+</article>
+<article class="event" id="event-33">
+<p class="date">16 July 1825</p>
+<p class="entry">Governor Darling&#x27;s commission extends New South Wales west to 129° east.</p>
+<p class="chapter">From the chapter “The claim grows, 1824 to 1829”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">That line remains the eastern border of Western Australia.</blockquote><span class="from">In the book’s words, from the chapter “The claim grows, 1824 to 1829”.</span></div>
+<a class="caselink" href="https://robmac10.github.io/claim-grows-case/">Open the cold-case app: The claim grows, 1824–1829 →</a>
+</article>
+<article class="event" id="event-34">
+<p class="date">3 December 1825</p>
+<p class="entry">Van Diemen’s Land is proclaimed a colony of its own, separate from New South Wales.</p>
+<p class="chapter">From the chapter “The claim grows, 1824 to 1829”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">Then, on 3 December 1825, Van Diemen’s Land became a colony in its own right.</blockquote><span class="from">In the book’s words, from the chapter “The claim grows, 1824 to 1829”.</span></div>
+<a class="caselink" href="https://robmac10.github.io/claim-grows-case/">Open the cold-case app: The claim grows, 1824–1829 →</a>
+</article>
+<article class="event" id="event-35">
+<p class="date">5 November 1828</p>
+<p class="entry">Sir George Murray orders the Admiralty to send a warship to take formal possession of the western coast at or near the Swan River.</p>
+<p class="chapter">From the chapter “The claim grows, 1824 to 1829”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">On 5 November 1828, Colonial Secretary Sir George Murray wrote to the Admiralty with instructions to send a warship to the western coast of New Holland.</blockquote><span class="from">In the book’s words, from the chapter “The claim grows, 1824 to 1829”.</span></div>
+<a class="caselink" href="https://robmac10.github.io/claim-grows-case/">Open the cold-case app: The claim grows, 1824–1829 →</a>
+</article>
+<article class="event" id="event-36">
+<p class="date">2 May 1829</p>
+<p class="entry">Captain Charles Fremantle, at the Swan River (Walyalup), raises the flag and reports that &quot;formal possession was taken of the whole of the west coast of New Holland&quot;. Stirling’s Swan River Colony follows in June.</p>
+<p class="chapter">From the chapter “The claim grows, 1824 to 1829”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">On 2 May 1829, at the mouth of the Swan River, at Walyalup, Captain Charles Fremantle of HMS Challenger hoisted the Union Flag and formally claimed the western part of the continent for King George IV.</blockquote><span class="from">In the book’s words, from the chapter “The claim grows, 1824 to 1829”.</span></div>
+<a class="caselink" href="https://robmac10.github.io/claim-grows-case/">Open the cold-case app: The claim grows, 1824–1829 →</a>
+</article>
+<article class="event" id="event-37">
+<p class="date">6 June 1835</p>
+<p class="entry">Date on Batman&#x27;s deed, a paper with eight marks, presented as a deal with Kulin elders at Port Phillip. The Melbourne deed was for about 500,000 acres and the Geelong deed for about 100,000 acres.</p>
+<p class="chapter">From the chapter “Batman’s paper and Bourke’s proclamation, 1835”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">He returned with a paper dated 6 June 1835 and bearing eight marks.</blockquote><span class="from">In the book’s words, from the chapter “Batman’s paper and Bourke’s proclamation, 1835”.</span></div>
+
+</article>
+<article class="event" id="event-38">
+<p class="date">26 August 1835</p>
+<p class="entry">Governor Bourke&#x27;s proclamation: the deed is &quot;void and of no effect against the rights of the Crown.&quot;</p>
+<p class="chapter">From the chapter “Batman’s paper and Bourke’s proclamation, 1835”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">His proclamation of 26 August 1835 declared the transaction void against the rights of the Crown.</blockquote><span class="from">In the book’s words, from the chapter “Batman’s paper and Bourke’s proclamation, 1835”.</span></div>
+
+</article>
+<article class="event" id="event-39">
+<p class="date">19 February 1836</p>
+<p class="entry">Letters Patent establish the Province of South Australia, with a clause that they are not to affect Aboriginal rights to land actually occupied or enjoyed. Land had already been sold in London before any settler sailed; the town was surveyed in January–March 1837 and the country sections were not ready until May 1838.</p>
+<p class="chapter">From the chapter “The Letters Patent for South Australia, 1836”.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">Nothing in it takes away the rights of the Aboriginal people of the province to the land they are actually living on and using.</blockquote><span class="from">In the book’s words, from the chapter “The Letters Patent for South Australia, 1836”.</span></div>
+
+</article>
+</div>
+</section>
+<section id="closing">
+<h2 class="part">The story goes on</h2>
+<p class="partdesc">Where this book stops.</p>
+<div class="closing" id="event-40">
+<p class="date">This book stops</p>
+<p class="entry">Frontier wars and Federation belong in Book Two.</p>
+<button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button>
+<div class="detail"><blockquote style="margin:0">That is as far as this book goes. The frontier wars, and Federation, belong in Book Two.</blockquote><span class="from">In the book’s words, from the chapter “What was already here, what was claimed, what changed”.</span></div>
+</div>
+</section>
+<footer>
+<p>From the timeline in <i>Once Upon a Deep Time</i>, Book One of Reopen the Record, by Robin McKean. Where a date is disputed, it is shown here as the book shows it.</p>
+<p>Companion case apps at robmac10.github.io. The story continues in Book Two.</p>
+</footer>
+</div>
+<script>
+function toggleDetail(btn) {
+  var d = btn.parentElement.querySelector('.detail');
+  var open = d.classList.toggle('open');
+  btn.textContent = open ? 'Hide the chapter lines \u25b2' : 'Read more from the chapter \u25bc';
+  btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+}
+function expandAll() {
+  document.querySelectorAll('.detail').forEach(function(d){ d.classList.add('open'); });
+  document.querySelectorAll('.more').forEach(function(b){ b.textContent = 'Hide the chapter lines \u25b2'; b.setAttribute('aria-expanded','true'); });
+}
+function collapseAll() {
+  document.querySelectorAll('.detail').forEach(function(d){ d.classList.remove('open'); });
+  document.querySelectorAll('.more').forEach(function(b){ b.textContent = 'Read more from the chapter \u25bc'; b.setAttribute('aria-expanded','false'); });
+}
+function printAll() { expandAll(); window.print(); }
+</script>
+</body>
+</html>
