@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="version" content="2026-12-03a">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Britain Claims Australia, 1770–1829</title>
+<style>
+:root{
+  --parchment:#f6ead0; --parchment2:#efe0bc; --paper:#fffaf0; --ink:#2b2118; --muted:#6b5d4f;
+  --green:#1f6b3a; --green-bg:#e3f0e3; --green-border:#7fb08a;
+  --amber:#8a5a00; --amber-bg:#fdf0d0; --amber-border:#d9a441;
+  --accent:#7a3b1e; --line:#d8c49a; --card:#fffdf7;
+  --radius:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --parchment:#221c14; --parchment2:#2a2318; --paper:#2e271c; --ink:#f3e9d2; --muted:#c9b99a; --green-bg:#1e3524; --amber-bg:#3a2e12; --card:#2e271c; --line:#5a4a2e; }
+}
+*{box-sizing:border-box}
+html{font-size:17px}
+html.easy{font-size:20px}
+body{margin:0;background:var(--parchment);color:var(--ink);font-family: Georgia, "Times New Roman", serif;line-height:1.65}
+a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:20px 18px 48px}
+.series{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 6px}
+h1{font-size:2rem;line-height:1.2;margin:0 0 10px}
+.sub{font-size:1.05rem;color:var(--muted);margin:0 0 18px;max-width:42em}
+.age{display:inline-block;font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:.85rem;font-weight:700;letter-spacing:.04em;background:var(--paper);border:2px solid var(--accent);color:var(--accent);padding:4px 12px;border-radius:999px;margin:0 0 12px}
+h2{font-size:1.45rem;line-height:1.25;margin:0 0 12px;border-bottom:2px solid var(--line);padding-bottom:8px}
+h3{font-size:1.1rem;margin:18px 0 6px}
+p,li{font-size:1rem}
+.topbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px;margin-bottom:18px}
+.toggle{display:flex;align-items:center;gap:10px;font-family:system-ui,sans-serif;font-size:.95rem}
+.toggle button{min-height:44px;min-width:44px;padding:8px 16px;border-radius:999px;border:2px solid var(--accent);background:var(--accent);color:#fff;font-weight:700;cursor:pointer;font-size:.95rem}
+.toggle button[aria-pressed="true"]{background:var(--paper);color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 20px 8px;margin-bottom:18px}
+.notebook{background:#fff8e6;border:1px dashed #b89a5a;border-radius:10px;padding:18px}
+.badge{display:inline-block;font-family:system-ui,sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--amber-bg);border:1px solid var(--amber-border);color:var(--amber);padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.notebook p{font-style:italic}
+.notebook p:last-child{font-style:normal;font-weight:700;text-align:right;font-size:1.2rem}
+.timeline{list-style:none;margin:14px 0 16px;padding:0}
+.timeline li{margin:0}
+.timeline button{width:100%;text-align:left;display:flex;gap:14px;align-items:flex-start;background:transparent;border:0;border-left:3px solid var(--line);padding:12px 12px 12px 16px;cursor:pointer;color:var(--ink);font-family:inherit;font-size:1rem;line-height:1.5;min-height:44px}
+.timeline button:hover,.timeline button:focus-visible{background:var(--paper)}
+.timeline li.active button{border-left-color:var(--accent);background:var(--paper)}
+.tdate{flex:0 0 148px;font-weight:700;color:var(--accent)}
+@media(max-width:560px){.timeline button{flex-direction:column;gap:2px}.tdate{flex:none} h1{font-size:1.7rem}}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:12px}
+@media(max-width:640px){.cols{grid-template-columns:1fr}}
+.box{border-radius:10px;padding:14px 16px 6px}
+.box.green{background:var(--green-bg);border:1px solid var(--green-border)}
+.box.amber{background:var(--amber-bg);border:1px solid var(--amber-border)}
+.box h3{margin-top:0}
+.box.green h3{color:var(--green)} .box.amber h3{color:var(--amber)}
+.box ul{padding-left:20px;margin:0 0 10px} .box li{margin-bottom:8px}
+.amber-mark{display:inline-block;width:10px;height:10px;border-radius:50%;background:#d9a441;border:1px solid #8a5a00;vertical-align:middle;margin-right:6px}
+.witness{display:grid;grid-template-columns:110px 1fr;gap:18px;margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.witness:last-child{border-bottom:0}
+@media(max-width:560px){.witness{grid-template-columns:1fr}.silhouette{margin:0 auto}}
+.silhouette{width:110px;height:140px}
+.q{font-weight:700;margin:12px 0 2px}
+.cite{font-size:.92rem;color:var(--muted);border-left:3px solid var(--line);padding-left:12px;margin:12px 0}
+blockquote{margin:10px 0;padding:12px 16px;background:var(--paper);border:1px solid var(--line);border-radius:8px;font-style:italic}
+.finding{list-style:none;padding:0;margin:0 0 14px}
+.finding li{margin-bottom:10px}
+.finding button{width:100%;text-align:left;padding:14px 16px 14px 48px;position:relative;background:var(--paper);border:2px solid var(--line);border-radius:999px;cursor:pointer;font-family:inherit;font-size:1rem;color:var(--ink);min-height:52px;line-height:1.45}
+.finding button::before{content:"";position:absolute;left:14px;top:50%;transform:translateY(-50%);width:20px;height:20px;border-radius:50%;border:2px solid var(--muted);background:transparent}
+.finding button[aria-pressed="true"]{border-color:var(--accent);font-weight:700}
+.finding button[aria-pressed="true"]::before{background:var(--accent);border-color:var(--accent);box-shadow:inset 0 0 0 4px var(--paper)}
+label.notes-label{display:block;font-weight:700;margin:16px 0 6px}
+textarea{width:100%;min-height:96px;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font-family:inherit;font-size:1rem;line-height:1.5;resize:vertical}
+.sleuth{margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.sleuth:last-child{border-bottom:0}
+.sleuth p.qtext{font-weight:700;margin:0 0 4px}
+.small{font-size:.9rem;color:var(--muted)}
+ul.plain{padding-left:20px} ul.plain li{margin-bottom:8px}
+.links-box{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.box.then{background:var(--paper);border:1px solid var(--line)}
+.box.now{background:var(--amber-bg);border:1px solid var(--amber-border)}
+.box.then h3,.box.now h3{color:var(--accent)}
+.box p{margin:0 0 10px}
+
+.stage-btns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.stage-btns button{min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid var(--accent);background:var(--paper);color:var(--accent);font-weight:700;cursor:pointer;font-family:system-ui,sans-serif}
+.stage-btns button[aria-pressed="true"]{background:var(--accent);color:#fff}
+input[type=range]{width:100%;accent-color:#7a3b1e;min-height:44px}
+.mapbox svg{width:100%;height:auto;background:#eaf2f6;border:1px solid var(--line);border-radius:10px}
+@media (prefers-color-scheme: dark){.mapbox svg{background:#1d2a30}}
+.cap{font-weight:700;margin:8px 0 4px}
+.zoomwrap{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:10px;height:420px;background:#f3ead6;touch-action:none;cursor:grab}
+.zoomwrap img{position:absolute;left:0;top:0;transform-origin:0 0;user-select:none;-webkit-user-drag:none;max-width:none}
+.zoombar{display:flex;gap:8px;margin:8px 0}
+.zoombar button{min-height:44px;min-width:44px;border-radius:10px;border:2px solid var(--accent);background:var(--paper);color:var(--accent);font-weight:700;font-size:1.1rem;cursor:pointer}
+.board{display:grid;grid-template-columns:1fr;gap:12px}
+.tray,.pile{border:2px dashed var(--line);border-radius:12px;padding:10px;min-height:90px;background:var(--paper)}
+.piles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:640px){.piles{grid-template-columns:1fr}}
+.pile h3{margin:0 0 8px;font-size:1rem}
+.pile.over{border-color:var(--accent);background:var(--amber-bg)}
+.clue{display:block;width:100%;text-align:left;margin:0 0 8px;padding:12px 14px;border-radius:10px;border:2px solid var(--accent);background:var(--card);color:var(--ink);font-family:inherit;font-size:1rem;cursor:grab;touch-action:none}
+.clue.sel{outline:3px solid #d9a441}
+.clue.right{border-color:var(--green);background:var(--green-bg)}
+.clue.wrong{border-color:#a33;background:#f9e3e3}
+@media (prefers-color-scheme: dark){.clue.wrong{background:#3a1e1e}}
+.why{font-size:.92rem;color:var(--muted);margin:4px 0 0}
+.verdict{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}
+.verdict button{min-height:44px;padding:10px 16px;border-radius:8px;border:2px solid var(--ink);background:var(--paper);color:var(--ink);font-weight:700;letter-spacing:.05em;cursor:pointer}
+.verdict button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.listen{border:1px dashed var(--line);border-radius:10px;padding:10px 14px;margin:10px 0;font-size:.92rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="series">Reopen the Record: Australian Histories · Book One · RTR-1/07</p>
+<h1>How can you claim a whole continent you have never seen — from people who were already there?</h1>
+<p class="age">Readers 11+</p>
+<p class="sub">Britain Claims Australia, 1770–1829. A cold case from <em>Once Upon a Deep Time</em>, Book One of Reopen the Record. The case words are the book’s own. This app adds a map you can move through, the 1788 settlement sketch to zoom into, and a clue board.</p>
+<div class="topbar"><span class="small"><a href="https://robmac10.github.io/start-here/">Start here: all four books</a> · <a href="https://robmac10.github.io/deep-time-timeline/">Book One timeline</a></span>
+<div class="toggle"><span id="easy-label">Easy-read — larger text</span><button type="button" id="easyBtn" aria-pressed="false" aria-labelledby="easy-label">Turn on</button></div></div>
+
+<section class="card" aria-labelledby="h-note"><h2 id="h-note">A note before you read</h2>
+<p>This case is about how Britain claimed a continent that was already governed, and about the legal idea that treated the land as belonging to no one. It discusses colonisation and dispossession. Aboriginal and Torres Strait Islander readers are advised that this case names people who have died. No photographs of deceased people are used, and no rock art is shown.</p>
+<p>The old records quoted here use words of their time, such as “Natives”. They are quoted exactly as written, because they are evidence. They are not the words this book would use.</p></section>
+
+<section class="card" aria-labelledby="h-open"><h2 id="h-open">Looking at a map of New Holland</h2>
+<div class="notebook"><span class="badge">Imagined · a reconstruction, not a historical document</span>
+<p>People often look for one date when Britain took Australia. The records give four.</p><p>1770 gets the east coast. 1788 gets to a line down the middle that nobody in London had ever seen. 1825 moves the line. 1829 takes the rest — with a flag, a few sentences, and a warship anchored offshore.</p><p>And on every page of the file, the same silence. Millions of hectares, hundreds of nations, laws older than Britain itself — and not one signature, not one negotiation, not one act of consent. The record does not show a continent that was empty. It shows a continent that was treated as empty. That difference is the whole case.</p>
+<p class="small" style="font-style:normal;font-weight:400;text-align:left;font-size:.9rem">The opening scene is a reconstruction. The orders, the commissions, the ceremonies and the later judgment are from the records.</p></div></section>
+
+<section class="card" aria-labelledby="h-read"><h2 id="h-read">Read: what is agreed</h2>
+<div class="box green"><h3>What is agreed</h3><p>There was no single day when Britain took Australia. No treaty. No purchase. No battle that handed it over. The claim was built in four paper-and-flag steps, over 59 years. All the while, the continent&#x27;s First Peoples, who had governed it for tens of thousands of years, were never asked.</p><p>Step one. On 22 August 1770, at Possession Island, Lieutenant James Cook took the whole eastern coast. From latitude 38 degrees south, down to that place. About ten and a half degrees south. He named it New South Wales. Some journal copies say New Wales. The Admiralty copy says New South Wales. He set no western boundary. He had not seen one. He also recorded that the Dutch already held the honour of discovering the west coast.</p><p>Cook&#x27;s secret instructions, dated 30 July 1768, told him to take possession with the consent of the natives. Or, if he found the country uninhabited, by marks and inscriptions. Cook recorded fires, huts, canoes and people all along the coast. On 22 August 1770 itself he wrote of a great number of smokes. A certain sign that they are inhabited. No consent was sought or given for the claim.</p><p>Step two. Governor Arthur Phillip&#x27;s commission, of 2 April 1787, was read at Sydney Cove in 1788. It defined New South Wales from Cape York to South Cape. Inland westward as far as the 135th degree of east longitude. Roughly the middle of the continent. It also included adjacent Pacific islands.</p><p>Step three. In September 1824 Captain Bremer took possession of the north coast, between 135 degrees east and 129 degrees east. A post was set up on Melville Island. Then Governor Darling&#x27;s commission, of 16 July 1825, extended New South Wales to the 129th meridian. That line, 129 degrees east, is still the eastern border of Western Australia today. Van Diemen&#x27;s Land became a separate colony the same year.</p><p>Step four. On 2 May 1829, at the mouth of the Swan River, Captain Charles Fremantle of HMS Challenger hoisted the Union Flag. He took possession, for King George IV, of all that part of New Holland which is not included within the territory of New South Wales. Only then, 59 years after Cook, was the whole continent claimed. Stirling&#x27;s Swan River Colony followed in June.</p><p>Unlike in New Zealand, where there was the Treaty of Waitangi in 1840, Britain signed no treaty with any First Nations people in Australia. It bought no land from its owners at the point of claim. It recognised no existing sovereignty. The one attempt at a treaty, Batman&#x27;s 1835 deed with Wurundjeri elders, was repudiated by the Governor.</p><p>Every step rested on treating the land as if it belonged to no one. The Latin name for that idea is terra nullius. Land belonging to no one. It is a later legal label. The words were not written in Cook&#x27;s journal or in Phillip&#x27;s commission. What is not debated is the effect. Australia was taken as a settled colony. Not a conquered one. Not a ceded one. So British law treated all land as Crown land from the moment of claim. That is the doctrine the High Court dismantled in Mabo, in 1992. The Court ruled six to one. Native title had existed before 1788. The fiction that the rights of Indigenous inhabitants did not exist had no place in the law. But the Court did not undo Crown sovereignty itself.</p><p>The numbers of the longitudes are agreed. The dates of the commissions are agreed. The words of the ceremonies are agreed. Whether Australia was taken in any single moment is not a fact the records prove. They show four steps, not one. The records also cannot tell us what First Nations witnesses would have said about ceremonies they were not asked to attend. That is a silence in the file. Not an answer.</p></div></section>
+
+<section class="card mapbox" aria-labelledby="h-map"><h2 id="h-map">Map: the claim in four steps</h2>
+<p>Move the slider, or tap a year, to watch the claim grow. The words under the map follow the case file.</p>
+<div class="stage-btns" role="group" aria-label="Choose a step"><button type="button" data-s="0" aria-pressed="true">1770</button><button type="button" data-s="1" aria-pressed="false">1788</button><button type="button" data-s="2" aria-pressed="false">1825</button><button type="button" data-s="3" aria-pressed="false">1829</button></div>
+<input type="range" id="stage" min="0" max="3" step="1" value="0" aria-label="Step in the claim, 1770 to 1829">
+<svg viewBox="0 0 644 596" role="img" aria-labelledby="mapcap" style="color:var(--ink)">
+<defs><clipPath id="c135"><rect x="350.0" y="0" width="644" height="596"/></clipPath><clipPath id="c129"><rect x="266.0" y="0" width="644" height="596"/></clipPath></defs>
+<path d="M455.0,42.3 L469.0,94.1 L494.2,117.6 L504.0,149.0 L508.2,172.5 L543.2,192.9 L571.2,227.4 L602.0,269.7 L610.4,323.0 L603.4,352.8 L595.0,382.6 L578.2,406.1 L562.8,434.3 L558.6,462.6 L529.2,468.8 L509.6,487.6 L484.4,475.1 L469.0,482.9 L434.0,472.0 L415.8,457.9 L404.6,432.8 L393.4,409.2 L385.0,392.0 L364.0,420.2 L351.4,417.1 L338.8,388.9 L295.4,368.5 L266.0,371.6 L224.0,381.0 L190.4,406.1 L138.6,407.7 L110.6,424.9 L70.0,412.4 L79.8,396.7 L79.8,373.2 L68.6,329.3 L47.6,290.1 L51.8,258.7 L57.4,216.4 L93.8,197.6 L120.4,192.9 L154.0,180.3 L170.8,156.8 L190.4,131.7 L210.0,109.8 L236.6,90.9 L254.8,109.8 L274.4,106.6 L284.2,76.8 L294.0,65.9 L316.4,54.9 L352.8,65.9 L375.2,67.4 L371.0,90.9 L355.6,109.8 L378.0,128.6 L410.2,147.4 L431.2,147.4 L442.4,112.9 L442.4,72.1 Z M484.4,512.7 L536.2,515.9 L536.2,536.3 L530.6,551.9 L504.0,558.2 L492.8,536.3 Z" fill="#f6ead0" stroke="#6b5d4f" stroke-width="1.5"/>
+<g id="s1"><path d="M455.0,42.3 L469.0,94.1 L494.2,117.6 L504.0,149.0 L508.2,172.5 L543.2,192.9 L571.2,227.4 L602.0,269.7 L610.4,323.0 L603.4,352.8 L595.0,382.6 L578.2,406.1 L562.8,434.3 L558.6,462.6 L529.2,468.8 L509.6,487.6 L484.4,475.1 L469.0,482.9 L434.0,472.0 L415.8,457.9 L404.6,432.8 L393.4,409.2 L385.0,392.0 L364.0,420.2 L351.4,417.1 L338.8,388.9 L295.4,368.5 L266.0,371.6 L224.0,381.0 L190.4,406.1 L138.6,407.7 L110.6,424.9 L70.0,412.4 L79.8,396.7 L79.8,373.2 L68.6,329.3 L47.6,290.1 L51.8,258.7 L57.4,216.4 L93.8,197.6 L120.4,192.9 L154.0,180.3 L170.8,156.8 L190.4,131.7 L210.0,109.8 L236.6,90.9 L254.8,109.8 L274.4,106.6 L284.2,76.8 L294.0,65.9 L316.4,54.9 L352.8,65.9 L375.2,67.4 L371.0,90.9 L355.6,109.8 L378.0,128.6 L410.2,147.4 L431.2,147.4 L442.4,112.9 L442.4,72.1 Z M484.4,512.7 L536.2,515.9 L536.2,536.3 L530.6,551.9 L504.0,558.2 L492.8,536.3 Z" fill="#d9a441" opacity=".75" clip-path="url(#c135)"/></g>
+<g id="s2"><path d="M455.0,42.3 L469.0,94.1 L494.2,117.6 L504.0,149.0 L508.2,172.5 L543.2,192.9 L571.2,227.4 L602.0,269.7 L610.4,323.0 L603.4,352.8 L595.0,382.6 L578.2,406.1 L562.8,434.3 L558.6,462.6 L529.2,468.8 L509.6,487.6 L484.4,475.1 L469.0,482.9 L434.0,472.0 L415.8,457.9 L404.6,432.8 L393.4,409.2 L385.0,392.0 L364.0,420.2 L351.4,417.1 L338.8,388.9 L295.4,368.5 L266.0,371.6 L224.0,381.0 L190.4,406.1 L138.6,407.7 L110.6,424.9 L70.0,412.4 L79.8,396.7 L79.8,373.2 L68.6,329.3 L47.6,290.1 L51.8,258.7 L57.4,216.4 L93.8,197.6 L120.4,192.9 L154.0,180.3 L170.8,156.8 L190.4,131.7 L210.0,109.8 L236.6,90.9 L254.8,109.8 L274.4,106.6 L284.2,76.8 L294.0,65.9 L316.4,54.9 L352.8,65.9 L375.2,67.4 L371.0,90.9 L355.6,109.8 L378.0,128.6 L410.2,147.4 L431.2,147.4 L442.4,112.9 L442.4,72.1 Z M484.4,512.7 L536.2,515.9 L536.2,536.3 L530.6,551.9 L504.0,558.2 L492.8,536.3 Z" fill="#d9a441" opacity=".75" clip-path="url(#c129)"/></g>
+<g id="s3"><path d="M455.0,42.3 L469.0,94.1 L494.2,117.6 L504.0,149.0 L508.2,172.5 L543.2,192.9 L571.2,227.4 L602.0,269.7 L610.4,323.0 L603.4,352.8 L595.0,382.6 L578.2,406.1 L562.8,434.3 L558.6,462.6 L529.2,468.8 L509.6,487.6 L484.4,475.1 L469.0,482.9 L434.0,472.0 L415.8,457.9 L404.6,432.8 L393.4,409.2 L385.0,392.0 L364.0,420.2 L351.4,417.1 L338.8,388.9 L295.4,368.5 L266.0,371.6 L224.0,381.0 L190.4,406.1 L138.6,407.7 L110.6,424.9 L70.0,412.4 L79.8,396.7 L79.8,373.2 L68.6,329.3 L47.6,290.1 L51.8,258.7 L57.4,216.4 L93.8,197.6 L120.4,192.9 L154.0,180.3 L170.8,156.8 L190.4,131.7 L210.0,109.8 L236.6,90.9 L254.8,109.8 L274.4,106.6 L284.2,76.8 L294.0,65.9 L316.4,54.9 L352.8,65.9 L375.2,67.4 L371.0,90.9 L355.6,109.8 L378.0,128.6 L410.2,147.4 L431.2,147.4 L442.4,112.9 L442.4,72.1 Z M484.4,512.7 L536.2,515.9 L536.2,536.3 L530.6,551.9 L504.0,558.2 L492.8,536.3 Z" fill="#d9a441" opacity=".75"/></g>
+<polyline id="s0" points="455.0,42.3 469.0,94.1 494.2,117.6 504.0,149.0 508.2,172.5 543.2,192.9 571.2,227.4 602.0,269.7 610.4,323.0 603.4,352.8 595.0,382.6 578.2,406.1 562.8,434.3 558.6,462.6" fill="none" stroke="#7a3b1e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="l135"><line x1="350.0" y1="0" x2="350.0" y2="596" stroke="#7a3b1e" stroke-dasharray="8 6" stroke-width="2"/><text x="356.0" y="584" font-size="15" fill="currentColor">135° east</text></g>
+<g id="l129"><line x1="266.0" y1="0" x2="266.0" y2="596" stroke="#7a3b1e" stroke-dasharray="8 6" stroke-width="2"/><text x="260.0" y="584" font-size="15" text-anchor="end" fill="currentColor">129° east</text></g>
+<circle cx="453.6" cy="40.8" r="5" fill="#7a3b1e"/><text x="445.6" y="32.8" font-size="15" text-anchor="end" fill="currentColor">Possession Island</text><circle cx="576.8" cy="405.5" r="5" fill="#7a3b1e"/><text x="566.8" y="409.5" font-size="15" text-anchor="end" fill="currentColor">Sydney Cove</text><circle cx="292.6" cy="56.4" r="5" fill="#7a3b1e"/><text x="284.6" y="48.4" font-size="15" text-anchor="end" fill="currentColor">Melville Island</text><circle cx="80.5" cy="377.1" r="5" fill="#7a3b1e"/><text x="90.5" y="381.1" font-size="15" text-anchor="start" fill="currentColor">Swan River</text>
+</svg>
+<p class="cap" id="mapdate"></p><p id="mapcap" aria-live="polite"></p>
+<p class="small">A simple outline map, drawn for this app. It is not to scale and the coast is simplified. The two dashed lines are the real meridians, 135° and 129° east. The shading shows what the papers claimed. It does not show who lived on the land: all of it was Aboriginal and Torres Strait Islander Country the whole time.</p></section>
+
+<section class="card" aria-labelledby="h-ask"><h2 id="h-ask">Ask: three witnesses</h2>
+<p>Each witness is a real person, or a real set of words from the record. Ask the same three questions of each: What did they say they saw? · Could they really have seen it? · Why might they say it?</p>
+<div class="witness"><div aria-hidden="true"><svg class="silhouette" viewBox="0 0 110 140"><rect x="18" y="10" width="74" height="110" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M30 34h50M30 48h50M30 62h50M30 76h36M30 90h44" stroke="currentColor" stroke-width="3"/></svg></div><div>
+<h3>1. The orders</h3><p class="small">The Admiralty’s Secret Instructions to Cook, 30 July 1768 · and Cook’s journal, 22 August 1770</p><p>The first witness is the order Cook sailed under, and what he wrote on the day of the east-coast claim.</p>
+<p class="q">What they said</p><p>The Secret Instructions said: “You are also with the Consent of the Natives to take Possession of Convenient Situations in the Country in the Name of the King of Great Britain: Or: if you find the Country uninhabited take Possession for his Majesty by setting up Proper Marks and Inscriptions, as first discoverers and possessors.” On 22 August 1770 Cook wrote that he “now once more hoisted English Coulers and in the Name of His Majesty King George the Third took possession of the whole Eastern Coast . . . by the name New South Wales, together with all the Bays, Harbours Rivers and Islands situate upon the said coast, after which we fired three Volleys of small Arms which were Answerd by the like number from the Ship.” The same day: “We saw upon all the Adjacent Lands and Islands a great number of smokes — a certain sign that they are inhabited — and we have daily seen smokes on every part of the Coast we have lately been upon.” At Kamay (Botany Bay), Gweagal men opposed the landing. All the way north Cook noted huts, canoes and smoke. His own record, on the day of the claim, shows that the coast was inhabited.</p>
+<p class="q">Could they have seen it?</p><p>Yes, for the words of the order and for what Cook wrote that he saw and did. The instructions survive, and so do journal copies, which differ in small ways (New Wales / New South Wales; “Coulers” / “Colours”). A journal can record smokes, huts and a flag ceremony. It cannot record a consent that was never sought.</p>
+<p class="q">Why might they say it?</p><p>The Admiralty wanted a claim that would stand in European law: either consent, or an empty country. Cook’s journal is both a log of a inhabited coast and the record of a possession ceremony. Ask which of the two paths in the instructions — if either — he actually followed.</p>
+<p class="cite">Source. Secret Instructions, Admiralty, 30 July 1768 (National Library of Australia; Founding Docs). Cook’s Endeavour journal, Possession Island, 22 August 1770 (journal copies also held by the NLA and SLNSW). Founding Docs prints the possession entry from a contemporary copy. Other copies read “New Wales” and modernise the spelling of “Colours”. The “smokes” wording follows the standard published copies of the journal (Wikisource / Wharton edition).</p>
+<p class="small">A document silhouette, not a facsimile. The witness is the record.</p>
+</div></div><div class="witness"><div aria-hidden="true"><svg class="silhouette" viewBox="0 0 110 140"><rect x="18" y="10" width="74" height="110" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M30 34h50M30 48h50M30 62h50M30 76h36M30 90h44" stroke="currentColor" stroke-width="3"/></svg></div><div>
+<h3>2. The ceremonies</h3><p class="small">The commissions and the possession ceremonies, 1787–1829</p><p>The second witness is the paper that moved the line west, and the ceremonies that were read out on shore.</p>
+<p class="q">What they said</p><p>Phillip’s commission described “our territory called New South Wales, extending from… Cape York… to… South Cape… and of all the country inland westward as far as the 135th degree of east longitude…” Fremantle, on 2 May 1829, claimed “all that part of New Holland which is not included within the territory of New South Wales.” Between those two documents sit Darling’s 1825 commission moving the line to 129°E, Bremer’s 1824 possession on the north coast, Lockyer’s flag-raising at King George Sound in 1827, and the Colonial Secretary’s order of 5 November 1828 directing formal possession of the western portion of the continent before the French could.</p>
+<p class="q">Could they have seen it?</p><p>Yes, for the wording of the commissions and for the fact of the ceremonies. A commission can draw a line through country no official in London had seen. It cannot show that anyone living on that line was asked, or agreed.</p>
+<p class="q">Why might they say it?</p><p>Koiki Mabo, or of any other Meriam plaintiff, is used.</p>
+<p class="cite">Source. Governor Phillip’s Commission, 2 April 1787 (Founding Docs); Darling’s Commission, 16 July 1825 (Founding Docs); the 5 November 1828 instruction to take formal possession of the western portion; Fremantle’s possession at the Swan River, 2 May 1829 (National Archives of Australia; Year Book Australia). Sources differ slightly on the exact landing point of Fremantle’s ceremony at the mouth of the Swan River; this file says “at the mouth of the Swan River” and does not resolve that minor disagreement. What did they say they saw? · Could they really have seen it? ·</p>
+<p class="small">A document silhouette, not a facsimile. The witness is the record.</p>
+</div></div><div class="witness"><div aria-hidden="true"><svg class="silhouette" viewBox="0 0 110 140"><rect x="18" y="10" width="74" height="110" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M30 34h50M30 48h50M30 62h50M30 76h36M30 90h44" stroke="currentColor" stroke-width="3"/></svg></div><div>
+<h3>3. The judgment</h3><p class="small">The High Court of Australia, Mabo v Queensland (No 2), 3 June 1992</p><p>The third witness is a later court, reading the same claim back from the other end of the story.</p>
+<p class="q">What they said</p><p>Brennan J wrote: “The fiction by which the rights and interests of indigenous inhabitants in land were treated as non-existent was justified by a policy which has no place in the contemporary law of this country.” Eddie Koiki Mabo and fellow Meriam plaintiffs — David Passi, Sam Passi, James Rice and Celuia Mapo Salee — had begun their case in 1982, arguing their people had owned their Murray Island (Mer) gardens under their own law long before Britain. The Court agreed, 6–1: the Meriam people were entitled, as against the whole world, to possession, occupation, use and enjoyment of their lands; native title had existed before 1788; and terra nullius was overturned for the whole of Australia. The Court did not undo Crown sovereignty itself.</p>
+<p class="q">Could they have seen it?</p><p>Yes, for what the Court decided in 1992, and for the words of the leading judgment. A court can dismantle a legal fiction. It cannot tell us what people on the coast in 1770 would have said about a ceremony they were not asked to attend, and it did not — and said it could not — undo the sovereignty claim itself.</p>
+<p class="q">Why might they say it?</p><p>The judgment is being asked to stand as a later reading of the 1770– 1829 claim. It is a primary source for 1992, and a commentary on the earlier record. This book also has a separate Mabo case, placed at 1992. Ask how both things can be true at once: native title recognised, and Crown sovereignty kept.</p>
+<p class="cite">Source. Mabo v Queensland (No 2) [1992] HCA 23; (1992) 175 CLR 1, leading reasons of Brennan J. Parliament of Australia, “The Mabo decision”; AIATSIS case summary. No photograph of Eddie Koiki Mabo, or of any other Meriam plaintiff, is used.</p>
+<p class="small">A document silhouette, not a facsimile. The witness is the record.</p>
+</div></div>
+<div class="listen">Witness readings: a space is kept here for recordings of the three witness texts, read by people, not computer voices. None has been added yet.</div>
+<p class="small">No photograph of Eddie Koiki Mabo, or of any other Meriam plaintiff, is used.</p></section>
+
+<section class="card" aria-labelledby="h-zoom"><h2 id="h-zoom">Zoom in: Sydney Cove, April 1788</h2>
+<p>This is the sketch the book shows beside this case. Zoom in to find the Governor’s house, the tents, the farm and the ships at anchor. Then look for what the sketch does not show.</p>
+<div class="zoombar"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="zreset">Reset</button></div>
+<div class="zoomwrap" id="zw"><img id="zimg" src="assets/fowkes-sydney-cove-1788.jpg" alt="A hand-coloured map of the settlement at Sydney Cove in 1788, with the ships at anchor, the camps, gardens, the farm and the Governor’s house, and a list of the eleven ships of the First Fleet." width="1496" height="1096" draggable="false"></div>
+<p class="cite">Sketch and description of the settlement at Sydney Cove, Port Jackson, 16 April 1788, published London, 24 July 1789. Attributed to Francis Fowkes. Mitchell Library, State Library of New South Wales (Z/MB2 811.17/1788/1). Public domain.</p>
+<p class="q">Question. The sketch names the camps, the gardens and the ships. Who lived around this harbour before 1788, and are they on the map?</p></section>
+
+<section class="card" aria-labelledby="h-board"><h2 id="h-board">Clue board: does the record show it?</h2>
+<p>Drag each card into a pile, or tap a card and then tap a pile. Then press Check. Every answer comes from this file’s own evidence lists.</p>
+<div class="board"><div class="tray" id="tray" aria-label="Cards to sort"><button type="button" class="clue" data-a="no" data-why="The records do not show it: “Cook set no western boundary.”">“Britain claimed the whole continent in 1770.”</button><button type="button" class="clue" data-a="yes" data-why="The records show it: “Phillip’s 1787 commission, Darling’s 1825 commission, and Fremantle’s 1829 ceremony … show the line moving west until the whole continent was claimed.”">“More than one official act was needed to claim the whole continent.”</button><button type="button" class="clue" data-a="yes" data-why="The records show it: “The 1825 line at 129°E is still the eastern border of Western Australia.”">“The 1825 line is still a state border.”</button><button type="button" class="clue" data-a="no" data-why="The records do not show it: terra nullius “is a later legal label. The words were not written in Cook’s journal or in Phillip’s commission.”">“Officials in 1770 used the words terra nullius.”</button></div>
+<div class="piles"><div class="pile" data-p="yes" tabindex="0" role="button" aria-label="Pile: a record in this file shows it"><h3>A record in this file shows it</h3></div>
+<div class="pile" data-p="no" tabindex="0" role="button" aria-label="Pile: no record in this file shows it"><h3>No record in this file shows it</h3></div></div></div>
+<div class="zoombar"><button type="button" id="check" style="padding:0 16px">Check</button><button type="button" id="again" style="padding:0 16px">Start again</button></div>
+<p id="boardmsg" aria-live="polite"></p>
+<p class="q">Question. Which claim can no record in this file settle, and why?</p></section>
+
+<section class="card" aria-labelledby="h-decide"><h2 id="h-decide">You decide</h2>
+<p>There is no answer at the back. The opening scene is a reconstruction. The dates, the commissions, the journal words and the judgment are from the records. Write one sentence on what the records show about how Britain claimed Australia, and one sentence on something they do not settle. You can also test three readings investigators most often reach: A — that Britain claimed Australia in a single act in 1770, when Cook “discovered” it; B — that Britain claimed the whole continent in stages, 1770–1829, by proclamation and commission — without consent, treaty or purchase; C — that the claim was legally complete in 1829, so the question of how it was made no longer matters. Finding B is the reading this investigation reaches from the documents. A, C, and “We can’t know” are there so you can test them.</p>
+<p class="q">How can you claim a whole continent you have never seen — from people who were already there?</p>
+<ul class="finding" id="finding"><li><button type="button" aria-pressed="false">The records show this clearly</button></li><li><button type="button" aria-pressed="false">The records show part of it</button></li><li><button type="button" aria-pressed="false">This is interpretation, still argued</button></li><li><button type="button" aria-pressed="false">We can’t know, from these records</button></li><li><button type="button" aria-pressed="false">Another finding, written below</button></li></ul>
+<label class="notes-label" for="f1">My finding.</label><textarea id="f1"></textarea>
+<label class="notes-label" for="f2">The one piece of evidence that most changed my mind.</label><textarea id="f2"></textarea>
+<label class="notes-label" for="f3">What I still can’t know.</label><textarea id="f3"></textarea>
+<p class="q">The verdict box</p>
+<div class="verdict" id="verdict"><button type="button" aria-pressed="false">PROVED</button><button type="button" aria-pressed="false">NOT PROVED</button><button type="button" aria-pressed="false">WE CAN’T KNOW</button></div>
+<label class="notes-label" for="f4">My reason:</label><textarea id="f4"></textarea>
+<p class="small">Your answers stay on this device only.</p></section>
+
+<section class="card" aria-labelledby="h-matters"><h2 id="h-matters">Why it still matters</h2><p>On 3 June 1992, in Mabo v Queensland (No 2), the High Court ruled 6–1 that Australia was not terra nullius, that the Meriam people held native title to their islands, and that native title had survived the British claim wherever it had not been legally extinguished. The Native Title Act 1993 followed. But note the limit: the Court recognised native title within Crown sovereignty. It did not — and said it could not — undo the sovereignty claim itself. Every land title in Australia still traces back to those four steps: a flag on Possession Island, a commission read at Sydney Cove, a line moved in 1825, a flag at the Swan River. No treaty was made then, and Australia remains one of the few comparable nations without one at the national level — which is why treaty, truth-telling and the question of sovereignty are still live debates today. Understanding how the claim was made — on paper, in stages, without consent — is a starting point for understanding those debates honestly.</p></section>
+
+<section class="card" aria-labelledby="h-ss"><h2 id="h-ss">Super Sleuths</h2>
+<p>Go further only if you want to. Dashed boxes mark what is still disputed, or what later writers added. Work on paper. Each investigation names the records, or the kind of record, to look for.</p>
+<div class="box amber sleuth"><h3>1. Cook’s two paths</h3><p>Cook’s Secret Instructions gave him two paths: take possession with consent, or take it if the country was uninhabited. Using his own journal entries about smokes, huts and people — including “a great number of smokes — a certain sign that they are inhabited” on 22 August 1770 — argue which path, if either, he actually followed. The instructions and the journal are on Founding Docs and in published journal copies.</p><p class="q">Question. Which words in the journal decide it, and which question can no journal settle?</p></div>
+<div class="box green sleuth"><h3>2. Evidence for: what the 1768–1829 records show</h3><ol><li>Cook claimed the east coast only, on 22 August 1770, in his journal and in the Secret Instructions that set the terms.</li><li>Phillip’s 1787 commission, Darling’s 1825 commission, and Fremantle’s 1829 ceremony, in Founding Docs and official summaries, show the line moving west until the whole continent was claimed.</li><li>The 1825 line at 129°E is still the eastern border of Western Australia.</li></ol><p class="q">Question. Which of these could you check yourself, and where?</p></div>
+<div class="box amber sleuth"><h3>3. Evidence against: what the records do not show</h3><ol><li>That Britain claimed the whole continent in 1770: Cook set no western boundary.</li><li>That the country was empty, or that consent was given: Cook’s own journal records smokes, huts and people, and no consent.</li><li>What First Nations witnesses would have said about ceremonies they were not asked to attend, or that officials in 1770 already used the later Latin label terra nullius.</li></ol><p class="q">Question. Why might a gap in the records matter as much as what is in them?</p></div>
+<div class="box amber sleuth"><h3>4. Sure, maybe, or a guess?</h3><p>Sort each claim. “Britain claimed the whole continent in 1770.” “More than one official act was needed to claim the whole continent.” “The 1825 line is still a state border.” “Officials in 1770 used the words terra nullius.” For each one, write Sure, Maybe or Guess, and the record that decides it.</p><p class="q">Question. Which claim can no record in this file settle, and why?</p></div></section>
+
+<section class="card" aria-labelledby="h-src"><h2 id="h-src">Sources</h2>
+<ul class="plain">
+<li>Secret Instructions, Admiralty, 30 July 1768 (National Library of Australia; Founding Docs). Cook’s Endeavour journal, Possession Island, 22 August 1770 (journal copies also held by the NLA and SLNSW). Founding Docs prints the possession entry from a contemporary copy. Other copies read “New Wales” and modernise the spelling of “Colours”. The “smokes” wording follows the standard published copies of the journal (Wikisource / Wharton edition).</li><li>Governor Phillip’s Commission, 2 April 1787 (Founding Docs); Darling’s Commission, 16 July 1825 (Founding Docs); the 5 November 1828 instruction to take formal possession of the western portion; Fremantle’s possession at the Swan River, 2 May 1829 (National Archives of Australia; Year Book Australia). Sources differ slightly on the exact landing point of Fremantle’s ceremony at the mouth of the Swan River; this file says “at the mouth of the Swan River” and does not resolve that minor disagreement. What did they say they saw? · Could they really have seen it? ·</li><li>Mabo v Queensland (No 2) [1992] HCA 23; (1992) 175 CLR 1, leading reasons of Brennan J. Parliament of Australia, “The Mabo decision”; AIATSIS case summary. No photograph of Eddie Koiki Mabo, or of any other Meriam plaintiff, is used.</li>
+<li><em>Once Upon a Deep Time</em> (Reopen the Record, Book One), case file RTR-1/07 “Britain Claims Australia, 1770–1829”.</li>
+<li>Map outline drawn for this app from general geography; meridians 135° and 129° east.</li></ul>
+<p class="small">Reopen the Record: Australian Histories.</p></section>
+</div>
+<script>
+(function(){
+var eb=document.getElementById('easyBtn');eb.onclick=function(){var on=document.documentElement.classList.toggle('easy');eb.setAttribute('aria-pressed',on);eb.textContent=on?'Turn off':'Turn on';};
+var ST=[["1770", "22 August 1770", "Step one. Cook takes the whole eastern coast, from latitude 38 degrees south up to Possession Island. He set no western boundary. He had not seen one."], ["1788", "Commission of 2 April 1787, read at Sydney Cove in 1788", "Step two. Governor Phillip’s commission defines New South Wales from Cape York to South Cape, inland westward as far as the 135th degree of east longitude. Roughly the middle of the continent."], ["1825", "Commission of 16 July 1825", "Step three. After Bremer’s possession of the north coast in September 1824, Governor Darling’s commission extends New South Wales to the 129th meridian. That line is still the eastern border of Western Australia. Van Diemen’s Land became a separate colony the same year."], ["1829", "2 May 1829", "Step four. At the mouth of the Swan River, Captain Charles Fremantle takes possession of all that part of New Holland which is not included within the territory of New South Wales. Only then, 59 years after Cook, was the whole continent claimed."]];
+var r=document.getElementById('stage'),bs=document.querySelectorAll('.stage-btns button');
+function show(i){i=+i;r.value=i;
+ document.getElementById('s0').style.display=i==0?'':'none';
+ document.getElementById('s1').style.display=i==1?'':'none';
+ document.getElementById('s2').style.display=i==2?'':'none';
+ document.getElementById('s3').style.display=i==3?'':'none';
+ document.getElementById('l135').style.display=i==1?'':'none';
+ document.getElementById('l129').style.display=(i==2)?'':'none';
+ bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.s==i)});
+ document.getElementById('mapdate').textContent=ST[i][0]+' · '+ST[i][1];document.getElementById('mapcap').textContent=ST[i][2];}
+r.oninput=function(){show(r.value)};bs.forEach(function(b){b.onclick=function(){show(b.dataset.s)}});show(0);
+// zoom
+var zw=document.getElementById('zw'),zi=document.getElementById('zimg'),s=1,tx=0,ty=0,min=1;
+function fit(){min=Math.min(zw.clientWidth/1496,zw.clientHeight/1096);s=min;tx=(zw.clientWidth-1496*s)/2;ty=(zw.clientHeight-1096*s)/2;ap();}
+function ap(){zi.style.transform='translate('+tx+'px,'+ty+'px) scale('+s+')';}
+function zoom(f,cx,cy){var ns=Math.max(min,Math.min(min*8,s*f));cx=cx==null?zw.clientWidth/2:cx;cy=cy==null?zw.clientHeight/2:cy;tx=cx-(cx-tx)*ns/s;ty=cy-(cy-ty)*ns/s;s=ns;ap();}
+document.getElementById('zin').onclick=function(){zoom(1.5)};document.getElementById('zout').onclick=function(){zoom(1/1.5)};document.getElementById('zreset').onclick=fit;
+zw.addEventListener('wheel',function(e){e.preventDefault();var b=zw.getBoundingClientRect();zoom(e.deltaY<0?1.2:1/1.2,e.clientX-b.left,e.clientY-b.top)},{passive:false});
+var pts={},last=null,ld=0;
+zw.addEventListener('pointerdown',function(e){zw.setPointerCapture(e.pointerId);pts[e.pointerId]={x:e.clientX,y:e.clientY};});
+zw.addEventListener('pointermove',function(e){if(!pts[e.pointerId])return;var p=pts[e.pointerId],ids=Object.keys(pts);
+ if(ids.length==1){tx+=e.clientX-p.x;ty+=e.clientY-p.y;ap();}
+ else if(ids.length==2){var o=pts[ids[0]==e.pointerId?ids[1]:ids[0]];var d0=Math.hypot(p.x-o.x,p.y-o.y),d1=Math.hypot(e.clientX-o.x,e.clientY-o.y);var b=zw.getBoundingClientRect();if(d0>0)zoom(d1/d0,(e.clientX+o.x)/2-b.left,(e.clientY+o.y)/2-b.top);}
+ pts[e.pointerId]={x:e.clientX,y:e.clientY};});
+['pointerup','pointercancel'].forEach(function(t){zw.addEventListener(t,function(e){delete pts[e.pointerId]})});
+if(zi.complete)fit();else zi.onload=fit;window.addEventListener('resize',fit);
+// clue board
+var tray=document.getElementById('tray'),sel=null,msg=document.getElementById('boardmsg');
+function clues(){return document.querySelectorAll('.clue')}
+function place(c,dest){c.classList.remove('right','wrong','sel');var w=c.querySelector('.why');if(w)w.remove();dest.appendChild(c);sel=null;msg.textContent='';}
+clues().forEach(function(c){c.addEventListener('click',function(e){if(c._dragged){c._dragged=false;return}clues().forEach(function(x){x.classList.remove('sel')});sel=(sel===c)?null:c;if(sel)c.classList.add('sel');});
+ c.addEventListener('pointerdown',function(e){var sx=e.clientX,sy=e.clientY,moved=false;c.setPointerCapture(e.pointerId);
+  function mv(ev){var dx=ev.clientX-sx,dy=ev.clientY-sy;if(!moved&&Math.hypot(dx,dy)>8)moved=true;if(moved){c.style.transform='translate('+dx+'px,'+dy+'px)';c.style.position='relative';c.style.zIndex=5;
+   document.querySelectorAll('.pile').forEach(function(p){var b=p.getBoundingClientRect();p.classList.toggle('over',ev.clientX>b.left&&ev.clientX<b.right&&ev.clientY>b.top&&ev.clientY<b.bottom)});}}
+  function up(ev){c.removeEventListener('pointermove',mv);c.removeEventListener('pointerup',up);c.style.transform='';c.style.zIndex='';
+   if(moved){c._dragged=true;var tgt=null;document.querySelectorAll('.pile').forEach(function(p){if(p.classList.contains('over'))tgt=p;p.classList.remove('over')});if(tgt)place(c,tgt);}}
+  c.addEventListener('pointermove',mv);c.addEventListener('pointerup',up);});});
+document.querySelectorAll('.pile').forEach(function(p){function go(){if(sel)place(sel,p)};p.addEventListener('click',function(e){if(e.target.closest('.clue'))return;go()});p.addEventListener('keydown',function(e){if(e.key=='Enter'||e.key==' '){e.preventDefault();go()}});});
+document.getElementById('check').onclick=function(){var left=tray.querySelectorAll('.clue').length;var ok=0;
+ document.querySelectorAll('.pile .clue').forEach(function(c){var good=c.closest('.pile').dataset.p==c.dataset.a;c.classList.toggle('right',good);c.classList.toggle('wrong',!good);if(good)ok++;
+  if(!c.querySelector('.why')){var w=document.createElement('span');w.className='why';w.style.display='block';w.textContent=c.dataset.why;c.appendChild(w);}});
+ msg.textContent=(left?left+' card'+(left>1?'s':'')+' still to sort. ':'')+ok+' of 4 in the pile the records support.';};
+document.getElementById('again').onclick=function(){clues().forEach(function(c){place(c,tray)})};
+// decide: save locally
+function tog(groupId){var g=document.getElementById(groupId);g.querySelectorAll('button').forEach(function(b,i){b.onclick=function(){g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');try{localStorage.setItem('bc-'+groupId,i)}catch(e){}};
+ try{if(localStorage.getItem('bc-'+groupId)==i)b.setAttribute('aria-pressed','true')}catch(e){}});}
+tog('finding');tog('verdict');
+['f1','f2','f3','f4'].forEach(function(id){var t=document.getElementById(id);try{t.value=localStorage.getItem('bc-'+id)||''}catch(e){};t.oninput=function(){try{localStorage.setItem('bc-'+id,t.value)}catch(e){}}});
+})();
+</script>
+</body></html>
