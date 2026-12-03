@@ -2,105 +2,417 @@
 <html lang="en-AU">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ringed with Menace &mdash; A timeline</title>
-<style>
-* { box-sizing: border-box; }
-body { margin: 0; padding: 0 12px 40px; background: #f6efdd; color: #3b2a1e;
-  font-family: Georgia, 'Times New Roman', serif; font-size: 17px; line-height: 1.55; }
-.wrap { max-width: 640px; margin: 0 auto; }
-.ack { text-align: center; font-size: 13px; color: #6b5844; padding: 14px 8px 4px; }
-.titlecard { background: #e9d9a8; border: 1px solid #c9a86a; border-radius: 6px;
-  padding: 18px 18px 14px; margin: 10px 0 6px; position: relative; }
-.histab { position: absolute; top: -1px; left: 14px; background: #7d2a1e; color: #f6efdd;
-  font-size: 12px; letter-spacing: 2px; padding: 3px 10px; border-radius: 0 0 4px 4px; }
-.titlecard h1 { font-size: 27px; line-height: 1.2; color: #3b2a1e; margin: 16px 0 4px; }
-.titlecard .sub { font-size: 15px; font-style: italic; color: #5a4632; margin: 0 0 8px; }
-.titlecard .kicker { font-size: 12px; letter-spacing: 2px; color: #7d2a1e; margin: 0; }
-.intro { text-align: center; font-style: italic; color: #5a4632; margin: 12px 4px 4px; }
-.tools { text-align: center; margin: 10px 0 4px; }
-.tools button { font-family: inherit; font-size: 14px; background: #fffdf5; color: #7d2a1e;
-  border: 1px solid #7d2a1e; border-radius: 4px; padding: 6px 12px; margin: 2px; cursor: pointer; }
-.tools button:hover { background: #7d2a1e; color: #f6efdd; }
-.partnav { text-align: center; margin: 8px 0 18px; }
-.partnav a { display: inline-block; font-size: 14px; color: #7d2a1e; text-decoration: none;
-  border: 1px solid #b98d5f; background: #fffdf5; border-radius: 20px; padding: 5px 12px; margin: 3px; }
-.partnav a:hover { background: #7d2a1e; color: #f6efdd; }
-h2.part { color: #7d2a1e; font-size: 22px; margin: 26px 0 2px; border-bottom: 2px solid #c9a86a; padding-bottom: 4px; }
-.art { text-align: center; margin: 8px 0 0; }
-.art svg { height: 56px; width: auto; }
-.titleart svg { height: 64px; }
-.partdesc { font-style: italic; color: #6b5844; font-size: 15px; margin: 2px 0 14px; }
-.timeline { position: relative; margin: 0; padding: 0 0 0 26px; border-left: 3px solid #c9a86a; }
-.event { position: relative; background: #fffdf5; border: 1px solid #d8c49a; border-radius: 6px;
-  padding: 12px 14px; margin: 0 0 14px; }
-.event::before { content: ""; position: absolute; left: -33px; top: 18px; width: 11px; height: 11px;
-  background: #7d2a1e; border: 2px solid #f6efdd; border-radius: 50%; }
-.event .date { font-size: 13px; letter-spacing: 1px; text-transform: uppercase; color: #7d2a1e; font-weight: bold; }
-.event .entry { margin: 4px 0 6px; }
-.event .chapter { font-size: 13px; font-style: italic; color: #6b5844; margin: 0 0 6px; }
-.event .more { font-family: inherit; font-size: 14px; background: none; color: #7d2a1e;
-  border: 1px solid #7d2a1e; border-radius: 4px; padding: 4px 10px; cursor: pointer; margin: 2px 0; }
-.event .more:hover { background: #7d2a1e; color: #f6efdd; }
-.event .detail { display: none; margin: 8px 0 2px; border-left: 3px solid #c9a86a; padding: 2px 0 2px 10px; font-style: italic; }
-.event .detail.open { display: block; }
-.event .detail .from { font-size: 13px; font-style: normal; color: #6b5844; display: block; margin-top: 4px; }
-.event .caselink { display: inline-block; margin-top: 8px; font-size: 15px; color: #7d2a1e; font-weight: bold; }
-.closing { background: #e9d9a8; border: 1px solid #c9a86a; border-radius: 6px; padding: 14px; margin: 6px 0 14px; }
-.closing .date { font-size: 13px; letter-spacing: 1px; text-transform: uppercase; color: #7d2a1e; font-weight: bold; }
-.closing .entry { margin: 4px 0 6px; }
-footer { font-size: 13px; color: #6b5844; text-align: center; margin-top: 24px; border-top: 1px solid #c9a86a; padding-top: 12px; }
-@media print {
-  body { background: #fff; }
-  .tools, .partnav { display: none; }
-  .event .detail { display: block !important; }
-  .event .more { display: none; }
-  .event, .closing { break-inside: avoid; }
-}
-</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ringed with Menace · Timeline File · Reopen the Record</title>
+<meta name="description" content="Ringed with Menace: a timeline in the Reopen the Record case-file format. From the conscription votes of 1916 to Maralinga. Thirty-four events, in the book’s own words.">
+<link rel="stylesheet" href="assets/style.css?v=20261203a">
+<link rel="stylesheet" href="assets/timeline.css?v=20261203a">
 </head>
 <body>
-<div class="wrap">
-<p class="ack">This timeline shows no photographs of Aboriginal people who have died, and no images of human remains.</p>
-<div class="titlecard">
-<span class="histab">HISTORY</span>
-<p class="kicker">REOPEN THE RECORD &middot; BOOK THREE</p>
-<h1>Ringed with Menace &mdash; A timeline</h1>
-<p class="sub">From the conscription votes of 1916 to Maralinga. Thirty-four events, in the book&rsquo;s own words.</p>
-<div class="art titleart" aria-hidden="true"><svg viewBox="0 0 60 84" fill="none" stroke="#7d2a1e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="27" cy="30" r="15"/><path d="M38 41 L52 58"/><path d="M20 30 H34 M27 23 V37"/></svg></div>
-</div>
-<p class="intro">The printed timeline at the back of the book links here. Tap a card to read more from its chapter. Where an event has a cold-case app, the card links to it.</p>
-<div class="tools">
-<button type="button" onclick="expandAll()">Show all the chapter lines</button>
-<button type="button" onclick="collapseAll()">Hide them again</button>
-<button type="button" onclick="printAll()">Print</button>
-</div>
-<nav class="partnav" aria-label="Jump to a part">
-<a href="#part-great-divide">The Great Divide</a><a href="#part-second-world-war">The Second World War</a>
-</nav>
-<section id="part-great-divide"><h2 class="part">The Great Divide</h2><div class="art" aria-hidden="true"><svg viewBox="0 0 84 60" fill="none" stroke="#7d2a1e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 12 H70 M14 48 H70"/><path d="M24 20 L40 40 M40 20 L24 40" stroke-width="3"/><path d="M52 22 H64 M52 30 H64 M52 38 H64"/></svg></div><p class="partdesc">Two wartime votes, and a country split down the middle.</p><div class="timeline"><article class="event" id="event-1"><p class="date">14 September 1916</p><p class="entry">In the House, Prime Minister W. M. Hughes moves the second reading of the bill and says the government regards the measure as &ldquo;vital to their policy.&rdquo; Frank Brennan speaks against it in the same debate.</p><p class="chapter">From the chapter &ldquo;The 1916 and 1917 conscription votes&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">Frank Brennan, the Labor member for Batman, spoke against the bill in the same debate.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The 1916 and 1917 conscription votes&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/conscription-case/">Open the cold-case app: The 1916 and 1917 conscription votes &rarr;</a></article><article class="event" id="event-2"><p class="date">18 September 1916</p><p class="entry">The Military Service Referendum Act 1916 is made. The official question is in section 5. The AEC records the writ as issued this day.</p><p class="chapter">From the chapter &ldquo;The 1916 and 1917 conscription votes&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">The official question in 1916 asked voters whether the government should have the same compulsory powers over citizens for military service outside the Commonwealth, for the term of the war, as it already had inside it.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The 1916 and 1917 conscription votes&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/conscription-case/">Open the cold-case app: The 1916 and 1917 conscription votes &rarr;</a></article><article class="event" id="event-3"><p class="date">28 October 1916</p><p class="entry">The first vote is held. The Memorial records a formal No: 1,160,033 to 1,087,557. The AEC records the vote as Not Carried. Turnout 82.75 per cent; informal 61,013.</p><p class="chapter">From the chapter &ldquo;The 1916 and 1917 conscription votes&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">The national count was No: 1,160,033 against, 1,087,557 for.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The 1916 and 1917 conscription votes&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/conscription-case/">Open the cold-case app: The 1916 and 1917 conscription votes &rarr;</a></article><article class="event" id="event-4"><p class="date">19 December 1916</p><p class="entry">Hughes tells the House the AIF vote abroad was &ldquo;substantially in favour,&rdquo; and that he cannot tell the House the percentage.</p><p class="chapter">From the chapter &ldquo;The 1916 and 1917 conscription votes&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">He said the vote of the AIF abroad was largely in favour of it, and that this included nurses, doctors and others entitled to vote.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The 1916 and 1917 conscription votes&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/conscription-case/">Open the cold-case app: The 1916 and 1917 conscription votes &rarr;</a></article><article class="event" id="event-5"><p class="date">10 November 1917</p><p class="entry">The AEC records the writ for the second Military Service plebiscite as issued this day.</p><p class="chapter">From the chapter &ldquo;The 1916 and 1917 conscription votes&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">The official question in 1916 asked voters whether the government should have the same compulsory powers over citizens for military service outside the Commonwealth, for the term of the war, as it already had inside it.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The 1916 and 1917 conscription votes&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/conscription-case/">Open the cold-case app: The 1916 and 1917 conscription votes &rarr;</a></article><article class="event" id="event-6"><p class="date">20 December 1917</p><p class="entry">The second vote is held. The Memorial records a formal No: 1,181,747 to 1,015,159. The AEC records the vote as Not Carried. Turnout 81.34 per cent; informal 61,315.</p><p class="chapter">From the chapter &ldquo;The 1916 and 1917 conscription votes&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">Turnout was 82.75 per cent.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The 1916 and 1917 conscription votes&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/conscription-case/">Open the cold-case app: The 1916 and 1917 conscription votes &rarr;</a></article></div></section>
-<section id="part-second-world-war"><h2 class="part">The Second World War</h2><div class="art" aria-hidden="true"><svg viewBox="0 0 84 60" fill="none" stroke="#7d2a1e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="42" cy="30" r="16"/><path d="M42 20 V40 M32 30 H52"/></svg></div><p class="partdesc">What Australia knew, what it lost at sea, and the bomb that ended the war.</p><div class="timeline"><article class="event" id="event-7"><p class="date">7 July 1938</p><p class="entry">At Evian, T. W. White speaks for Australia on refugees.</p><p class="chapter">From the chapter &ldquo;The Holocaust, and what Australia knew, 1938&ndash;1945&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">About 7,000 to 8,000 Jewish refugees reached Australia between 1933 and 1939.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The Holocaust, and what Australia knew, 1938&ndash;1945&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/holocaust-case/">Open the cold-case app: The Holocaust, and what Australia knew, 1938&ndash;1945 &rarr;</a></article><article class="event" id="event-8"><p class="date">1 December 1938</p><p class="entry">John McEwen tells the House that Australia would &ldquo;assist to the extent of receiving up to 15,000 refugees over a term of three years.&rdquo;</p><p class="chapter">From the chapter &ldquo;The Holocaust, and what Australia knew, 1938&ndash;1945&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">About 7,000 to 8,000 Jewish refugees reached Australia between 1933 and 1939.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The Holocaust, and what Australia knew, 1938&ndash;1945&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/holocaust-case/">Open the cold-case app: The Holocaust, and what Australia knew, 1938&ndash;1945 &rarr;</a></article><article class="event" id="event-9"><p class="date">19 November 1941</p><p class="entry">HMAS Sydney, the most famous ship in the Royal Australian Navy, meets the German raider Kormoran &mdash; disguised as the Dutch freighter Straat Malakka &mdash; off Shark Bay. Both ships sink. All 645 of Sydney&rsquo;s crew are lost, and no Australian lives to tell what happened.</p><p class="chapter">From the chapter &ldquo;The Ship That Was Lost&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">On 19 November 1941, the most famous ship in the Royal Australian Navy met a stranger in the Indian Ocean, off Shark Bay.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The Ship That Was Lost&rdquo;.</span></div></article><article class="event" id="event-10"><p class="date">December 1941</p><p class="entry">Over Pearl Harbour in Hawaii, a Japanese pilot radios three words: Tora. Tora. Tora. Japan has attacked the American fleet, the Pacific is at war, and by nightfall the news has gone around the world by wireless.</p><p class="chapter">From the chapter &ldquo;Ringed with Menace&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">The first voice of the war was a pilot&rsquo;s. Three words, sent by radio from a plane over Hawaii on a Sunday morning: Tora. Tora. Tora.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Ringed with Menace&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/war-in-the-pacific/">Open the companion app: War in the Pacific &rarr;</a></article><article class="event" id="event-11"><p class="date">December 1941</p><p class="entry">Japanese soldiers come ashore in Malaya and move south down the peninsula, faster than anyone believed men could move through jungle &mdash; on bicycles, along roads the defenders had left open.</p><p class="chapter">From the chapter &ldquo;Ringed with Menace&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">Japanese soldiers were ashore and moving south down the peninsula, faster than anyone believed men could move through jungle &mdash; on bicycles, along roads the defenders had left open.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Ringed with Menace&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/war-in-the-pacific/">Open the companion app: War in the Pacific &rarr;</a></article><article class="event" id="event-12"><p class="date">January 1942</p><p class="entry">The Japanese land at Rabaul. The garrison&rsquo;s last messages go out over a failing set; then the signal fades, and Rabaul goes silent. A thousand Australians are gone with it.</p><p class="chapter">From the chapter &ldquo;Ringed with Menace&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">When the Japanese landed at Rabaul in January 1942, the garrison&rsquo;s last messages went out over a failing set. Then the signal faded, and Rabaul went silent.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Ringed with Menace&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/war-in-the-pacific/">Open the companion app: War in the Pacific &rarr;</a></article><article class="event" id="event-13"><p class="date">January 1942</p><p class="entry">All through January, the wireless carries one instruction: hold. Singapore is the fortress, the shield. If Singapore holds, Australia is safe behind it.</p><p class="chapter">From the chapter &ldquo;Ringed with Menace&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">Singapore was the fortress. Singapore was the shield. If Singapore held, Australia was safe behind it.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Ringed with Menace&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/war-in-the-pacific/">Open the companion app: War in the Pacific &rarr;</a></article><article class="event" id="event-14"><p class="date">15 February 1942</p><p class="entry">Singapore surrenders. Eighty thousand troops are taken, fifteen thousand of them Australian. The shield is gone, and the road south is open.</p><p class="chapter">From the chapter &ldquo;Ringed with Menace&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">On 15 February 1942 the fortress surrendered. Eighty thousand troops. Fifteen thousand of them Australian.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Ringed with Menace&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/war-in-the-pacific/">Open the companion app: War in the Pacific &rarr;</a></article><article class="event" id="event-15"><p class="date">February 1942</p><p class="entry">Four days after Singapore falls, bombers raid Darwin &mdash; the first bombs to fall on Australian soil. A warning radioed from Bathurst Island had reached Darwin and was not believed in time. More than 230 people are killed.</p><p class="chapter">From the chapter &ldquo;Ringed with Menace&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">Ten minutes later Darwin was calling through the smoke: ships sinking, the wharf in the sea, more than 230 dead.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Ringed with Menace&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/war-in-the-pacific/">Open the companion app: War in the Pacific &rarr;</a></article><article class="event" id="event-16"><p class="date">February 1942</p><p class="entry">The call goes out to the missions and settlements of the north: how soon can you be ready to leave? At Croker Island, a sister gathers up ninety-five children &mdash; most of them Aboriginal children taken from their families &mdash; and walks them out across Arnhem Land, ahead of the war.</p><p class="chapter">From the chapter &ldquo;Ringed with Menace&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">At Croker Island, the message meant a sister gathering up ninety-five children &mdash; most of them Aboriginal children taken from their families &mdash; and walking them out ahead of the war, across Arnhem Land.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Ringed with Menace&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/war-in-the-pacific/">Open the companion app: War in the Pacific &rarr;</a></article><article class="event" id="event-17"><p class="date">3 March 1942</p><p class="entry">Broome is attacked from the air. In fifteen minutes, the flying boats crowded on Roebuck Bay, full of Dutch families fleeing Java, are destroyed. At least eighty-eight people are killed, many of them women and children.</p><p class="chapter">From the chapter &ldquo;Ringed with Menace&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">On 3 March the flying boats sat crowded on Roebuck Bay, full of Dutch families fleeing Java, and the Zeros came in low over the water.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Ringed with Menace&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/war-in-the-pacific/">Open the companion app: War in the Pacific &rarr;</a></article><article class="event" id="event-18"><p class="date">May 1942</p><p class="entry">In rooms in Melbourne and Brisbane, listeners pull a Japanese plan out of the air: an invasion fleet is sailing for Port Moresby. For the first time, the fleet is met. The Coral Sea turns the invasion back.</p><p class="chapter">From the chapter &ldquo;Ringed with Menace&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">They heard the invasion fleet sailing for Port Moresby before it arrived &mdash; and for the first time, the fleet was met. The Coral Sea turned the invasion back.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Ringed with Menace&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/war-in-the-pacific/">Open the companion app: War in the Pacific &rarr;</a></article><article class="event" id="event-19"><p class="date">May 1942</p><p class="entry">On the last night of May, three Japanese midget submarines come into Sydney Harbour in silence, under the ferries. Twenty-one sailors die asleep aboard the Kuttabul. A week later, the mother submarines shell Sydney and Newcastle.</p><p class="chapter">From the chapter &ldquo;Ringed with Menace&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">Three midget submarines had come into the harbour in silence, under the ferries. Twenty-one sailors died asleep aboard the Kuttabul.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Ringed with Menace&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/war-in-the-pacific/">Open the companion app: War in the Pacific &rarr;</a></article><article class="event" id="event-20"><p class="date">July 1942</p><p class="entry">The Japanese land at Buna and Gona, in Papua, and start over the mountains toward Port Moresby. At Milne Bay, Australian soldiers stop the Japanese on the ground &mdash; Japan&rsquo;s first land defeat of the war.</p><p class="chapter">From the chapter &ldquo;Ringed with Menace&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">In July the Japanese landed at Buna and Gona and started over the mountains toward it.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Ringed with Menace&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/war-in-the-pacific/">Open the companion app: War in the Pacific &rarr;</a></article><article class="event" id="event-21"><p class="date">1942</p><p class="entry">On the Kokoda Track, the militia boys at Isurava hold for four days, outnumbered, while the carriers bring the wounded down out of the mist. The enemy, starving at the end of his own supply line, is fought back over every ridge to the sea.</p><p class="chapter">From the chapter &ldquo;Ringed with Menace&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">The militia boys at Isurava, outnumbered, holding four days.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;Ringed with Menace&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/war-in-the-pacific/">Open the companion app: War in the Pacific &rarr;</a></article><article class="event" id="event-22"><p class="date">17&ndash;18 December 1942</p><p class="entry">Allied governments issue a joint declaration on the extermination of the Jews in German-occupied Europe. The Argus prints a front-page report the next day, 18 December.</p><p class="chapter">From the chapter &ldquo;The Holocaust, and what Australia knew, 1938&ndash;1945&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">On 17 December 1942 the Allied governments issued a joint declaration.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The Holocaust, and what Australia knew, 1938&ndash;1945&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/holocaust-case/">Open the cold-case app: The Holocaust, and what Australia knew, 1938&ndash;1945 &rarr;</a></article><article class="event" id="event-23"><p class="date">12 May 1943</p><p class="entry">The hospital ship Centaur leaves Sydney unescorted, bound north, with crew and medical staff and no patients.</p><p class="chapter">From the chapter &ldquo;The Holocaust, and what Australia knew, 1938&ndash;1945&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">In July 1938, thirty-two countries met in France to talk about refugees.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The Holocaust, and what Australia knew, 1938&ndash;1945&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/holocaust-case/">Open the cold-case app: The Holocaust, and what Australia knew, 1938&ndash;1945 &rarr;</a></article><article class="event" id="event-24"><p class="date">14 May 1943</p><p class="entry">At 4.10 a.m., the Centaur is sunk off the Queensland coast. The Memorial uses 332 on board and 64 survivors.</p><p class="chapter">From the chapter &ldquo;The hospital ship Centaur, 14 May 1943&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">The Memorial uses 332 on board and 64 survivors.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The hospital ship Centaur, 14 May 1943&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/centaur-case/">Open the cold-case app: Sister Ellen Savage and the hospital ship Centaur, 1943 &rarr;</a></article><article class="event" id="event-25"><p class="date">19&ndash;20 May 1943</p><p class="entry">Ellen Savage is interviewed in the Newcastle Morning Herald and Miners&rsquo; Advocate (19 May). The Advocate (Burnie) reports Curtin&rsquo;s protest the next day.</p><p class="chapter">From the chapter &ldquo;The hospital ship Centaur, 14 May 1943&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">At 4.10 in the morning on 14 May 1943, a marked hospital ship was sunk off the Queensland coast.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The hospital ship Centaur, 14 May 1943&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/centaur-case/">Open the cold-case app: Sister Ellen Savage and the hospital ship Centaur, 1943 &rarr;</a></article><article class="event" id="event-26"><p class="date">11 August 1944</p><p class="entry">The Australian Jewish News in Melbourne prints a report, received via London, headed &ldquo;Inside Details Of The Mass Slaughter In Oswiecim.&rdquo;</p><p class="chapter">From the chapter &ldquo;The hospital ship Centaur, 14 May 1943&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">At 4.10 in the morning on 14 May 1943, a marked hospital ship was sunk off the Queensland coast.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The hospital ship Centaur, 14 May 1943&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/centaur-case/">Open the cold-case app: Sister Ellen Savage and the hospital ship Centaur, 1943 &rarr;</a></article><article class="event" id="event-27"><p class="date">25 August 1944</p><p class="entry">The London Gazette records the award of the George Medal to Ellen Savage, NFX.76584.</p><p class="chapter">From the chapter &ldquo;The hospital ship Centaur, 14 May 1943&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">The London Gazette, when it later recorded her George Medal, names her Ellen.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The hospital ship Centaur, 14 May 1943&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/centaur-case/">Open the cold-case app: Sister Ellen Savage and the hospital ship Centaur, 1943 &rarr;</a></article><article class="event" id="event-28"><p class="date">26 July 1945</p><p class="entry">The United States, Britain and China issue the Potsdam Declaration, calling on Japan to surrender.</p><p class="chapter">From the chapter &ldquo;The atomic bomb and the end of the war, August 1945&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">On 26 July 1945 the United States, Britain and China issued the Potsdam Declaration, calling on Japan to surrender.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The atomic bomb and the end of the war, August 1945&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/atomic-bomb-case/">Open the cold-case app: The atomic bomb and the end of the war, August 1945 &rarr;</a></article><article class="event" id="event-29"><p class="date">6 August 1945</p><p class="entry">The United States drops an atomic bomb on Hiroshima. Truman issues a public statement the same day.</p><p class="chapter">From the chapter &ldquo;The atomic bomb and the end of the war, August 1945&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">The day before, the United States had dropped an atomic bomb on a Japanese city.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The atomic bomb and the end of the war, August 1945&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/atomic-bomb-case/">Open the cold-case app: The atomic bomb and the end of the war, August 1945 &rarr;</a></article><article class="event" id="event-30"><p class="date">7 August 1945</p><p class="entry">The Sydney Morning Herald reports the bombing of Hiroshima, the only Australian newspaper to do so that day. Its report says nothing of the dead or the damage.</p><p class="chapter">From the chapter &ldquo;The atomic bomb and the end of the war, August 1945&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">The Sydney Morning Herald was the only Australian newspaper to report Hiroshima that day.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The atomic bomb and the end of the war, August 1945&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/atomic-bomb-case/">Open the cold-case app: The atomic bomb and the end of the war, August 1945 &rarr;</a></article><article class="event" id="event-31"><p class="date">8&ndash;9 August 1945</p><p class="entry">The Soviet Union declares war on Japan (8 August) and invades Japanese-held Manchuria (9 August). A second atomic bomb is dropped on Nagasaki on 9 August.</p><p class="chapter">From the chapter &ldquo;The atomic bomb and the end of the war, August 1945&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">On 8 August the Soviet Union declared war on Japan, and on 9 August it invaded Japanese-held Manchuria.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The atomic bomb and the end of the war, August 1945&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/atomic-bomb-case/">Open the cold-case app: The atomic bomb and the end of the war, August 1945 &rarr;</a></article><article class="event" id="event-32"><p class="date">15 August and 2 September 1945</p><p class="entry">Japan announces its surrender on 15 August. The formal instrument of surrender is signed on 2 September.</p><p class="chapter">From the chapter &ldquo;The atomic bomb and the end of the war, August 1945&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">The formal instrument of surrender was signed on 2 September 1945.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The atomic bomb and the end of the war, August 1945&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/atomic-bomb-case/">Open the cold-case app: The atomic bomb and the end of the war, August 1945 &rarr;</a></article><article class="event" id="event-33"><p class="date">1 July 1946</p><p class="entry">The United States Strategic Bombing Survey publishes its Summary Report (Pacific War), including the opinion quoted in this book, on page 26 of the 1946 printing.</p><p class="chapter">From the chapter &ldquo;The atomic bomb and the end of the war, August 1945&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">In June 1945 a committee chaired by James Franck, reporting to the United States Secretary of War, advised that using nuclear bombs for an early, unannounced attack against Japan was inadvisable.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The atomic bomb and the end of the war, August 1945&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/atomic-bomb-case/">Open the cold-case app: The atomic bomb and the end of the war, August 1945 &rarr;</a></article><article class="event" id="event-34"><p class="date">1956&ndash;1963</p><p class="entry">Britain tests atomic weapons at Maralinga, in South Australia. Anangu people are removed from their lands to Yalata; some families travelling through their country are exposed to fallout.</p><p class="chapter">From the chapter &ldquo;The atomic bomb and the end of the war, August 1945&rdquo;.</p><button class="more" type="button" aria-expanded="false" onclick="toggleDetail(this)">Read more from the chapter ▼</button><div class="detail"><blockquote style="margin:0">Eleven years later Britain began testing atomic weapons on Australian soil, at Maralinga in South Australia, and the tests ran from 1956 to 1963.</blockquote><span class="from">In the book&rsquo;s words, from the chapter &ldquo;The atomic bomb and the end of the war, August 1945&rdquo;.</span></div><a class="caselink" href="https://robmac10.github.io/atomic-bomb-case/">Open the cold-case app: The atomic bomb and the end of the war, August 1945 &rarr;</a></article></div></section>
-<footer>
-<p>From the timeline in <i>Ringed with Menace</i>, Book Three of Reopen the Record, by Robin McKean. Where a date is disputed, it is shown here as the book shows it.</p>
-<p>Companion case apps at robmac10.github.io.</p>
+<a class="skip" href="#main">Skip to the timeline</a>
+<header class="wrap top">
+  <div class="envelope">
+    <div class="folder-tab">History</div>
+    <div class="string" aria-hidden="true"></div>
+    <div class="ring" aria-hidden="true"></div>
+    <div class="env-inner">
+      <p class="env-eyebrow">History Timeline File · Book Three of Reopen the Record</p>
+      <h1>Ringed with Menace</h1>
+      <p class="env-sub">From the conscription votes of 1916 to Maralinga. Thirty-four events, in the book’s own words.</p>
+      <p class="env-case">File no. <span>RTR-B3-TIMELINE</span> <small>(made up for this book)</small></p>
+    </div>
+    <div class="stamp" aria-label="Reopened">Reopened<br><span>Book Three</span></div>
+  </div>
+  <p class="open-line"><em>Open the envelope.</em> Read the timeline. Open a cold case. Then write your finding.</p>
+  <p class="note ack">This timeline shows no photographs of Aboriginal people who have died, and no images of human remains.</p>
+  <nav class="tabs" role="tablist" aria-label="Sections">
+    <button role="tab" id="tab-timeline" aria-controls="timeline" aria-selected="true" data-tab="timeline">1. The Timeline</button>
+    <button role="tab" id="tab-cases" aria-controls="cases" aria-selected="false" data-tab="cases">2. The Cold Cases</button>
+    <button role="tab" id="tab-finding" aria-controls="finding" aria-selected="false" data-tab="finding">3. My Finding</button>
+  </nav>
+</header>
+<main id="main" class="wrap">
+<section id="timeline" role="tabpanel" aria-labelledby="tab-timeline" class="panel">
+  <p class="intro">The printed timeline at the back of the book links here. Tap a card to read more from its chapter. Where an event has a cold-case app, the card links to it.</p>
+  <div class="tools">
+    <button type="button" class="btn" id="open-all">Show all the chapter lines</button>
+    <button type="button" class="btn alt" id="close-all">Hide them again</button>
+    <button type="button" class="btn quiet" id="print-tl">Print</button>
+  </div>
+  <nav class="chips" aria-label="Jump to a part"><a class="chip" href="#part-great-divide">The Great Divide</a><a class="chip" href="#part-second-world-war">The Second World War</a></nav>
+  <section class="tl-part" id="part-great-divide">
+<h2>The Great Divide</h2>
+<div class="part-art" aria-hidden="true"><svg viewBox="0 0 84 60" fill="none" stroke="#7d2a1e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 12 H70 M14 48 H70"/><path d="M24 20 L40 40 M40 20 L24 40" stroke-width="3"/><path d="M52 22 H64 M52 30 H64 M52 38 H64"/></svg></div>
+<p class="intro">Two wartime votes, and a country split down the middle.</p>
+<div class="rail">
+<article class="exhibit" id="ex-1">
+<p class="eyebrow ex-no">Exhibit B3-01</p>
+<p class="ex-date">14 September 1916</p>
+<p class="ex-entry">In the House, Prime Minister W. M. Hughes moves the second reading of the bill and says the government regards the measure as “vital to their policy.” Frank Brennan speaks against it in the same debate.</p>
+<p class="src">From the chapter “The 1916 and 1917 conscription votes”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>Frank Brennan, the Labor member for Batman, spoke against the bill in the same debate.</blockquote><p class="src">In the book’s words, from the chapter “The 1916 and 1917 conscription votes”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/conscription-case/" target="_blank" rel="noopener">Open the cold case: The 1916 and 1917 conscription votes →</a></p>
+</article>
+<article class="exhibit" id="ex-2">
+<p class="eyebrow ex-no">Exhibit B3-02</p>
+<p class="ex-date">18 September 1916</p>
+<p class="ex-entry">The Military Service Referendum Act 1916 is made. The official question is in section 5. The AEC records the writ as issued this day.</p>
+<p class="src">From the chapter “The 1916 and 1917 conscription votes”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>The official question in 1916 asked voters whether the government should have the same compulsory powers over citizens for military service outside the Commonwealth, for the term of the war, as it already had inside it.</blockquote><p class="src">In the book’s words, from the chapter “The 1916 and 1917 conscription votes”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/conscription-case/" target="_blank" rel="noopener">Open the cold case: The 1916 and 1917 conscription votes →</a></p>
+</article>
+<article class="exhibit" id="ex-3">
+<p class="eyebrow ex-no">Exhibit B3-03</p>
+<p class="ex-date">28 October 1916</p>
+<p class="ex-entry">The first vote is held. The Memorial records a formal No: 1,160,033 to 1,087,557. The AEC records the vote as Not Carried. Turnout 82.75 per cent; informal 61,013.</p>
+<p class="src">From the chapter “The 1916 and 1917 conscription votes”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>The national count was No: 1,160,033 against, 1,087,557 for.</blockquote><p class="src">In the book’s words, from the chapter “The 1916 and 1917 conscription votes”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/conscription-case/" target="_blank" rel="noopener">Open the cold case: The 1916 and 1917 conscription votes →</a></p>
+</article>
+<article class="exhibit" id="ex-4">
+<p class="eyebrow ex-no">Exhibit B3-04</p>
+<p class="ex-date">19 December 1916</p>
+<p class="ex-entry">Hughes tells the House the AIF vote abroad was “substantially in favour,” and that he cannot tell the House the percentage.</p>
+<p class="src">From the chapter “The 1916 and 1917 conscription votes”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>He said the vote of the AIF abroad was largely in favour of it, and that this included nurses, doctors and others entitled to vote.</blockquote><p class="src">In the book’s words, from the chapter “The 1916 and 1917 conscription votes”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/conscription-case/" target="_blank" rel="noopener">Open the cold case: The 1916 and 1917 conscription votes →</a></p>
+</article>
+<article class="exhibit" id="ex-5">
+<p class="eyebrow ex-no">Exhibit B3-05</p>
+<p class="ex-date">10 November 1917</p>
+<p class="ex-entry">The AEC records the writ for the second Military Service plebiscite as issued this day.</p>
+<p class="src">From the chapter “The 1916 and 1917 conscription votes”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>The official question in 1916 asked voters whether the government should have the same compulsory powers over citizens for military service outside the Commonwealth, for the term of the war, as it already had inside it.</blockquote><p class="src">In the book’s words, from the chapter “The 1916 and 1917 conscription votes”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/conscription-case/" target="_blank" rel="noopener">Open the cold case: The 1916 and 1917 conscription votes →</a></p>
+</article>
+<article class="exhibit" id="ex-6">
+<p class="eyebrow ex-no">Exhibit B3-06</p>
+<p class="ex-date">20 December 1917</p>
+<p class="ex-entry">The second vote is held. The Memorial records a formal No: 1,181,747 to 1,015,159. The AEC records the vote as Not Carried. Turnout 81.34 per cent; informal 61,315.</p>
+<p class="src">From the chapter “The 1916 and 1917 conscription votes”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>Turnout was 82.75 per cent.</blockquote><p class="src">In the book’s words, from the chapter “The 1916 and 1917 conscription votes”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/conscription-case/" target="_blank" rel="noopener">Open the cold case: The 1916 and 1917 conscription votes →</a></p>
+</article>
+</div></section><section class="tl-part" id="part-second-world-war">
+<h2>The Second World War</h2>
+<div class="part-art" aria-hidden="true"><svg viewBox="0 0 84 60" fill="none" stroke="#7d2a1e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="42" cy="30" r="16"/><path d="M42 20 V40 M32 30 H52"/></svg></div>
+<p class="intro">What Australia knew, what it lost at sea, and the bomb that ended the war.</p>
+<div class="rail">
+<article class="exhibit" id="ex-7">
+<p class="eyebrow ex-no">Exhibit B3-07</p>
+<p class="ex-date">7 July 1938</p>
+<p class="ex-entry">At Evian, T. W. White speaks for Australia on refugees.</p>
+<p class="src">From the chapter “The Holocaust, and what Australia knew, 1938–1945”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>About 7,000 to 8,000 Jewish refugees reached Australia between 1933 and 1939.</blockquote><p class="src">In the book’s words, from the chapter “The Holocaust, and what Australia knew, 1938–1945”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/holocaust-case/" target="_blank" rel="noopener">Open the cold case: The Holocaust, and what Australia knew, 1938–1945 →</a></p>
+</article>
+<article class="exhibit" id="ex-8">
+<p class="eyebrow ex-no">Exhibit B3-08</p>
+<p class="ex-date">1 December 1938</p>
+<p class="ex-entry">John McEwen tells the House that Australia would “assist to the extent of receiving up to 15,000 refugees over a term of three years.”</p>
+<p class="src">From the chapter “The Holocaust, and what Australia knew, 1938–1945”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>About 7,000 to 8,000 Jewish refugees reached Australia between 1933 and 1939.</blockquote><p class="src">In the book’s words, from the chapter “The Holocaust, and what Australia knew, 1938–1945”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/holocaust-case/" target="_blank" rel="noopener">Open the cold case: The Holocaust, and what Australia knew, 1938–1945 →</a></p>
+</article>
+<article class="exhibit" id="ex-9">
+<p class="eyebrow ex-no">Exhibit B3-09</p>
+<p class="ex-date">19 November 1941</p>
+<p class="ex-entry">HMAS Sydney, the most famous ship in the Royal Australian Navy, meets the German raider Kormoran — disguised as the Dutch freighter Straat Malakka — off Shark Bay. Both ships sink. All 645 of Sydney’s crew are lost, and no Australian lives to tell what happened.</p>
+<p class="src">From the chapter “The Ship That Was Lost”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>On 19 November 1941, the most famous ship in the Royal Australian Navy met a stranger in the Indian Ocean, off Shark Bay.</blockquote><p class="src">In the book’s words, from the chapter “The Ship That Was Lost”.</p></details>
+</article>
+<article class="exhibit" id="ex-10">
+<p class="eyebrow ex-no">Exhibit B3-10</p>
+<p class="ex-date">December 1941</p>
+<p class="ex-entry">Over Pearl Harbour in Hawaii, a Japanese pilot radios three words: Tora. Tora. Tora. Japan has attacked the American fleet, the Pacific is at war, and by nightfall the news has gone around the world by wireless.</p>
+<p class="src">From the chapter “Ringed with Menace”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>The first voice of the war was a pilot’s. Three words, sent by radio from a plane over Hawaii on a Sunday morning: Tora. Tora. Tora.</blockquote><p class="src">In the book’s words, from the chapter “Ringed with Menace”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/war-in-the-pacific/" target="_blank" rel="noopener">Open the companion app: War in the Pacific →</a></p>
+</article>
+<article class="exhibit" id="ex-11">
+<p class="eyebrow ex-no">Exhibit B3-11</p>
+<p class="ex-date">December 1941</p>
+<p class="ex-entry">Japanese soldiers come ashore in Malaya and move south down the peninsula, faster than anyone believed men could move through jungle — on bicycles, along roads the defenders had left open.</p>
+<p class="src">From the chapter “Ringed with Menace”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>Japanese soldiers were ashore and moving south down the peninsula, faster than anyone believed men could move through jungle — on bicycles, along roads the defenders had left open.</blockquote><p class="src">In the book’s words, from the chapter “Ringed with Menace”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/war-in-the-pacific/" target="_blank" rel="noopener">Open the companion app: War in the Pacific →</a></p>
+</article>
+<article class="exhibit" id="ex-12">
+<p class="eyebrow ex-no">Exhibit B3-12</p>
+<p class="ex-date">January 1942</p>
+<p class="ex-entry">The Japanese land at Rabaul. The garrison’s last messages go out over a failing set; then the signal fades, and Rabaul goes silent. A thousand Australians are gone with it.</p>
+<p class="src">From the chapter “Ringed with Menace”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>When the Japanese landed at Rabaul in January 1942, the garrison’s last messages went out over a failing set. Then the signal faded, and Rabaul went silent.</blockquote><p class="src">In the book’s words, from the chapter “Ringed with Menace”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/war-in-the-pacific/" target="_blank" rel="noopener">Open the companion app: War in the Pacific →</a></p>
+</article>
+<article class="exhibit" id="ex-13">
+<p class="eyebrow ex-no">Exhibit B3-13</p>
+<p class="ex-date">January 1942</p>
+<p class="ex-entry">All through January, the wireless carries one instruction: hold. Singapore is the fortress, the shield. If Singapore holds, Australia is safe behind it.</p>
+<p class="src">From the chapter “Ringed with Menace”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>Singapore was the fortress. Singapore was the shield. If Singapore held, Australia was safe behind it.</blockquote><p class="src">In the book’s words, from the chapter “Ringed with Menace”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/war-in-the-pacific/" target="_blank" rel="noopener">Open the companion app: War in the Pacific →</a></p>
+</article>
+<article class="exhibit" id="ex-14">
+<p class="eyebrow ex-no">Exhibit B3-14</p>
+<p class="ex-date">15 February 1942</p>
+<p class="ex-entry">Singapore surrenders. Eighty thousand troops are taken, fifteen thousand of them Australian. The shield is gone, and the road south is open.</p>
+<p class="src">From the chapter “Ringed with Menace”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>On 15 February 1942 the fortress surrendered. Eighty thousand troops. Fifteen thousand of them Australian.</blockquote><p class="src">In the book’s words, from the chapter “Ringed with Menace”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/war-in-the-pacific/" target="_blank" rel="noopener">Open the companion app: War in the Pacific →</a></p>
+</article>
+<article class="exhibit" id="ex-15">
+<p class="eyebrow ex-no">Exhibit B3-15</p>
+<p class="ex-date">February 1942</p>
+<p class="ex-entry">Four days after Singapore falls, bombers raid Darwin — the first bombs to fall on Australian soil. A warning radioed from Bathurst Island had reached Darwin and was not believed in time. More than 230 people are killed.</p>
+<p class="src">From the chapter “Ringed with Menace”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>Ten minutes later Darwin was calling through the smoke: ships sinking, the wharf in the sea, more than 230 dead.</blockquote><p class="src">In the book’s words, from the chapter “Ringed with Menace”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/war-in-the-pacific/" target="_blank" rel="noopener">Open the companion app: War in the Pacific →</a></p>
+</article>
+<article class="exhibit" id="ex-16">
+<p class="eyebrow ex-no">Exhibit B3-16</p>
+<p class="ex-date">February 1942</p>
+<p class="ex-entry">The call goes out to the missions and settlements of the north: how soon can you be ready to leave? At Croker Island, a sister gathers up ninety-five children — most of them Aboriginal children taken from their families — and walks them out across Arnhem Land, ahead of the war.</p>
+<p class="src">From the chapter “Ringed with Menace”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>At Croker Island, the message meant a sister gathering up ninety-five children — most of them Aboriginal children taken from their families — and walking them out ahead of the war, across Arnhem Land.</blockquote><p class="src">In the book’s words, from the chapter “Ringed with Menace”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/war-in-the-pacific/" target="_blank" rel="noopener">Open the companion app: War in the Pacific →</a></p>
+</article>
+<article class="exhibit" id="ex-17">
+<p class="eyebrow ex-no">Exhibit B3-17</p>
+<p class="ex-date">3 March 1942</p>
+<p class="ex-entry">Broome is attacked from the air. In fifteen minutes, the flying boats crowded on Roebuck Bay, full of Dutch families fleeing Java, are destroyed. At least eighty-eight people are killed, many of them women and children.</p>
+<p class="src">From the chapter “Ringed with Menace”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>On 3 March the flying boats sat crowded on Roebuck Bay, full of Dutch families fleeing Java, and the Zeros came in low over the water.</blockquote><p class="src">In the book’s words, from the chapter “Ringed with Menace”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/war-in-the-pacific/" target="_blank" rel="noopener">Open the companion app: War in the Pacific →</a></p>
+</article>
+<article class="exhibit" id="ex-18">
+<p class="eyebrow ex-no">Exhibit B3-18</p>
+<p class="ex-date">May 1942</p>
+<p class="ex-entry">In rooms in Melbourne and Brisbane, listeners pull a Japanese plan out of the air: an invasion fleet is sailing for Port Moresby. For the first time, the fleet is met. The Coral Sea turns the invasion back.</p>
+<p class="src">From the chapter “Ringed with Menace”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>They heard the invasion fleet sailing for Port Moresby before it arrived — and for the first time, the fleet was met. The Coral Sea turned the invasion back.</blockquote><p class="src">In the book’s words, from the chapter “Ringed with Menace”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/war-in-the-pacific/" target="_blank" rel="noopener">Open the companion app: War in the Pacific →</a></p>
+</article>
+<article class="exhibit" id="ex-19">
+<p class="eyebrow ex-no">Exhibit B3-19</p>
+<p class="ex-date">May 1942</p>
+<p class="ex-entry">On the last night of May, three Japanese midget submarines come into Sydney Harbour in silence, under the ferries. Twenty-one sailors die asleep aboard the Kuttabul. A week later, the mother submarines shell Sydney and Newcastle.</p>
+<p class="src">From the chapter “Ringed with Menace”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>Three midget submarines had come into the harbour in silence, under the ferries. Twenty-one sailors died asleep aboard the Kuttabul.</blockquote><p class="src">In the book’s words, from the chapter “Ringed with Menace”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/war-in-the-pacific/" target="_blank" rel="noopener">Open the companion app: War in the Pacific →</a></p>
+</article>
+<article class="exhibit" id="ex-20">
+<p class="eyebrow ex-no">Exhibit B3-20</p>
+<p class="ex-date">July 1942</p>
+<p class="ex-entry">The Japanese land at Buna and Gona, in Papua, and start over the mountains toward Port Moresby. At Milne Bay, Australian soldiers stop the Japanese on the ground — Japan’s first land defeat of the war.</p>
+<p class="src">From the chapter “Ringed with Menace”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>In July the Japanese landed at Buna and Gona and started over the mountains toward it.</blockquote><p class="src">In the book’s words, from the chapter “Ringed with Menace”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/war-in-the-pacific/" target="_blank" rel="noopener">Open the companion app: War in the Pacific →</a></p>
+</article>
+<article class="exhibit" id="ex-21">
+<p class="eyebrow ex-no">Exhibit B3-21</p>
+<p class="ex-date">1942</p>
+<p class="ex-entry">On the Kokoda Track, the militia boys at Isurava hold for four days, outnumbered, while the carriers bring the wounded down out of the mist. The enemy, starving at the end of his own supply line, is fought back over every ridge to the sea.</p>
+<p class="src">From the chapter “Ringed with Menace”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>The militia boys at Isurava, outnumbered, holding four days.</blockquote><p class="src">In the book’s words, from the chapter “Ringed with Menace”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/war-in-the-pacific/" target="_blank" rel="noopener">Open the companion app: War in the Pacific →</a></p>
+</article>
+<article class="exhibit" id="ex-22">
+<p class="eyebrow ex-no">Exhibit B3-22</p>
+<p class="ex-date">17–18 December 1942</p>
+<p class="ex-entry">Allied governments issue a joint declaration on the extermination of the Jews in German-occupied Europe. The Argus prints a front-page report the next day, 18 December.</p>
+<p class="src">From the chapter “The Holocaust, and what Australia knew, 1938–1945”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>On 17 December 1942 the Allied governments issued a joint declaration.</blockquote><p class="src">In the book’s words, from the chapter “The Holocaust, and what Australia knew, 1938–1945”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/holocaust-case/" target="_blank" rel="noopener">Open the cold case: The Holocaust, and what Australia knew, 1938–1945 →</a></p>
+</article>
+<article class="exhibit" id="ex-23">
+<p class="eyebrow ex-no">Exhibit B3-23</p>
+<p class="ex-date">12 May 1943</p>
+<p class="ex-entry">The hospital ship Centaur leaves Sydney unescorted, bound north, with crew and medical staff and no patients.</p>
+<p class="src">From the chapter “The hospital ship Centaur, 14 May 1943”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>She had left Sydney unescorted on 12 May, bound north, carrying her crew and medical staff, including members of the 2/12th Field Ambulance, and no patients.</blockquote><p class="src">In the book’s words, from the chapter “The hospital ship Centaur, 14 May 1943”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/centaur-case/" target="_blank" rel="noopener">Open the cold case: Sister Ellen Savage and the hospital ship Centaur, 1943 →</a></p>
+</article>
+<article class="exhibit" id="ex-24">
+<p class="eyebrow ex-no">Exhibit B3-24</p>
+<p class="ex-date">14 May 1943</p>
+<p class="ex-entry">At 4.10 a.m., the Centaur is sunk off the Queensland coast. The Memorial uses 332 on board and 64 survivors.</p>
+<p class="src">From the chapter “The hospital ship Centaur, 14 May 1943”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>The Memorial uses 332 on board and 64 survivors.</blockquote><p class="src">In the book’s words, from the chapter “The hospital ship Centaur, 14 May 1943”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/centaur-case/" target="_blank" rel="noopener">Open the cold case: Sister Ellen Savage and the hospital ship Centaur, 1943 →</a></p>
+</article>
+<article class="exhibit" id="ex-25">
+<p class="eyebrow ex-no">Exhibit B3-25</p>
+<p class="ex-date">19–20 May 1943</p>
+<p class="ex-entry">Ellen Savage is interviewed in the Newcastle Morning Herald and Miners’ Advocate (19 May). The Advocate (Burnie) reports Curtin’s protest the next day.</p>
+<p class="src">From the chapter “The hospital ship Centaur, 14 May 1943”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>At 4.10 in the morning on 14 May 1943, a marked hospital ship was sunk off the Queensland coast.</blockquote><p class="src">In the book’s words, from the chapter “The hospital ship Centaur, 14 May 1943”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/centaur-case/" target="_blank" rel="noopener">Open the cold case: Sister Ellen Savage and the hospital ship Centaur, 1943 →</a></p>
+</article>
+<article class="exhibit" id="ex-26">
+<p class="eyebrow ex-no">Exhibit B3-26</p>
+<p class="ex-date">11 August 1944</p>
+<p class="ex-entry">The Australian Jewish News in Melbourne prints a report, received via London, headed “Inside Details Of The Mass Slaughter In Oswiecim.”</p>
+<p class="src">From the chapter “The Holocaust, and what Australia knew, 1938–1945”.</p>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/holocaust-case/" target="_blank" rel="noopener">Open the cold case: The Holocaust, and what Australia knew, 1938–1945 →</a></p>
+</article>
+<article class="exhibit" id="ex-27">
+<p class="eyebrow ex-no">Exhibit B3-27</p>
+<p class="ex-date">25 August 1944</p>
+<p class="ex-entry">The London Gazette records the award of the George Medal to Ellen Savage, NFX.76584.</p>
+<p class="src">From the chapter “The hospital ship Centaur, 14 May 1943”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>The London Gazette, when it later recorded her George Medal, names her Ellen.</blockquote><p class="src">In the book’s words, from the chapter “The hospital ship Centaur, 14 May 1943”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/centaur-case/" target="_blank" rel="noopener">Open the cold case: Sister Ellen Savage and the hospital ship Centaur, 1943 →</a></p>
+</article>
+<article class="exhibit" id="ex-28">
+<p class="eyebrow ex-no">Exhibit B3-28</p>
+<p class="ex-date">26 July 1945</p>
+<p class="ex-entry">The United States, Britain and China issue the Potsdam Declaration, calling on Japan to surrender.</p>
+<p class="src">From the chapter “The atomic bomb and the end of the war, August 1945”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>On 26 July 1945 the United States, Britain and China issued the Potsdam Declaration, calling on Japan to surrender.</blockquote><p class="src">In the book’s words, from the chapter “The atomic bomb and the end of the war, August 1945”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/atomic-bomb-case/" target="_blank" rel="noopener">Open the cold case: The atomic bomb and the end of the war, August 1945 →</a></p>
+</article>
+<article class="exhibit" id="ex-29">
+<p class="eyebrow ex-no">Exhibit B3-29</p>
+<p class="ex-date">6 August 1945</p>
+<p class="ex-entry">The United States drops an atomic bomb on Hiroshima. Truman issues a public statement the same day.</p>
+<p class="src">From the chapter “The atomic bomb and the end of the war, August 1945”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>The day before, the United States had dropped an atomic bomb on a Japanese city.</blockquote><p class="src">In the book’s words, from the chapter “The atomic bomb and the end of the war, August 1945”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/atomic-bomb-case/" target="_blank" rel="noopener">Open the cold case: The atomic bomb and the end of the war, August 1945 →</a></p>
+</article>
+<article class="exhibit" id="ex-30">
+<p class="eyebrow ex-no">Exhibit B3-30</p>
+<p class="ex-date">7 August 1945</p>
+<p class="ex-entry">The Sydney Morning Herald reports the bombing of Hiroshima, the only Australian newspaper to do so that day. Its report says nothing of the dead or the damage.</p>
+<p class="src">From the chapter “The atomic bomb and the end of the war, August 1945”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>The Sydney Morning Herald was the only Australian newspaper to report Hiroshima that day.</blockquote><p class="src">In the book’s words, from the chapter “The atomic bomb and the end of the war, August 1945”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/atomic-bomb-case/" target="_blank" rel="noopener">Open the cold case: The atomic bomb and the end of the war, August 1945 →</a></p>
+</article>
+<article class="exhibit" id="ex-31">
+<p class="eyebrow ex-no">Exhibit B3-31</p>
+<p class="ex-date">8–9 August 1945</p>
+<p class="ex-entry">The Soviet Union declares war on Japan (8 August) and invades Japanese-held Manchuria (9 August). A second atomic bomb is dropped on Nagasaki on 9 August.</p>
+<p class="src">From the chapter “The atomic bomb and the end of the war, August 1945”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>On 8 August the Soviet Union declared war on Japan, and on 9 August it invaded Japanese-held Manchuria.</blockquote><p class="src">In the book’s words, from the chapter “The atomic bomb and the end of the war, August 1945”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/atomic-bomb-case/" target="_blank" rel="noopener">Open the cold case: The atomic bomb and the end of the war, August 1945 →</a></p>
+</article>
+<article class="exhibit" id="ex-32">
+<p class="eyebrow ex-no">Exhibit B3-32</p>
+<p class="ex-date">15 August and 2 September 1945</p>
+<p class="ex-entry">Japan announces its surrender on 15 August. The formal instrument of surrender is signed on 2 September.</p>
+<p class="src">From the chapter “The atomic bomb and the end of the war, August 1945”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>The formal instrument of surrender was signed on 2 September 1945.</blockquote><p class="src">In the book’s words, from the chapter “The atomic bomb and the end of the war, August 1945”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/atomic-bomb-case/" target="_blank" rel="noopener">Open the cold case: The atomic bomb and the end of the war, August 1945 →</a></p>
+</article>
+<article class="exhibit" id="ex-33">
+<p class="eyebrow ex-no">Exhibit B3-33</p>
+<p class="ex-date">1 July 1946</p>
+<p class="ex-entry">The United States Strategic Bombing Survey publishes its Summary Report (Pacific War), including the opinion quoted in this book, on page 26 of the 1946 printing.</p>
+<p class="src">From the chapter “The atomic bomb and the end of the war, August 1945”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>In June 1945 a committee chaired by James Franck, reporting to the United States Secretary of War, advised that using nuclear bombs for an early, unannounced attack against Japan was inadvisable.</blockquote><p class="src">In the book’s words, from the chapter “The atomic bomb and the end of the war, August 1945”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/atomic-bomb-case/" target="_blank" rel="noopener">Open the cold case: The atomic bomb and the end of the war, August 1945 →</a></p>
+</article>
+<article class="exhibit" id="ex-34">
+<p class="eyebrow ex-no">Exhibit B3-34</p>
+<p class="ex-date">1956–1963</p>
+<p class="ex-entry">Britain tests atomic weapons at Maralinga, in South Australia. Anangu people are removed from their lands to Yalata; some families travelling through their country are exposed to fallout.</p>
+<p class="src">From the chapter “The atomic bomb and the end of the war, August 1945”.</p>
+<details class="words"><summary>In the book’s words</summary><blockquote>Eleven years later Britain began testing atomic weapons on Australian soil, at Maralinga in South Australia, and the tests ran from 1956 to 1963.</blockquote><p class="src">In the book’s words, from the chapter “The atomic bomb and the end of the war, August 1945”.</p></details>
+<p class="ex-link"><a class="btn alt" href="https://robmac10.github.io/atomic-bomb-case/" target="_blank" rel="noopener">Open the cold case: The atomic bomb and the end of the war, August 1945 →</a></p>
+</article>
+</div></section>
+  
+</section>
+<section id="cases" role="tabpanel" aria-labelledby="tab-cases" class="panel">
+  <p class="eyebrow">The cold cases</p>
+  <h2>Open a cold case</h2>
+  <p>Each cold case is its own app. These are the ones the timeline cards link to. 1 of the 34 cards have no app of their own.</p>
+  <div class="case-grid"><div class="box case-card"><p class="label">Cold case</p><h3>The 1916 and 1917 conscription votes</h3><p class="note">Exhibits on the timeline: B3-01, B3-02, B3-03, B3-04, B3-05, B3-06 (6)</p><p><a class="btn" href="https://robmac10.github.io/conscription-case/" target="_blank" rel="noopener">Open →</a></p></div><div class="box case-card"><p class="label">Cold case</p><h3>The Holocaust, and what Australia knew, 1938–1945</h3><p class="note">Exhibits on the timeline: B3-07, B3-08, B3-22, B3-26 (4)</p><p><a class="btn" href="https://robmac10.github.io/holocaust-case/" target="_blank" rel="noopener">Open →</a></p></div><div class="box case-card"><p class="label">Companion app</p><h3>War in the Pacific</h3><p class="note">Exhibits on the timeline: B3-10, B3-11, B3-12, B3-13, B3-14, B3-15, B3-16, B3-17, B3-18, B3-19, B3-20, B3-21 (12)</p><p><a class="btn" href="https://robmac10.github.io/war-in-the-pacific/" target="_blank" rel="noopener">Open →</a></p></div><div class="box case-card"><p class="label">Cold case</p><h3>Sister Ellen Savage and the hospital ship Centaur, 1943</h3><p class="note">Exhibits on the timeline: B3-23, B3-24, B3-25, B3-27 (4)</p><p><a class="btn" href="https://robmac10.github.io/centaur-case/" target="_blank" rel="noopener">Open →</a></p></div><div class="box case-card"><p class="label">Cold case</p><h3>The atomic bomb and the end of the war, August 1945</h3><p class="note">Exhibits on the timeline: B3-28, B3-29, B3-30, B3-31, B3-32, B3-33, B3-34 (7)</p><p><a class="btn" href="https://robmac10.github.io/atomic-bomb-case/" target="_blank" rel="noopener">Open →</a></p></div></div>
+</section>
+<section id="finding" role="tabpanel" aria-labelledby="tab-finding" class="panel">
+  <div class="tools">
+    <button type="button" class="btn" id="print-fd">Print my finding</button>
+    <button type="button" class="btn quiet" id="clear">Clear my answers</button>
+    <span class="note">Answers are saved on this device only.</span>
+  </div>
+  <article class="finding-simple" id="finding-sheet">
+    <p class="eyebrow">My finding</p>
+    <h2>Which event would you reopen first?</h2>
+    <p>There is no answer at the back. Write only what the timeline can support. Do not invent what it does not say.</p>
+    <label class="field" for="f-event">The exhibit I would reopen first:</label>
+    <select id="f-event" data-key="event"><option value="">Choose an exhibit…</option>
+<option value="1">B3-01 · 14 September 1916</option>
+<option value="2">B3-02 · 18 September 1916</option>
+<option value="3">B3-03 · 28 October 1916</option>
+<option value="4">B3-04 · 19 December 1916</option>
+<option value="5">B3-05 · 10 November 1917</option>
+<option value="6">B3-06 · 20 December 1917</option>
+<option value="7">B3-07 · 7 July 1938</option>
+<option value="8">B3-08 · 1 December 1938</option>
+<option value="9">B3-09 · 19 November 1941</option>
+<option value="10">B3-10 · December 1941</option>
+<option value="11">B3-11 · December 1941</option>
+<option value="12">B3-12 · January 1942</option>
+<option value="13">B3-13 · January 1942</option>
+<option value="14">B3-14 · 15 February 1942</option>
+<option value="15">B3-15 · February 1942</option>
+<option value="16">B3-16 · February 1942</option>
+<option value="17">B3-17 · 3 March 1942</option>
+<option value="18">B3-18 · May 1942</option>
+<option value="19">B3-19 · May 1942</option>
+<option value="20">B3-20 · July 1942</option>
+<option value="21">B3-21 · 1942</option>
+<option value="22">B3-22 · 17–18 December 1942</option>
+<option value="23">B3-23 · 12 May 1943</option>
+<option value="24">B3-24 · 14 May 1943</option>
+<option value="25">B3-25 · 19–20 May 1943</option>
+<option value="26">B3-26 · 11 August 1944</option>
+<option value="27">B3-27 · 25 August 1944</option>
+<option value="28">B3-28 · 26 July 1945</option>
+<option value="29">B3-29 · 6 August 1945</option>
+<option value="30">B3-30 · 7 August 1945</option>
+<option value="31">B3-31 · 8–9 August 1945</option>
+<option value="32">B3-32 · 15 August and 2 September 1945</option>
+<option value="33">B3-33 · 1 July 1946</option>
+<option value="34">B3-34 · 1956–1963</option>
+    </select>
+    <label class="field" for="f-reason">My reason:</label>
+    <textarea id="f-reason" data-key="reason" rows="7" maxlength="4000" placeholder="Write your reason here…"></textarea>
+    <label class="field" for="f-unsettled">What the record does not settle:</label>
+    <textarea id="f-unsettled" data-key="unsettled" rows="5" maxlength="4000" placeholder="Write it here…"></textarea>
+  </article>
+</section>
+</main>
+<footer class="wrap">
+  <p>From the timeline in <i>Ringed with Menace</i>, Book Three of Reopen the Record. Where a date is disputed, it is shown here as the book shows it.</p>
+  <p class="note">Companion case apps at robmac10.github.io.</p>
 </footer>
-</div>
 <script>
-function toggleDetail(btn) {
-  var d = btn.parentElement.querySelector('.detail');
-  var open = d.classList.toggle('open');
-  btn.textContent = open ? 'Hide the chapter lines \u25b2' : 'Read more from the chapter \u25bc';
-  btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-}
-function expandAll() {
-  document.querySelectorAll('.detail').forEach(function(d){ d.classList.add('open'); });
-  document.querySelectorAll('.more').forEach(function(b){ b.textContent = 'Hide the chapter lines \u25b2'; b.setAttribute('aria-expanded','true'); });
-}
-function collapseAll() {
-  document.querySelectorAll('.detail').forEach(function(d){ d.classList.remove('open'); });
-  document.querySelectorAll('.more').forEach(function(b){ b.textContent = 'Read more from the chapter \u25bc'; b.setAttribute('aria-expanded','false'); });
-}
-function printAll() { expandAll(); window.print(); }
+(function(){
+  document.documentElement.classList.add('js');
+  var KEY="rtr-ringed-with-menace-timeline-finding-v1";
+  var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+  var panels={timeline:document.getElementById('timeline'),cases:document.getElementById('cases'),finding:document.getElementById('finding')};
+  function show(n,scroll){ if(!panels[n]) n='timeline';
+    Object.keys(panels).forEach(function(k){panels[k].classList.toggle('active',k===n);});
+    tabs.forEach(function(t){t.setAttribute('aria-selected',String(t.dataset.tab===n));});
+    if(scroll&&history.replaceState) history.replaceState(null,'','#'+n); }
+  tabs.forEach(function(t){t.addEventListener('click',function(){show(t.dataset.tab,true);});});
+  function fromHash(){ var h=(location.hash||'').slice(1); if(panels[h]) show(h); else if(h&&document.getElementById(h)) {show('timeline'); document.getElementById(h).scrollIntoView();} else show('timeline'); }
+  window.addEventListener('hashchange',fromHash); fromHash();
+  var ds=function(o){document.querySelectorAll('#timeline details.words').forEach(function(d){d.open=o;});};
+  document.getElementById('open-all').onclick=function(){ds(true);};
+  document.getElementById('close-all').onclick=function(){ds(false);};
+  document.getElementById('print-tl').onclick=function(){ds(true);document.body.dataset.print='timeline';window.print();};
+  document.getElementById('print-fd').onclick=function(){document.body.dataset.print='finding';window.print();};
+  window.addEventListener('afterprint',function(){delete document.body.dataset.print;});
+  var f=document.querySelectorAll('[data-key]'), st={};
+  try{st=JSON.parse(localStorage.getItem(KEY)||'{}');}catch(e){}
+  f.forEach(function(el){ if(st[el.dataset.key]) el.value=st[el.dataset.key];
+    el.addEventListener('input',function(){st[el.dataset.key]=el.value; try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){} }); });
+  document.getElementById('clear').onclick=function(){ if(confirm('Clear your answers on this device?')){ f.forEach(function(el){el.value='';}); st={}; try{localStorage.removeItem(KEY);}catch(e){} } };
+})();
 </script>
 </body>
 </html>
