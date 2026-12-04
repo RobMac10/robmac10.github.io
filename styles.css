@@ -34,6 +34,7 @@ section.wrap{padding-top:44px;padding-bottom:44px}
 .featured{display:grid;gap:24px}
 .featured .cover img{display:block;width:100%;max-width:340px;height:auto;margin:0 auto;box-shadow:0 6px 20px rgba(0,0,0,.35)}
 .card .cover img{display:block;width:100%;max-width:200px;height:auto;margin:0 0 14px;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.featured+.featured{margin-top:40px;padding-top:32px;border-top:1px solid var(--rule)}
 .links{list-style:none;padding:0;margin:14px 0 8px}
 .links li{display:inline}
 .intro{max-width:46em}
