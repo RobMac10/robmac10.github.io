@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
-<meta name="version" content="2026-12-03a">
+<meta name="version" content="2026-12-04h">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
@@ -111,6 +111,14 @@ input[type=range]{width:100%;accent-color:#7a3b1e;min-height:44px}
 .verdict button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
 .listen{border:1px dashed var(--line);border-radius:10px;padding:10px 14px;margin:10px 0;font-size:.92rem;color:var(--muted)}
 </style>
+<style id="hero-img-css">
+.hero-img{margin:1.1rem auto 1.3rem;max-width:960px;padding:0 16px;box-sizing:border-box}
+.hero-img.hero-in{padding:0;max-width:none}
+#hero-img img{display:block;width:100%;height:auto;max-width:100%;max-height:min(60vh,440px);object-fit:contain;margin:0 auto;background:rgba(127,127,127,.14);border-radius:6px;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.hero-img figcaption{font:.84rem/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;margin-top:.5rem;color:inherit;opacity:.88}
+.hero-img figcaption a{color:inherit;text-decoration:underline}
+@media print{#hero-img img{max-height:8cm;box-shadow:none}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -118,6 +126,11 @@ input[type=range]{width:100%;accent-color:#7a3b1e;min-height:44px}
 <h1>How can you claim a whole continent you have never seen — from people who were already there?</h1>
 <p class="age">Readers 11+</p>
 <p class="sub">Britain Claims Australia, 1770–1829. A cold case from <em>Once Upon a Deep Time</em>, Book One of Reopen the Record. The case words are the book’s own. This app adds a map you can move through, the 1788 settlement sketch to zoom into, and a clue board.</p>
+<figure class="hero-img hero-in" id="hero-img">
+  <img src="assets/hero-britain-claims-case.jpg?v=20261204h" width="1400" height="1026" alt="An old hand-coloured map of a harbour and cove, with small ships drawn in the water, a shoreline, and numbered buildings, tents and gardens marked on the land, with a key of references underneath." fetchpriority="high" decoding="async">
+  <figcaption><span class="hero-lead">The 1788 sketch of the first settlement at Sydney Cove, the one you can zoom into below.</span> Attributed to Francis Fowkes, 1788 (published London: R. Cribb, 1789), Settlement at Port Jackson, Sydney Harbour, listing the eleven ships of the First Fleet (hand-coloured engraving). Mitchell Library, State Library of New South Wales. <a href="https://commons.wikimedia.org/wiki/File:Sydney_Cove_Port_Jackson_1788_Fowkes.jpg" target="_blank" rel="noopener">Source page ↗</a>. Public domain.</figcaption>
+</figure>
+
 <div class="topbar"><span class="small"><a href="https://robmac10.github.io/start-here/">Start here: all four books</a> · <a href="https://robmac10.github.io/deep-time-timeline/">Book One timeline</a></span>
 <div class="toggle"><span id="easy-label">Easy-read — larger text</span><button type="button" id="easyBtn" aria-pressed="false" aria-labelledby="easy-label">Turn on</button></div></div>
 
