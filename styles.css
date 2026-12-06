@@ -35,7 +35,7 @@ section.wrap{padding-top:44px;padding-bottom:44px}
 .featured .cover img{display:block;width:100%;max-width:340px;height:auto;margin:0 auto;box-shadow:0 6px 20px rgba(0,0,0,.35)}
 .card .cover img{display:block;width:100%;max-width:200px;height:auto;margin:0 0 14px;box-shadow:0 6px 20px rgba(0,0,0,.35)}
 .featured+.featured{margin-top:40px;padding-top:32px;border-top:1px solid var(--rule)}
-.links{list-style:none;padding:0;margin:14px 0 8px}
+.links{list-style:none;padding:0;margin:14px 0 8px;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
 .links li{display:inline}
 .intro{max-width:46em}
 .cards{display:grid;gap:22px;margin-top:20px}
@@ -138,6 +138,7 @@ nav a[aria-current="page"]{text-decoration:underline;text-underline-offset:6px;t
 /* Coming soon series groups */
 .group-h{font-size:clamp(22px,5.5vw,28px);font-weight:normal;margin:0 0 10px}
 #series .series-group{margin-top:40px;padding-top:32px;border-top:1px solid var(--rule)}
+#series > .series-group:first-of-type{margin-top:16px;padding-top:0;border-top:0}
 
 #reopen .cards{margin-top:16px;margin-bottom:16px}
 @media(min-width:760px){#reopen .cards{grid-template-columns:repeat(2,1fr)}}
