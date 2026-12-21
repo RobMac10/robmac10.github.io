@@ -147,3 +147,25 @@ nav a[aria-current="page"]{text-decoration:underline;text-underline-offset:6px;t
 /* ---- First Steps promo video ---- */
 .featured .cover .promo{margin:0 auto;max-width:340px}
 .featured .cover .promo video{display:block;width:100%;height:auto;background:#2b2118;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+
+/* ---- Historical Hindsights public teaser ---- */
+.hh-teaser{display:grid;gap:28px;align-items:start;margin-top:16px}
+.hh-video{margin:0 auto;max-width:300px;width:100%}
+.hh-video video{display:block;width:100%;height:auto;border-radius:18px;background:#07122a;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.hh-text h3{margin-top:0}
+.hh-cover{display:block;width:150px;height:auto;margin:0 0 16px;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+@media(min-width:760px){.hh-teaser{grid-template-columns:300px 1fr;gap:44px}}
+
+/* ---- Private showcase ---- */
+.private-banner{background:#6b2a1f;color:#fbeede;text-align:center;padding:8px 16px;font-size:15px}
+.pv-list{list-style:none;padding:0;margin:0;display:grid;gap:22px}
+.pv-item{display:grid;grid-template-columns:96px 1fr;gap:18px;align-items:start;padding:16px;border:1px solid var(--rule);border-radius:8px;background:rgba(255,255,255,.35)}
+.pv-item img{display:block;width:100%;height:auto;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+.pv-item.noimg{grid-template-columns:1fr}
+.pv-item h3{margin:0 0 4px}
+.pv-item .links{margin-top:10px}
+.pv-group{margin-top:44px}
+.pv-url{font-size:14px;word-break:break-all;opacity:.8}
+.pv-video{margin:0;max-width:220px}
+.pv-video video{display:block;width:100%;height:auto;border-radius:14px;background:#07122a}
+@media(min-width:760px){.pv-list{grid-template-columns:repeat(2,1fr)}}
