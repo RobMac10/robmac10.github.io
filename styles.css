@@ -143,3 +143,7 @@ nav a[aria-current="page"]{text-decoration:underline;text-underline-offset:6px;t
 #reopen .cards{margin-top:16px;margin-bottom:16px}
 @media(min-width:760px){#reopen .cards{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:1000px){#reopen .cards{grid-template-columns:repeat(4,1fr)}}
+
+/* ---- First Steps promo video ---- */
+.featured .cover .promo{margin:22px auto 0;max-width:340px}
+.featured .cover .promo video{display:block;width:100%;height:auto;background:#2b2118;box-shadow:0 6px 20px rgba(0,0,0,.35)}
