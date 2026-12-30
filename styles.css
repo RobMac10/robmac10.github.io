@@ -155,6 +155,8 @@ nav a[aria-current="page"]{text-decoration:underline;text-underline-offset:6px;t
 .hh-text h3{margin-top:0}
 .hh-cover{display:block;width:150px;height:auto;margin:0 0 16px;box-shadow:0 4px 14px rgba(0,0,0,.3)}
 @media(min-width:760px){.hh-teaser{grid-template-columns:300px 1fr;gap:44px}}
+.rtr-teaser{margin-top:36px}
+.rtr-teaser .hh-text{align-self:center}
 
 /* ---- Private showcase ---- */
 .private-banner{background:#6b2a1f;color:#fbeede;text-align:center;padding:8px 16px;font-size:15px}
