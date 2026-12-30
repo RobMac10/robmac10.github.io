@@ -177,3 +177,29 @@ nav a[aria-current="page"]{text-decoration:underline;text-underline-offset:6px;t
 .pv-video{margin:0;max-width:220px}
 .pv-video video{display:block;width:100%;height:auto;border-radius:14px;background:#07122a}
 @media(min-width:760px){.pv-list{grid-template-columns:repeat(2,1fr)}}
+
+/* ---- Published book cards on the homepage ---- */
+.pub-cards{grid-template-columns:1fr}
+.pub-card{display:flex;flex-direction:column}
+.pub-card .cover{display:block;margin:0 0 14px}
+.pub-card .cover img{display:block;width:100%;max-width:220px;height:auto;margin:0 auto;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.pub-card h3{font-size:clamp(20px,4.8vw,23px);line-height:1.25;margin:0 0 4px}
+.pub-card h3 a{color:var(--ink);text-decoration:none}
+.pub-card h3 a:hover{text-decoration:underline;color:var(--red)}
+.pub-card .sub{font-size:16px;margin-bottom:10px}
+.pub-card .links{margin-top:auto;padding-top:6px}
+.pub-card .btn{font-size:16px;padding:10px 14px}
+.pub-cards+.series-companion{margin-top:32px}
+@media(min-width:600px){.pub-cards{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:900px){.pub-cards{grid-template-columns:repeat(3,1fr)}}
+
+/* ---- Separate book pages ---- */
+.book-band{padding-top:28px}
+.back-top{margin:0 0 26px}
+.back-btn{font-size:18px;padding:12px 22px}
+h1.book-title{font-size:clamp(24px,5.5vw,32px);line-height:1.2;margin:0 0 4px;font-weight:bold;letter-spacing:0}
+.book-page .fs-app-teaser{margin-top:36px}
+.book-nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 16px;margin-top:40px;padding-top:28px;border-top:1px solid var(--rule)}
+.book-nav .prev-next{display:flex;flex-wrap:wrap;gap:8px}
+.book-nav .btn{margin:0}
+
