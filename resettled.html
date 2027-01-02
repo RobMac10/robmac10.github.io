@@ -8,6 +8,16 @@
 <meta name="theme-color" content="#2b2118">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232b2118'/%3E%3Cpath d='M6 24 L16 8 L26 24' stroke='%23f1e6cc' stroke-width='3' fill='none'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css?v=20261230c">
+<style>
+/* ---- Resettled trailer ---- */
+.featured .cover .trailer{position:relative;margin:0 auto;max-width:340px}
+.featured .cover .trailer video{display:block;width:100%;height:auto;aspect-ratio:1080/1920;object-fit:contain;background:#2b2118;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.trailer-play{position:absolute;left:50%;top:calc((100% - 2.6em)/2);transform:translate(-50%,-50%);width:72px;height:72px;border:0;border-radius:50%;background:rgba(0,0,0,.55);cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.35)}
+.trailer-play span{display:block;width:0;height:0;margin-left:6px;border-style:solid;border-width:15px 0 15px 26px;border-color:transparent transparent transparent #fff}
+.trailer-play:focus-visible{outline:3px solid #f6d58a;outline-offset:3px}
+.trailer-play[hidden]{display:none}
+.trailer-credit{margin:6px 0 0;font-size:12px;line-height:1.35;text-align:center;opacity:.8}
+</style>
 </head>
 <body class="book-page">
 <a class="skip" href="#main">Skip to the main content</a>
@@ -32,7 +42,14 @@
 
       <article class="book featured">
     <div class="cover">
-      <img src="img/resettled-cover.jpg?v=20261207b" width="800" height="1280" alt="Front cover of Resettled on Ancient Ground.">
+      <figure class="promo trailer">
+        <video id="resettled-trailer" controls playsinline preload="metadata" poster="img/resettled-cover.jpg" width="1080" height="1920" aria-label="Trailer for Resettled on Ancient Ground: a 30 second video that opens on the book cover, then shows historical pictures, the companion app and the cover again, with music">
+          <source src="img/resettled-trailer.mp4" type="video/mp4">
+          Your browser cannot play this video. <a href="img/resettled-trailer.mp4">Open the trailer</a>.
+        </video>
+        <button type="button" class="trailer-play" id="resettled-trailer-play" aria-label="Play the trailer" aria-controls="resettled-trailer"><span aria-hidden="true"></span></button>
+        <figcaption class="trailer-credit">Music: “Heavy Trailer 5” by Sascha Ende (<a href="https://filmmusic.io/song/455-heavy-trailer-5" rel="noopener">filmmusic.io</a>), <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>.</figcaption>
+      </figure>
     </div>
     <div class="text">
       <h1 class="book-title">Resettled on Ancient Ground</h1>
@@ -80,5 +97,17 @@
     <p class="small">This site has no tracking, no cookies and no adverts.</p>
   </div>
 </footer>
+<script>
+(function(){
+  var v=document.getElementById('resettled-trailer');
+  var b=document.getElementById('resettled-trailer-play');
+  if(!v||!b) return;
+  b.addEventListener('click',function(){ var p=v.play(); if(p&&p.catch) p.catch(function(){}); });
+  v.addEventListener('play',function(){ b.hidden=true; });
+  v.addEventListener('playing',function(){ b.hidden=true; });
+  v.addEventListener('pause',function(){ b.hidden=false; });
+  v.addEventListener('ended',function(){ b.hidden=false; });
+})();
+</script>
 </body>
 </html>
