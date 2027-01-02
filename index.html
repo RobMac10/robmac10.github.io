@@ -8,6 +8,16 @@
 <meta name="theme-color" content="#2b2118">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232b2118'/%3E%3Cpath d='M6 24 L16 8 L26 24' stroke='%23f1e6cc' stroke-width='3' fill='none'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css?v=20261230c">
+<style>
+/* Historical Hindsights trailer, in place of the cover */
+.hh-cover.hh-trailer{position:relative;width:240px;max-width:100%;margin:0 0 16px}
+.hh-cover.hh-trailer video{display:block;width:100%;height:auto;aspect-ratio:1080/1920;object-fit:contain;background:#2b2118;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.trailer-play{position:absolute;left:50%;top:calc((100% - 2.6em)/2);transform:translate(-50%,-50%);width:72px;height:72px;border:0;border-radius:50%;background:rgba(0,0,0,.55);cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.35)}
+.trailer-play span{display:block;width:0;height:0;margin-left:6px;border-style:solid;border-width:15px 0 15px 26px;border-color:transparent transparent transparent #fff}
+.trailer-play:focus-visible{outline:3px solid #f6d58a;outline-offset:3px}
+.trailer-play[hidden]{display:none}
+.trailer-credit{margin:6px 0 0;font-size:12px;line-height:1.35;text-align:center;opacity:.8}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the main content</a>
@@ -167,7 +177,14 @@
         </video>
       </figure>
       <div class="hh-text">
-        <img class="hh-cover" src="img/historical-hindsights-cover.jpg?v=20261211a" width="640" height="1024" alt="Front cover of Historical Hindsights. An old stereoscope holds a twin-image card showing the Waiting Woman statue and the Dome of Souls at the HMAS Sydney II Memorial in Geraldton, with an outline of Western Australia behind it.">
+        <figure class="hh-cover hh-trailer">
+          <video id="hh-trailer" controls playsinline preload="metadata" poster="img/historical-hindsights-cover.jpg" width="1080" height="1920" aria-label="Trailer for Historical Hindsights: a 30 second video that opens on the book cover, then shows historical pictures, eye pages, the companion app and the cover again, with music">
+            <source src="img/historical-hindsights-trailer.mp4" type="video/mp4">
+            Your browser cannot play this video. <a href="img/historical-hindsights-trailer.mp4">Open the trailer</a>.
+          </video>
+          <button type="button" class="trailer-play" id="hh-trailer-play" aria-label="Play the trailer" aria-controls="hh-trailer"><span aria-hidden="true"></span></button>
+          <figcaption class="trailer-credit">Music: “Heavy Trailer 5” by Sascha Ende (<a href="https://filmmusic.io/song/455-heavy-trailer-5" rel="noopener">filmmusic.io</a>), <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>.</figcaption>
+        </figure>
         <h3>Historical Hindsights: Settlement from Deep Time to Quick Time</h3>
         <p>Western Australia's story is standing outdoors, in bronze, paint, steel and stone. This book reads that story through its public art, from Albany in 1826 to the silos of the Wheatbelt today.</p>
         <p>The companion app takes the reader across a map of Western Australia, region by region, with photographs, stories, timelines and sources for each place.</p>
@@ -193,5 +210,17 @@
     <p class="small">This site has no tracking, no cookies and no adverts.</p>
   </div>
 </footer>
+<script>
+(function(){
+  var v=document.getElementById('hh-trailer');
+  var b=document.getElementById('hh-trailer-play');
+  if(!v||!b) return;
+  b.addEventListener('click',function(){ var p=v.play(); if(p&&p.catch) p.catch(function(){}); });
+  v.addEventListener('play',function(){ b.hidden=true; });
+  v.addEventListener('playing',function(){ b.hidden=true; });
+  v.addEventListener('pause',function(){ b.hidden=false; });
+  v.addEventListener('ended',function(){ b.hidden=false; });
+})();
+</script>
 </body>
 </html>
